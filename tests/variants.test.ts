@@ -1,0 +1,118 @@
+import { describe, expect, test } from 'bun:test'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import {
+  formatVariantBlock,
+  parseVariantBlock,
+  SOURCES,
+  variantBlock,
+  variantKindOf,
+} from '../src/index'
+import { createFileStore } from '../src/node'
+import { parseComponentVariants, parseLayoutVariants } from '../src/components'
+
+const store = createFileStore()
+
+describe('han-variants', () => {
+  test('computes 256-codepoint hex blocks', () => {
+    expect(variantBlock('叔')).toBe('53')
+    expect(variantBlock('𠦑')).toBe('209')
+    expect(variantBlock('\u{F0000}')).toBe('f00')
+    expect(variantBlock('ab')).toBeNull()
+    expect(variantKindOf('叔')).toBe('char')
+    expect(variantKindOf('\u{F0000}')).toBe('pua')
+    expect(variantKindOf('⿰尗刂')).toBe('ids')
+  })
+
+  test('finds 𠦑 and full attributed variant set for 叔', async () => {
+    const res = await store.lookup('叔')
+    expect(res.widened).toContain('𠦑')
+    expect(res.widened).toContain('尗')
+    expect(res.widened).toContain('𡬟')
+    expect(res.widened).toContain('𡬧')
+    expect(res.widened).toContain('𡭫')
+    expect(res.widened).toContain('𭐳')
+    expect(res.widened).toContain('𽢦')
+    const link = res.links.find(l => l.target === '𠦑')!
+    expect(link.widens).toBe(true)
+    expect(link.sources).toContain('cjkvi-variants')
+    expect(link.sources).toContain('mj-shrink-map')
+    expect(link.sources).toContain('wikidata')
+    // Borrowed characters (e.g. 菽) are recorded as non-written and excluded from widened
+    const borrowed = res.links.find(l => l.target === '菽')
+    expect(borrowed?.widens).toBe(false)
+    expect(res.widened).not.toContain('菽')
+  })
+
+  test('bidirectional lookup and 2-hop expansion from 𠦑 reaches 叔 and sibling variants', async () => {
+    const direct = await store.lookup('𠦑')
+    expect(direct.widened).toContain('叔')
+
+    const expanded = await store.expand('𠦑', { hops: 2, limit: 20 })
+    expect(expanded).toContain('叔')
+    expect(expanded).toContain('尗')
+    expect(expanded).toContain('𡬟')
+  })
+
+  test('keeps simplified pairs apart from auto-widening by default (干/乾/幹)', async () => {
+    const res = await store.lookup('干')
+    const qian = res.links.find(l => l.target === '乾')
+    expect(qian).toBeDefined()
+    expect(qian?.simplified).toBe(true)
+    expect(qian?.widens).toBe(false)
+    expect(res.widened).not.toContain('乾')
+
+    const withSimp = await store.expand('干', { includeSimplified: true, hops: 1 })
+    expect(withSimp).toContain('乾')
+  })
+
+  test('connects cursive-glyphs PUA forms bidirectionally', async () => {
+    const res = await store.lookup('事')
+    expect(res.pua.length).toBeGreaterThanOrEqual(3)
+    const ru = res.pua.find(l => l.target === '\u{F0000}')
+    expect(ru?.sources).toContain('cursive-glyphs')
+    expect(ru?.widens).toBe(true)
+    expect(ru?.note).toContain('ru')
+
+    const reverse = await store.lookup('\u{F0000}')
+    expect(reverse.widened).toContain('事')
+  })
+
+  test('round-trips block serialization and parsing', () => {
+    const map = new Map([
+      ['叔', [
+        {
+          target: '𠦑',
+          kind: 'char' as const,
+          written: true,
+          widens: true,
+          simplified: false,
+          relations: [{ dir: '>' as const, relation: 'variant' as const }],
+          sources: ['cjkvi-variants', 'wikidata'],
+        },
+        {
+          target: '⿰尗刂',
+          kind: 'ids' as const,
+          written: true,
+          widens: true,
+          simplified: false,
+          relations: [{ dir: '>' as const, relation: 'ids-variant' as const }],
+          sources: ['rare-db'],
+          note: 'unencoded variant',
+        },
+      ]],
+    ])
+    const tsv = formatVariantBlock(map)
+    const parsed = parseVariantBlock(tsv)
+    expect(parsed.get('叔')).toEqual(map.get('叔'))
+  })
+
+  test('parses component and layout variant tables and exposes source metadata', () => {
+    const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
+    const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))
+    expect(comps.length).toBeGreaterThan(1000)
+    expect(layouts.length).toBeGreaterThan(50)
+    expect(SOURCES.yitizi.license).toBe('CC0-1.0')
+    expect(SOURCES['cjkvi-variants'].license).toBe('PD')
+  })
+})

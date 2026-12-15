@@ -1,0 +1,57 @@
+{
+  "name": "han-variants",
+  "version": "0.1.0",
+  "description": "Attributed CJK variant character (異體字 / 異寫字) graph, component/layout substitutions, and cursive/PUA links, sharded for browser, Cloudflare Workers, and Node/Bun.",
+  "license": "MIT",
+  "author": "mkpoli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mkpoli/han-variants.git"
+  },
+  "keywords": [
+    "cjk",
+    "han",
+    "hanzi",
+    "kanji",
+    "variants",
+    "yitizi",
+    "yixiezi",
+    "allograph",
+    "ids",
+    "cursive",
+    "unihan"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./node": {
+      "types": "./src/node.ts",
+      "default": "./src/node.ts"
+    },
+    "./components": {
+      "types": "./src/components.ts",
+      "default": "./src/components.ts"
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "data",
+    "scripts",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "bun test ./tests",
+    "check": "tsc --noEmit",
+    "build:data": "bun scripts/build.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.10",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,466 @@
+// Attributed CJK variant character (異體字 / 異寫字) graph, sharded by 256-codepoint block.
+// Supports encoded characters, unencoded IDS sequences, small seal forms, and cursive/PUA allographs.
+
+export type VariantRelation =
+  | 'equivalent'
+  | 'variant'
+  | 'reduction'
+  | 'z'
+  | 'compatibility'
+  | 'shinjitai'
+  | 'regional'
+  | 'shuowen'
+  | 'small-seal'
+  | 'semantic'
+  | 'specialized-semantic'
+  | 'overlap'
+  | 'simplified'
+  | 'cursive'
+  | 'pua'
+  | 'ids-variant'
+  | 'borrowed'
+  | 'substitute'
+  | 'non-cognate'
+  | 'spoofing'
+
+export type VariantDirection = '>' | '<' | '='
+
+export type DirectedRelation = {
+  dir: VariantDirection
+  relation: VariantRelation
+}
+
+export type VariantKind = 'char' | 'ids' | 'pua'
+
+export type VariantLink = {
+  /** Target form: encoded character, unencoded IDS sequence, or PUA character. */
+  target: string
+  /** Whether the target is a standard encoded character, an IDS sequence, or a PUA/cursive code point. */
+  kind: VariantKind
+  /** Whether one form may be written for the other (excludes borrowed/substitute/non-cognate/spoofing and fallback MJ reductions). */
+  written: boolean
+  /** Whether search/gallery should auto-widen across this pair (written, not simplified/specialized-semantic, and not kept apart by simplified). */
+  widens: boolean
+  /** Whether any source marks this pair as simplified (kept apart from auto-widening by default). */
+  simplified: boolean
+  /** Directed relation tags attested for this pair. */
+  relations: DirectedRelation[]
+  /** Attesting source IDs (keys of SOURCES). */
+  sources: string[]
+  /** Optional concise note (e.g. cursive form slug / label). */
+  note?: string
+}
+
+export type SourceMeta = {
+  id: string
+  name: string
+  url: string
+  license: string
+  attribution: string
+}
+
+export const SOURCES: Record<string, SourceMeta> = {
+  unihan: {
+    id: 'unihan',
+    name: 'Unicode Han Database (Unihan), Unihan_Variants.txt',
+    url: 'https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip',
+    license: 'Unicode-3.0',
+    attribution: 'Copyright Unicode, Inc.; Unicode License v3',
+  },
+  'unicode-ucd': {
+    id: 'unicode-ucd',
+    name: 'Unicode Character Database and SealSources',
+    url: 'https://www.unicode.org/Public/18.0.0/ucd/',
+    license: 'Unicode-3.0',
+    attribution: 'Copyright Unicode, Inc.; Unicode License v3',
+  },
+  'cjkvi-variants': {
+    id: 'cjkvi-variants',
+    name: 'CJKVI Variants Database (cjkvi-variants)',
+    url: 'https://github.com/cjkvi/cjkvi-variants',
+    license: 'PD',
+    attribution: '川幡太一 (Taichi Kawabata), CJKVI Variants Database',
+  },
+  yitizi: {
+    id: 'yitizi',
+    name: 'Yitizi 異體字 (nk2028)',
+    url: 'https://github.com/nk2028/yitizi',
+    license: 'CC0-1.0',
+    attribution: 'nk2028, Yitizi, CC0 1.0',
+  },
+  opencc: {
+    id: 'opencc',
+    name: 'Open Chinese Convert (OpenCC) dictionaries',
+    url: 'https://github.com/BYVoid/OpenCC',
+    license: 'Apache-2.0',
+    attribution: 'OpenCC contributors, Apache License 2.0',
+  },
+  wikidata: {
+    id: 'wikidata',
+    name: 'Wikidata property P5475 (CJKV variant character)',
+    url: 'https://www.wikidata.org/wiki/Property:P5475',
+    license: 'CC0-1.0',
+    attribution: 'Wikidata contributors, CC0 1.0',
+  },
+  'mj-shrink-map': {
+    id: 'mj-shrink-map',
+    name: 'MJ縮退マップ (IPA)',
+    url: 'https://moji.or.jp/mojikiban/map/',
+    license: 'CC-BY-SA-2.1-JP',
+    attribution: '文字情報基盤 MJ縮退マップ（IPA）, CC BY-SA 2.1 JP',
+  },
+  'hng-basic-data': {
+    id: 'hng-basic-data',
+    name: '漢字字体規範史データセット（HNG）基本データセット',
+    url: 'https://github.com/chise/hng-basic-data',
+    license: 'CC-BY-SA-4.0',
+    attribution: '漢字字体規範史データセット保存会『漢字字体規範史データセット（HNG）』基本データセット, CC BY-SA 4.0',
+  },
+  'cursive-glyphs': {
+    id: 'cursive-glyphs',
+    name: 'Cursive Glyphs Catalogue',
+    url: 'https://github.com/mkpoli/cursive-glyphs',
+    license: 'MIT',
+    attribution: 'mkpoli, cursive-glyphs',
+  },
+  'rare-db': {
+    id: 'rare-db',
+    name: 'Rare Character Evidence Database',
+    url: 'https://rare.glyphatlas.org/',
+    license: 'CC0-1.0',
+    attribution: 'Rare Character Evidence Database contributors',
+  },
+}
+
+/** Relations under which one form may be written for another. */
+export const WRITTEN_FOR: ReadonlySet<VariantRelation> = new Set([
+  'equivalent',
+  'overlap',
+  'semantic',
+  'specialized-semantic',
+  'variant',
+  'z',
+  'simplified',
+  'shinjitai',
+  'regional',
+  'shuowen',
+  'small-seal',
+  'compatibility',
+  'reduction',
+  'cursive',
+  'pua',
+  'ids-variant',
+])
+
+/** Written relations that do not auto-widen by default (e.g. 干/乾/幹, 台/臺/颱). */
+export const NOT_WIDENED: ReadonlySet<VariantRelation> = new Set([
+  'simplified',
+  'specialized-semantic',
+])
+
+/** Relations that keep a pair apart from auto-widening even when another source calls it a plain variant. */
+export const KEPT_APART: ReadonlySet<VariantRelation> = new Set(['simplified'])
+
+/** MJ縮退マップ claim kinds that represent actual 正字 / JIS包摂 variant relations (excluding fallback 類推). */
+export const REDUCTION_KINDS = ['親字・正字', '誤字俗字・正字', '正字・俗字等', 'JIS包摂規準・UCS統合規則'] as const
+
+const SYMMETRIC_RELATIONS: ReadonlySet<VariantRelation> = new Set([
+  'equivalent',
+  'overlap',
+  'semantic',
+  'z',
+  'borrowed',
+  'non-cognate',
+  'spoofing',
+])
+
+export function isSymmetricRelation(relation: VariantRelation): boolean {
+  return SYMMETRIC_RELATIONS.has(relation)
+}
+
+/** Priority rank for sorting variant links in search and suggestions (lower = stronger). */
+export const RELATION_RANK: Record<VariantRelation, number> = {
+  equivalent: 0,
+  variant: 1,
+  z: 2,
+  compatibility: 3,
+  reduction: 4,
+  shinjitai: 5,
+  regional: 6,
+  'ids-variant': 7,
+  cursive: 8,
+  pua: 8,
+  shuowen: 9,
+  'small-seal': 10,
+  semantic: 11,
+  overlap: 12,
+  simplified: 13,
+  'specialized-semantic': 14,
+  borrowed: 15,
+  substitute: 16,
+  spoofing: 17,
+  'non-cognate': 18,
+}
+
+export function isPuaChar(text: string): boolean {
+  const chars = [...text]
+  if (chars.length !== 1) return false
+  const cp = chars[0].codePointAt(0)!
+  return (cp >= 0xe000 && cp <= 0xf8ff) || (cp >= 0xf0000 && cp <= 0xffffd) || (cp >= 0x100000 && cp <= 0x10fffd)
+}
+
+export function variantKindOf(target: string): VariantKind {
+  if ([...target].length > 1) return 'ids'
+  return isPuaChar(target) ? 'pua' : 'char'
+}
+
+/** 256-codepoint hex block name for a single character (e.g. 叔 U+53D4 -> "53", 𠦑 U+20991 -> "209"). */
+export function variantBlock(char: string): string | null {
+  const chars = [...char]
+  if (chars.length !== 1) return null
+  return (chars[0].codePointAt(0)! >> 8).toString(16)
+}
+
+function encodeFlags(link: Pick<VariantLink, 'written' | 'widens' | 'simplified' | 'kind'>): string {
+  let out = ''
+  if (link.widens) out += 'W'
+  else if (link.written) out += 'w'
+  if (link.simplified) out += 's'
+  if (link.kind === 'pua') out += 'p'
+  else if (link.kind === 'ids') out += 'i'
+  return out || '-'
+}
+
+export function formatVariantBlock(rows: Map<string, VariantLink[]>): string {
+  const lines: string[] = []
+  const chars = [...rows.keys()].sort((a, b) => a.codePointAt(0)! - b.codePointAt(0)!)
+  for (const char of chars) {
+    const links = rows.get(char)!
+    for (const link of links) {
+      const rels = link.relations.map(r => `${r.dir}:${r.relation}`).join(',')
+      const srcs = link.sources.join(',')
+      const cols = [char, link.target, encodeFlags(link), rels, srcs]
+      if (link.note) cols.push(link.note.replace(/[\t\n\r]/g, ' '))
+      lines.push(cols.join('\t'))
+    }
+  }
+  return lines.length ? `${lines.join('\n')}\n` : ''
+}
+
+export function parseVariantBlock(text: string): Map<string, VariantLink[]> {
+  const rows = new Map<string, VariantLink[]>()
+  for (const line of text.split('\n')) {
+    if (!line || line.startsWith('#')) continue
+    const [char, target, flags, relsRaw, srcsRaw, note] = line.split('\t')
+    if (!char || !target || !flags || !relsRaw) continue
+    const widens = flags.includes('W')
+    const written = widens || flags.includes('w')
+    const simplified = flags.includes('s')
+    const kind: VariantKind = flags.includes('i') ? 'ids' : flags.includes('p') ? 'pua' : variantKindOf(target)
+    const relations: DirectedRelation[] = relsRaw.split(',').flatMap(part => {
+      const sep = part.indexOf(':')
+      if (sep !== 1) return []
+      const dir = part[0] as VariantDirection
+      const relation = part.slice(2) as VariantRelation
+      return [{ dir, relation }]
+    })
+    const sources = srcsRaw ? srcsRaw.split(',').filter(Boolean) : []
+    const link: VariantLink = { target, kind, written, widens, simplified, relations, sources, ...(note ? { note } : {}) }
+    const list = rows.get(char)
+    if (list) list.push(link)
+    else rows.set(char, [link])
+  }
+  return rows
+}
+
+export function rankLink(link: VariantLink): number {
+  let best = 99
+  for (const { relation } of link.relations) {
+    const r = RELATION_RANK[relation] ?? 99
+    if (r < best) best = r
+  }
+  return best
+}
+
+export type BlockLoader = (block: string) => Promise<string | null>
+
+export type LookupOptions = {
+  /** Only return links with `widens === true`. */
+  widensOnly?: boolean
+  /** Only return links with `written === true`. */
+  writtenOnly?: boolean
+  /** Include simplified pairs (kept apart from auto-widening by default). */
+  includeSimplified?: boolean
+  /** Include non-cognate / borrowed / substitute / spoofing relations (excluded by widensOnly/writtenOnly). */
+  includeNonWritten?: boolean
+  /** Restrict to specific relation types. */
+  relations?: readonly VariantRelation[]
+  /** Restrict to specific source IDs. */
+  sources?: readonly string[]
+}
+
+export type LookupResult = {
+  char: string
+  links: VariantLink[]
+  /** Auto-widened variant forms (characters, IDS, PUA), sorted by strength then source count. */
+  widened: string[]
+  /** Encoded character variants matching the filter. */
+  characters: string[]
+  /** Unencoded IDS variants matching the filter. */
+  ids: string[]
+  /** Cursive / PUA variants matching the filter. */
+  pua: VariantLink[]
+}
+
+export type ExpandOptions = {
+  /** Maximum number of variant forms to return (excluding the input character itself). Default: 32. */
+  limit?: number
+  /** Traversal depth over widened edges (1 or 2). Default: 2. */
+  hops?: 1 | 2
+  /** Include simplified variants when expanding. Default: false. */
+  includeSimplified?: boolean
+  /** Include small-seal forms when expanding. Default: true. */
+  includeSmallSeal?: boolean
+  /** Include unencoded IDS forms when expanding. Default: true. */
+  includeIds?: boolean
+  /** Include PUA / cursive forms when expanding. Default: true. */
+  includePua?: boolean
+}
+
+export type VariantStore = {
+  lookup(char: string, options?: LookupOptions): Promise<LookupResult>
+  expand(char: string, options?: ExpandOptions): Promise<string[]>
+  clearCache(): void
+}
+
+function compareLinks(a: VariantLink, b: VariantLink): number {
+  const widensDiff = Number(b.widens) - Number(a.widens)
+  if (widensDiff !== 0) return widensDiff
+  const rankDiff = rankLink(a) - rankLink(b)
+  if (rankDiff !== 0) return rankDiff
+  const srcDiff = b.sources.length - a.sources.length
+  if (srcDiff !== 0) return srcDiff
+  return a.target.localeCompare(b.target)
+}
+
+export function createVariantStore(loadBlock: BlockLoader, cacheMax = 64): VariantStore {
+  const cache = new Map<string, Map<string, VariantLink[]>>()
+  const inflight = new Map<string, Promise<Map<string, VariantLink[]> | null>>()
+  const EMPTY = new Map<string, VariantLink[]>()
+
+  function remember(block: string, rows: Map<string, VariantLink[]>) {
+    cache.delete(block)
+    cache.set(block, rows)
+    if (cache.size > cacheMax) {
+      const oldest = cache.keys().next().value
+      if (oldest !== undefined) cache.delete(oldest)
+    }
+  }
+
+  async function readBlock(block: string): Promise<Map<string, VariantLink[]>> {
+    const cached = cache.get(block)
+    if (cached) {
+      remember(block, cached)
+      return cached
+    }
+    const existing = inflight.get(block)
+    if (existing) return (await existing) ?? EMPTY
+    const promise = (async () => {
+      try {
+        const text = await loadBlock(block)
+        if (text === null) return EMPTY
+        const rows = parseVariantBlock(text)
+        remember(block, rows)
+        return rows
+      } catch {
+        return null
+      }
+    })().finally(() => inflight.delete(block))
+    inflight.set(block, promise)
+    return (await promise) ?? EMPTY
+  }
+
+  async function rawLinks(char: string): Promise<VariantLink[]> {
+    const block = variantBlock(char)
+    if (!block) return []
+    const rows = await readBlock(block)
+    return rows.get(char) ?? []
+  }
+
+  async function lookup(char: string, options: LookupOptions = {}): Promise<LookupResult> {
+    const all = await rawLinks(char)
+    const relFilter = options.relations ? new Set(options.relations) : null
+    const srcFilter = options.sources ? new Set(options.sources) : null
+    const links = all.filter(link => {
+      if (options.widensOnly && !link.widens && !(options.includeSimplified && link.simplified)) return false
+      if (options.writtenOnly && !link.written) return false
+      if (options.includeNonWritten === false && !link.written) return false
+      if (relFilter && !link.relations.some(r => relFilter.has(r.relation))) return false
+      if (srcFilter && !link.sources.some(s => srcFilter.has(s))) return false
+      return true
+    }).sort(compareLinks)
+    const widened = links.filter(l => l.widens || (options.includeSimplified && l.simplified)).map(l => l.target)
+    const characters = links.filter(l => l.kind === 'char').map(l => l.target)
+    const ids = links.filter(l => l.kind === 'ids').map(l => l.target)
+    const pua = links.filter(l => l.kind === 'pua')
+    return { char, links, widened, characters, ids, pua }
+  }
+
+  async function expand(char: string, options: ExpandOptions = {}): Promise<string[]> {
+    const limit = options.limit ?? 32
+    const hops = options.hops ?? 2
+    const includeSimplified = options.includeSimplified ?? false
+    const includeSmallSeal = options.includeSmallSeal ?? true
+    const includeIds = options.includeIds ?? true
+    const includePua = options.includePua ?? true
+
+    const allow = (link: VariantLink) => {
+      if (!link.widens && !(includeSimplified && link.simplified)) return false
+      if (!includeIds && link.kind === 'ids') return false
+      if (!includePua && link.kind === 'pua') return false
+      if (!includeSmallSeal && link.relations.every(r => r.relation === 'small-seal')) return false
+      return true
+    }
+
+    const seen = new Set<string>([char])
+    const found: string[] = []
+    const first = (await rawLinks(char)).filter(allow).sort(compareLinks)
+    const hopSeeds: string[] = []
+
+    for (const link of first) {
+      if (seen.has(link.target)) continue
+      seen.add(link.target)
+      found.push(link.target)
+      if (link.kind === 'char' && hopSeeds.length < 6) hopSeeds.push(link.target)
+      if (found.length >= limit) return found
+    }
+
+    if (hops >= 2 && hopSeeds.length > 0 && found.length < limit) {
+      const nextWaves = await Promise.all(hopSeeds.map(seed => rawLinks(seed)))
+      const second: VariantLink[] = []
+      for (const links of nextWaves) {
+        for (const link of links) {
+          if (allow(link) && !seen.has(link.target)) second.push(link)
+        }
+      }
+      second.sort(compareLinks)
+      for (const link of second) {
+        if (seen.has(link.target)) continue
+        seen.add(link.target)
+        found.push(link.target)
+        if (found.length >= limit) break
+      }
+    }
+
+    return found
+  }
+
+  return {
+    lookup,
+    expand,
+    clearCache() {
+      cache.clear()
+      inflight.clear()
+    },
+  }
+}
