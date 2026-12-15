@@ -1,9 +1,10 @@
 # han-variants
 
-Attributed CJK variant character (異體字 / 異寫字) graph, component/layout substitutions, and cursive/PUA links, sharded into 256-codepoint TSV blocks for browser, Cloudflare Workers, and Node/Bun runtimes.
+Attributed CJK variant character (異體字 / 異寫字) graph, component/layout substitutions, unencoded IDS variants from [Rare Character Compendium (RCC)](https://rare.glyphatlas.org/), and cursive/PUA links, sharded into 256-codepoint TSV blocks for browser, Cloudflare Workers, and Node/Bun runtimes.
 
 ## Data sources
 
+- **Rare Character Compendium (珍字集覽, RCC)** (`rare.glyphatlas.org/api/export?format=json`) — attested encoded and unencoded IDS variant/unifiable/simplified relations (CC-BY-SA-4.0)
 - **Unicode Han Database (Unihan 18.0.0)** — `Unihan_Variants.txt` (Unicode-3.0)
 - **Unicode Character Database & SealSources** — `UnicodeData.txt`, `SealSources.txt` (Unicode-3.0)
 - **CJKVI Variants Database** (`cjkvi/cjkvi-variants`) — HYDZD, HYDCD, MOE `twedu`, Koseki, JIS X 0212/0213, Joyo, Jinmei, Hyogai, etc. (Public Domain)
@@ -13,6 +14,7 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **MJ縮退マップ** (IPA) — `MJShrinkMap` (CC-BY-SA-2.1-JP)
 - **HNG 漢字字体規範史データセット** (`chise/hng-basic-data`) — basic dataset (CC-BY-SA-4.0)
 - **Cursive Glyphs** (`mkpoli/cursive-glyphs`) — normalized cursive forms & PUA links (MIT)
+- **MOE PUA** (`happyhakka.moe.edu.tw/crechar`) — Ministry of Education PUA-to-Unicode character mappings
 
 ## Usage
 

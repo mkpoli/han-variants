@@ -71,6 +71,7 @@
 錘	䮔	-	<:reduction	mj-shrink-map
 錙	鍿	W	=:overlap,<:reduction,>:shuowen,>:variant	cjkvi-variants,mj-shrink-map,opencc,wikidata,yitizi
 錙	𨪲	W	>:variant	cjkvi-variants,wikidata
+錙	⿰金畄	Wi	>:ids-variant	rcc	R+0BDE
 錙	锱	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 錚	鏳	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 錚	𨭗	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
@@ -186,6 +187,8 @@
 録	䤽	-	<:reduction	mj-shrink-map
 錳	锰	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 錴	𲈁	ws	>:simplified	unihan
+錵	⿰冫𬼶	Wi	>:ids-variant	rcc	R+0C13
+錵	⿰景⿱龴疋	Wi	>:ids-variant	rcc	R+0C14
 錵	鈋	-	<:reduction	mj-shrink-map
 錶	表	ws	>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 錶	𰾍	ws	>:simplified,>:variant	unihan,wikidata
@@ -243,6 +246,8 @@
 鍋	𩰭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 鍋	𬫚	W	>:variant	cjkvi-variants,wikidata
 鍋	鐹	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+鍋	⿱⿰𣄼𣄼⿵冂𢆉	Wi	>:ids-variant	rcc	R+0B7D
+鍋	⿳一厸⿵𦉪丅	Wi	>:ids-variant	rcc	R+0B7E
 鍋	𡪝	W	>:variant	wikidata
 鍋	𪭌	W	>:variant	wikidata
 鍋	锊	W	>:variant	wikidata
@@ -432,6 +437,7 @@
 鍵	楗	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 鍵	𨩼	W	>:variant	cjkvi-variants,wikidata
 鍵	𨵭	W	>:variant	cjkvi-variants,wikidata
+鍵	⿰釒㚄	Wi	>:ids-variant	rcc	R+1593
 鍵	𮅿	W	>:variant	wikidata
 鍵	𮢱	W	>:variant	wikidata
 鍵	𿦲	W	>:small-seal	unicode-ucd
@@ -873,6 +879,7 @@
 鏦	𨥎	W	>:variant	cjkvi-variants,wikidata
 鏦	𨦱	W	>:variant	cjkvi-variants,wikidata
 鏦	䤸	W	<:variant	cjkvi-variants,wikidata
+鏦	⿲金彳⿱卝之	Wi	>:ids-variant	rcc	R+0AA3
 鏦	𥍷	W	>:variant	cjkvi-variants
 鏦	𥎙	W	>:variant	cjkvi-variants
 鏦	𮷲	W	>:variant	wikidata
@@ -953,7 +960,7 @@
 鏺	𮢀	W	>:variant	wikidata
 鏺	𨫁	W	>:variant	wikidata
 鏺	𿧛	W	>:small-seal	unicode-ucd
-鏺	䥽	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+鏺	䥽	ws	<:simplified,>:simplified,<:variant	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A11
 鏻	獜	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 鏻	𬭸	ws	>:simplified	cjkvi-variants,opencc,unihan
 鏻	𤡩	-	<:reduction	mj-shrink-map

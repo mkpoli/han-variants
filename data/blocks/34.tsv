@@ -6,8 +6,9 @@
 㐁	䑙	W	>:variant	cjkvi-variants
 㐁	舚	W	>:variant	cjkvi-variants
 㐁	𰴿	W	>:variant	wikidata
+㐁		Wp	>:pua	moe-pua	MOE PUA
 㐁	𽙪	W	>:small-seal	unicode-ucd
-㐂	喜	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+㐂	喜	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,rcc,wikidata	R+121A
 㐂	憙	W	>:variant	cjkvi-variants
 㐂	𡔯	-	<:reduction	mj-shrink-map
 㐄	𡕒	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
@@ -244,6 +245,7 @@
 㒓	達	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map
 㒓	𠉂	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 㒔	𭀔	W	>:variant	wikidata
+㒕	⿰亻雝	Wi	>:ids-variant	rcc	R+1754
 㒕	擁	-	>:reduction	mj-shrink-map
 㒖	藕	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 㒖	𮯵	ws	>:simplified,>:variant	unihan,wikidata
@@ -440,7 +442,7 @@
 㓮	鵰	-	>:reduction	mj-shrink-map
 㓯	劙	W	>:variant	cjkvi-variants,wikidata
 㓯	剿	-	>:reduction	mj-shrink-map
-㓰	劃	ws	<:simplified,>:variant	cjkvi-variants,opencc,wikidata
+㓰	劃	ws	<:simplified,>:variant	cjkvi-variants,opencc,rcc,wikidata	R+06B4
 㓱	𠞼	W	>:variant	cjkvi-variants,wikidata
 㓱	𣂮	W	>:variant	cjkvi-variants
 㓱	鄃	W	>:variant	cjkvi-variants
@@ -452,6 +454,7 @@
 㓵	鍔	W	>:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 㓵	𠟎	W	>:variant	cjkvi-variants,wikidata
 㓵	㗉	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+㓵	⿰⿱吅千刂	Wi	>:ids-variant	rcc	R+0991
 㓶	鍥	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 㓷	劓	W	=:overlap,>:reduction,=:semantic,>:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
 㓷	𽲶	W	>:small-seal	unicode-ucd
@@ -479,4 +482,5 @@
 㓼	𰄯	w	<:specialized-semantic,>:specialized-semantic	wikidata
 㓽	崇	-	>:reduction	mj-shrink-map
 㓾	𠞂	W	>:variant	cjkvi-variants,wikidata
+㓾		Wp	>:pua	moe-pua	MOE PUA
 㓾	犀	-	>:reduction	mj-shrink-map

@@ -154,6 +154,7 @@
 鄢	𨺆	W	>:variant	cjkvi-variants,wikidata
 鄢	𨻳	W	>:variant	cjkvi-variants,wikidata
 鄢	𨽑	W	>:variant	cjkvi-variants,wikidata
+鄢	⿰⿱正㇉阝	Wi	>:ids-variant	rcc	R+1155
 鄢	𾊒	W	>:small-seal	unicode-ucd
 鄢	鄬	-	<:reduction	mj-shrink-map
 鄣	障	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
@@ -277,7 +278,7 @@
 鄹	㔌	-	<:reduction	mj-shrink-map
 鄹	邹	-	<:reduction	mj-shrink-map
 鄹	𨝮	-	<:reduction	mj-shrink-map
-鄺	邝	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+鄺	邝	ws	<:simplified,>:simplified,<:variant	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A05
 鄻	𾉝	W	>:small-seal	unicode-ucd
 鄻	輦	-	>:reduction	mj-shrink-map
 鄼	酇	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -447,6 +448,7 @@
 酥	䜹	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 酥	𨢭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 酥	𨣺	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+酥	⿰酉蘇	Wi	>:ids-variant	rcc	R+09CD
 酥	𮠱	W	>:variant	wikidata
 酥	酕	-	<:reduction	mj-shrink-map
 酥	䣷	-	<:reduction	mj-shrink-map
@@ -549,6 +551,7 @@
 醅	𨟷	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 醅	𨡋	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 醅	𨡥	W	>:variant	cjkvi-variants,wikidata
+醅	⿰酉⿱石口	Wi	>:ids-variant	rcc	R+0B07
 醅	𨠙	W	>:variant	wikidata
 醅	𿰖	W	>:small-seal	unicode-ucd
 醅	䤃	-	<:reduction	mj-shrink-map
@@ -604,6 +607,8 @@
 醑	湑	w	<:specialized-semantic,>:specialized-semantic	unihan
 醒	𨠠	W	>:variant	cjkvi-variants,wikidata
 醒	𩄆	W	>:variant	cjkvi-variants,wikidata
+醒	⿰星酉	Wi	>:ids-variant	rcc	R+0AEC
+醒	⿺是星	Wi	>:ids-variant	rcc	R+0891
 醒	㝭	W	<:variant	cjkvi-variants
 醒	𡪟	W	>:variant	cjkvi-variants
 醒	𭔘	W	>:variant	wikidata
@@ -834,6 +839,7 @@
 釁	舋	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 釁	𥃘	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 釁	𮍲	W	<:reduction,>:variant	mj-shrink-map,wikidata
+釁	⿰血斗	Wi	>:ids-variant	rcc	R+0BB6
 釁	𮊜	W	>:variant	wikidata
 釁	𽟹	W	>:small-seal	unicode-ucd
 釁	衅	ws	=:borrowed,=:overlap,<:reduction,=:semantic,>:simplified,<:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
@@ -869,9 +875,9 @@
 采	睬	W	<:variant	cjkvi-variants
 采	綵	W	<:variant	cjkvi-variants
 采	𾅇	W	>:small-seal	unicode-ucd
+采	採	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,rcc,unihan,yitizi	R+1A03
 采	埰	ws	<:simplified,<:variant	cjkvi-variants,opencc,unihan,yitizi
-采	採	ws	<:simplified,<:variant	cjkvi-variants,opencc,unihan,yitizi
-采	寀	ws	<:simplified,<:variant	cjkvi-variants,opencc
+采	寀	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,rcc	R+1A03
 采	宰	-	=:borrowed	cjkvi-variants
 采	菜	-	=:borrowed	cjkvi-variants
 釈	釋	W	=:equivalent,<:reduction,>:reduction,<:shinjitai,>:variant	cjkvi-variants,hng-basic-data,mj-shrink-map,opencc,unihan,wikidata,yitizi
@@ -898,8 +904,8 @@
 里	里	W	<:compatibility	unicode-ucd
 里	⾥	W	<:compatibility	unicode-ucd
 里	𿤎	W	>:small-seal	unicode-ucd
-里	裏	ws	=:borrowed,<:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,unihan,wikidata,yitizi
-里	裡	ws	<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+里	裏	ws	=:borrowed,<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A02
+里	裡	ws	<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A02
 里	俐	-	<:variant	cjkvi-variants
 里	俚	-	<:substitute	cjkvi-variants
 里	𪝊	-	>:variant	cjkvi-variants
@@ -1127,6 +1133,7 @@
 釶	匜	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 釶	釔	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 釶	鉈	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+釶	⿰钅也	Wi	>:ids-variant	rcc	R+11E5
 釶	𤟽	-	<:reduction	mj-shrink-map
 釶	𥍢	-	<:reduction	mj-shrink-map
 釷	钍	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi

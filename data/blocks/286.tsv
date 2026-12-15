@@ -174,7 +174,7 @@
 𨚤	𨚛	W	<:variant	cjkvi-variants
 𨚥	郤	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨚥	卻	W	<:variant	cjkvi-variants
-𨚦	邦	W	<:variant	cjkvi-variants,wikidata
+𨚦	邦	W	<:variant,>:variant	cjkvi-variants,rcc,wikidata	R+094F
 𨚨	郈	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨚫	卻	W	<:variant	wikidata
 𨚬	邱	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -249,6 +249,7 @@
 𨛨	都	W	<:variant	wikidata
 𨛫	𨞃	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 𨛫	𨟀	W	>:variant	cjkvi-variants,wikidata
+𨛫	⿸𭆆邑	Wi	>:ids-variant	rcc	R+159B
 𨛫	𰻿	W	>:variant	wikidata
 𨛫	黎	W	<:variant	cjkvi-variants
 𨛫	𾉦	W	>:small-seal	unicode-ucd

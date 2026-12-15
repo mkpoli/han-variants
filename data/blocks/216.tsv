@@ -24,7 +24,7 @@
 𡘐	㚛	W	<:variant	wikidata
 𡘑	舁	W	<:variant	wikidata
 𡘒	奋	W	<:variant	cjkvi-variants,wikidata
-𡘙	太	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
+𡘙	太	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	cjkvi-variants,rcc,wikidata	R+1225
 𡘙	𡙒	W	>:variant	cjkvi-variants
 𡘙	猋	w	=:non-cognate,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,wikidata
 𡘚	寬	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -89,8 +89,9 @@
 𡙋	𧡩	W	>:variant	cjkvi-variants
 𡙌	泰	W	>:reduction,<:shuowen,<:variant	cjkvi-variants,mj-shrink-map,opencc,wikidata
 𡙌	𿄼	W	>:small-seal	unicode-ucd
-𡙎	皎	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𡙎	渺	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
+𡙎	皎	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	cjkvi-variants,mj-shrink-map,rcc,wikidata	R+1086
+𡙎	渺	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	cjkvi-variants,rcc,wikidata	R+1086
+𡙎	天	W	>:variant	rcc	R+1086
 𡙎	晈	-	>:reduction	mj-shrink-map
 𡙏	衡	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𡙏	𽳧	W	>:small-seal	unicode-ucd
@@ -102,6 +103,7 @@
 𡙕	執	W	>:reduction,<:shuowen,<:variant	cjkvi-variants,mj-shrink-map,opencc,wikidata
 𡙕	𾷦	W	>:small-seal	unicode-ucd
 𡙕	矣	-	>:reduction	mj-shrink-map
+𡙖	⿱㲋共	Wi	>:ids-variant	rcc	R+1715
 𡙖	𣬎	W	>:variant	cjkvi-variants
 𡙗	奩	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𡙘	傘	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -247,6 +249,7 @@
 𡛟	𿔓	W	>:small-seal	unicode-ucd
 𡛢	婩	W	<:variant	cjkvi-variants,wikidata
 𡛣	𡛖	W	<:variant	cjkvi-variants,wikidata
+𡛥	她	W	>:variant	rcc	R+0C8E
 𡛪	娏	W	<:variant	cjkvi-variants,wikidata
 𡛪	𡛪	W	<:compatibility	unicode-ucd
 𡛮	妒	W	<:variant	wikidata

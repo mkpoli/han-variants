@@ -30,7 +30,7 @@
 𠄓	州	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠄔	幻	W	>:reduction,<:shuowen,<:variant	cjkvi-variants,mj-shrink-map,opencc,wikidata
 𠄔	𽭣	W	>:small-seal	unicode-ucd
-𠄕	乃	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𠄕	乃	W	>:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,rcc,wikidata	R+121C
 𠄕	𽷝	W	>:small-seal	unicode-ucd
 𠄗	周	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠄗	𽏡	W	>:small-seal	unicode-ucd
@@ -162,6 +162,14 @@
 𠅻	𠅳	W	<:variant	cjkvi-variants
 𠅽	𡮎	W	>:variant	cjkvi-variants
 𠅽	𣄴	W	>:variant	wikidata
+𠅿	⿳亠丷⿱冖𥃭	Wi	>:ids-variant	rcc	R+1825
+𠅿	⿳亠口⿱冖苜	Wi	>:ids-variant	rcc	R+1824
+𠅿	⿳亠口⿳冖二日	Wi	>:ids-variant	rcc	R+1822
+𠅿	⿳亠口⿳冖二白	Wi	>:ids-variant	rcc	R+1823
+𠅿	⿳亠口⿳冖二自	Wi	>:ids-variant	rcc	R+1821
+𠅿	⿳亠口⿳冖口自	Wi	>:ids-variant	rcc	R+182C
+𠅿	⿳亠口⿳冖工月	Wi	>:ids-variant	rcc	R+182D
+𠅿	⿳亠口⿳冖工目	Wi	>:ids-variant	rcc	R+182E
 𠆀	郭	W	<:variant	cjkvi-variants,wikidata
 𠆀	𠅷	W	<:variant	cjkvi-variants
 𠆀	𩫖	W	>:variant	cjkvi-variants
@@ -303,7 +311,7 @@
 𠇬	長	W	<:variant	cjkvi-variants,wikidata
 𠇬	𾭐	W	>:small-seal	unicode-ucd
 𠇭	命	W	<:variant	cjkvi-variants,wikidata
-𠇮	命	ws	>:reduction,>:simplified,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𠇮	命	ws	>:reduction,>:simplified,<:variant,>:variant	cjkvi-variants,mj-shrink-map,rcc,wikidata	R+0C79
 𠇯	去	W	<:variant	wikidata
 𠇰	鬧	W	<:variant	cjkvi-variants,wikidata
 𠇰	萬	W	<:variant	cjkvi-variants

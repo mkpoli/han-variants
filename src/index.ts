@@ -123,12 +123,19 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'MIT',
     attribution: 'mkpoli, cursive-glyphs',
   },
-  'rare-db': {
-    id: 'rare-db',
-    name: 'Rare Character Evidence Database',
+  rcc: {
+    id: 'rcc',
+    name: 'Rare Character Compendium (珍字集覽, RCC)',
     url: 'https://rare.glyphatlas.org/',
-    license: 'CC0-1.0',
-    attribution: 'Rare Character Evidence Database contributors',
+    license: 'CC-BY-SA-4.0',
+    attribution: 'Rare Character Compendium (珍字集覽, https://rare.glyphatlas.org)',
+  },
+  'moe-pua': {
+    id: 'moe-pua',
+    name: '教育部・自造字轉換字碼工具 (MOE PUA)',
+    url: 'https://happyhakka.moe.edu.tw/crechar/index.html',
+    license: 'factual-mapping',
+    attribution: 'Ministry of Education, R.O.C., 自造字轉換字碼工具',
   },
 }
 

@@ -1,7 +1,8 @@
 {
   "name": "han-variants",
   "version": "0.1.0",
-  "description": "Attributed CJK variant character (異體字 / 異寫字) graph, component/layout substitutions, and cursive/PUA links, sharded for browser, Cloudflare Workers, and Node/Bun.",
+  "description": "Attributed CJK variant character (異體字 / 異寫字) graph from Unihan, CJKVI, nk2028/yitizi, OpenCC, Wikidata, MJ, HNG, Rare Character Compendium (RCC), cursive-glyphs, and MOE PUA, sharded for browser, Cloudflare Workers, and Node/Bun.",
+  "homepage": "https://github.com/mkpoli/han-variants",
   "license": "MIT",
   "author": "mkpoli",
   "repository": {
@@ -18,8 +19,11 @@
     "yixiezi",
     "allograph",
     "ids",
+    "unihan",
+    "rcc",
+    "rare-character-compendium",
     "cursive",
-    "unihan"
+    "pua"
   ],
   "type": "module",
   "exports": {

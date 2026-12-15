@@ -54,7 +54,7 @@
 𨁀	𠐃	W	<:variant	cjkvi-variants
 𨁀	𽗹	W	>:small-seal	unicode-ucd
 𨁁	𢕐	W	<:variant	cjkvi-variants,wikidata
-𨁂	𬦯	ws	>:simplified,>:variant	cjkvi-variants,unihan,wikidata
+𨁂	𬦯	ws	>:simplified,<:variant,>:variant	cjkvi-variants,rcc,unihan,wikidata	R+102E; R+102F
 𨁃	踶	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𨁈	迒	W	<:variant	cjkvi-variants,wikidata
 𨁈	䢚	W	<:variant	cjkvi-variants
@@ -144,6 +144,7 @@
 𨂲	竮	W	<:variant	cjkvi-variants
 𨂳	𦌔	W	<:variant	cjkvi-variants,wikidata
 𨂳	䠣	W	<:variant	cjkvi-variants
+𨂴	⿰𧾷悤	Wi	>:ids-variant	rcc	R+174F
 𨂶	蹄	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨂶	𨂜	W	<:variant	cjkvi-variants
 𨂷	躔	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -205,6 +206,7 @@
 𨃮	磔	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨃮	𨃥	W	<:variant	cjkvi-variants
 𨃯	跱	W	<:variant	wikidata
+𨃰		Wp	>:pua	moe-pua	MOE PUA
 𨃱	𨂝	W	<:variant	cjkvi-variants,wikidata
 𨃲	疌	W	<:variant	wikidata
 𨃴	𬛟	W	>:variant	wikidata

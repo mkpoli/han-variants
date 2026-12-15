@@ -107,6 +107,24 @@ describe('han-variants', () => {
     expect(parsed.get('叔')).toEqual(map.get('叔'))
   })
 
+  test('includes RCC (Rare Character Compendium) encoded and unencoded IDS variants', async () => {
+    // R+0003 (崠 U+5D20) has RCC variant claims to 𮱪, 𱎶, 崬
+    const res = await store.lookup('崠')
+    const rccLinks = res.links.filter(l => l.sources.includes('rcc'))
+    expect(rccLinks.length).toBeGreaterThanOrEqual(2)
+    expect(rccLinks.some(l => l.note?.includes('R+0003'))).toBe(true)
+    expect(SOURCES.rcc.url).toBe('https://rare.glyphatlas.org/')
+  })
+
+  test('connects MOE PUA mappings bidirectionally', async () => {
+    const res = await store.lookup('雞')
+    const moe = res.pua.find(l => l.sources.includes('moe-pua'))
+    expect(moe).toBeDefined()
+    expect(moe?.widens).toBe(true)
+    const rev = await store.lookup(moe!.target)
+    expect(rev.widened).toContain('雞')
+  })
+
   test('parses component and layout variant tables and exposes source metadata', () => {
     const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
     const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))

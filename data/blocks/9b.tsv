@@ -68,7 +68,8 @@
 鬌	𾧮	W	>:small-seal	unicode-ucd
 鬌	堕	-	=:borrowed	cjkvi-variants
 鬍	𣬣	W	>:variant	cjkvi-variants,wikidata
-鬍	胡	ws	>:simplified	cjkvi-variants,opencc,unihan,yitizi
+鬍	胡	ws	<:simplified,>:simplified	cjkvi-variants,opencc,rcc,unihan,yitizi	R+1A01
+鬎	⿸疒巤	Wi	>:ids-variant	rcc	R+1420
 鬎	𩯽	W	>:variant	wikidata
 鬐	𨲘	W	>:variant	cjkvi-variants,wikidata
 鬐	䰇	W	<:variant	cjkvi-variants,wikidata
@@ -112,6 +113,7 @@
 鬘	𩬞	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 鬘	𩮉	W	>:variant	cjkvi-variants,wikidata
 鬘	𩮒	W	>:variant	cjkvi-variants,wikidata
+鬘	⿸髟⿱旧又	Wi	>:ids-variant	rcc	R+09A9
 鬘	𮫆	W	>:variant	wikidata
 鬘	𮫉	W	>:variant	wikidata
 鬘	𫙃	W	>:variant	wikidata
@@ -230,6 +232,7 @@
 鬧	𢂂	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 鬧	𠇰	W	>:variant	cjkvi-variants,wikidata
 鬧	𡗚	W	>:variant	cjkvi-variants,wikidata
+鬧	⿵冂帀	Wi	>:ids-variant	rcc	R+0B5F
 鬧	𠅈	W	>:variant	cjkvi-variants
 鬧	𰇓	W	>:variant	wikidata
 鬧	𽢇	W	>:small-seal	unicode-ucd
@@ -447,6 +450,7 @@
 魁	鬿	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 魁	𰁩	W	>:variant	wikidata
 魁	𭔷	W	>:variant	wikidata
+魁	𪲄	W	<:variant	rcc	R+147E
 魁	櫆	W	<:variant	cjkvi-variants
 魁	𱆗	W	>:variant	wikidata
 魁	𿩹	W	>:small-seal	unicode-ucd
@@ -569,6 +573,10 @@
 魒	飃	-	>:reduction	mj-shrink-map
 魓	畢	W	<:variant	cjkvi-variants,wikidata
 魓	䰠	-	>:reduction	mj-shrink-map
+魔	⿰大鬼	Wi	>:ids-variant	rcc	R+1353
+魔	⿸广ま	Wi	>:ids-variant	rcc	R+06EB
+魔	⿸广マ	Wi	>:ids-variant	rcc	R+06A2
+魔	广	W	<:variant	rcc	R+19E8
 魔	𮭺	W	>:variant	wikidata
 魔	𾩌	W	>:small-seal	unicode-ucd
 魕	𩴪	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
@@ -601,6 +609,7 @@
 魚	𮫭	W	<:reduction,>:variant	mj-shrink-map,wikidata
 魚	𮫮	W	<:reduction,>:variant	mj-shrink-map,wikidata
 魚	𮫯	W	<:reduction,>:variant	mj-shrink-map,wikidata
+魚	⿳丿⿴囗仌火	Wi	>:ids-variant	rcc	R+0A24
 魚	漁	W	<:variant	cjkvi-variants
 魚	⿂	W	<:compatibility	unicode-ucd
 魚	𩺰	W	>:variant	cjkvi-variants
@@ -684,6 +693,8 @@
 魯	𣥐	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 魯	𣥓	W	>:variant	cjkvi-variants,wikidata
 魯	𮫲	W	<:reduction,>:variant	mj-shrink-map,wikidata
+魯	⿱⿴𦥑卣火	Wi	>:ids-variant	rcc	R+0AAD
+魯	⿱⿴𦥑角亡	Wi	>:ids-variant	rcc	R+0AAF
 魯	旅	W	<:variant	cjkvi-variants
 魯	魯	W	<:compatibility	unicode-ucd
 魯	𬵉	W	>:variant	wikidata

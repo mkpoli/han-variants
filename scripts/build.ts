@@ -1,11 +1,13 @@
 // Builds han-variants sharded data tables from upstream vocabularies:
 //   - kanji-variants.tsv (Unihan, Unicode UCD/Seal, CJKVI-Variants, nk2028/yitizi, OpenCC, Wikidata, MJ縮退マップ, HNG)
+//   - Rare Character Compendium (RCC) export JSON (encoded & unencoded IDS variant relations)
 //   - cursive-glyphs/catalogue.yaml (cursive / PUA forms)
+//   - moe-pua.json (MOE PUA-to-Unicode mappings)
 //   - han-component-variants.tsv & han-layout-variants.tsv
 //   - optional extra IDS variant TSVs (char \t target \t relation \t source \t note)
 //
 // Usage:
-//   bun scripts/build.ts [--variants PATH] [--cursive PATH] [--components PATH] [--layouts PATH] [--extra PATH]
+//   bun scripts/build.ts [--variants PATH] [--rcc PATH] [--cursive PATH] [--moe-pua PATH] [--components PATH] [--layouts PATH] [--extra PATH]
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import {
@@ -39,7 +41,9 @@ function allArgs(name: string): string[] {
 }
 
 const variantsPath = arg('--variants', '../glyph-atlas/data/vocab/kanji-variants.tsv')
+const rccPath = arg('--rcc', '')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
+const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
 const componentsPath = arg('--components', '../glyph-atlas/data/vocab/han-component-variants.tsv')
 const layoutsPath = arg('--layouts', '../glyph-atlas/data/vocab/han-layout-variants.tsv')
 const extraPaths = allArgs('--extra')
@@ -185,12 +189,100 @@ if (existsSync(cursivePath)) {
   flushForm()
 }
 
-// 3. Optional extra IDS / curated variant TSVs (char \t target \t relation \t source \t note)
+// 3. Ingest Rare Character Compendium (RCC) export JSON
+function decodeUnicodeToken(raw: string): string | null {
+  const m = /^U\+([0-9A-Fa-f]{4,6})\b/.exec(raw.trim())
+  if (!m) return null
+  const cp = parseInt(m[1], 16)
+  return Number.isFinite(cp) && cp <= 0x10ffff ? String.fromCodePoint(cp) : null
+}
+
+function formatRccCode(id: number): string {
+  return `R+${id.toString(16).toUpperCase().padStart(4, '0')}`
+}
+
+const rccArgIdx = process.argv.indexOf('--rcc')
+if (rccArgIdx !== -1 && rccPath && existsSync(rccPath)) {
+  type RccClaim = { kind: string; value: string; data?: { charset?: string; relationship?: string } | null }
+  type RccEntry = { id: number; ids?: string | null; claims?: RccClaim[] }
+  const parsed = JSON.parse(readFileSync(rccPath, 'utf8'))
+  const entries: RccEntry[] = Array.isArray(parsed) ? parsed : (parsed.entries ?? [])
+  const formsById = new Map<number, { encoded: string[]; ids: string | null }>()
+
+  for (const e of entries) {
+    const encoded: string[] = []
+    for (const c of e.claims ?? []) {
+      if (c.kind === 'encoding' && c.data?.charset === 'unicode') {
+        const ch = decodeUnicodeToken(c.value)
+        if (ch && !encoded.includes(ch)) encoded.push(ch)
+      }
+    }
+    const ids = e.ids?.trim() || null
+    formsById.set(e.id, { encoded, ids })
+  }
+
+  for (const e of entries) {
+    const self = formsById.get(e.id)
+    if (!self) continue
+    const selfForms = self.encoded.length ? self.encoded : self.ids ? [self.ids] : []
+    if (!selfForms.length) continue
+    const code = formatRccCode(e.id)
+    for (const c of e.claims ?? []) {
+      if (c.kind !== 'relation') continue
+      const rel = c.data?.relationship
+      if (!rel || !['variant', 'unifiable', 'erroneous', 'simplified'].includes(rel)) continue
+      const rawVal = c.value?.trim() ?? ''
+      if (!rawVal) continue
+
+      let targets: string[] = []
+      const rccRef = /^R\+([0-9A-Fa-f]{4,8})$/i.exec(rawVal)
+      if (rccRef) {
+        const refEntry = formsById.get(parseInt(rccRef[1], 16))
+        if (refEntry) targets = refEntry.encoded.length ? refEntry.encoded : refEntry.ids ? [refEntry.ids] : []
+      } else {
+        const decoded = decodeUnicodeToken(rawVal)
+        targets = [decoded ?? rawVal]
+      }
+
+      for (const target of targets) {
+        for (const form of selfForms) {
+          if (target === form) continue
+          const targetSingle = [...target].length === 1
+          const formSingle = [...form].length === 1
+          if (!targetSingle && !formSingle) continue
+          const mappedRel: VariantRelation = rel === 'simplified'
+            ? 'simplified'
+            : (!targetSingle || !formSingle)
+              ? 'ids-variant'
+              : rel === 'unifiable' ? 'equivalent' : 'variant'
+          // Always orient single-char -> IDS when one side is unencoded IDS so the encoded char block holds it.
+          if (targetSingle && !formSingle) {
+            addEdge(target, form, mappedRel, 'rcc', '', code)
+          } else {
+            addEdge(form, target, mappedRel, 'rcc', '', code)
+          }
+        }
+      }
+    }
+  }
+}
+
+// 4. Ingest MOE PUA mappings (han-input/data/moe-pua.json)
+if (existsSync(moePuaPath)) {
+  const moe = JSON.parse(readFileSync(moePuaPath, 'utf8')) as { mappings?: Record<string, string> }
+  for (const [puaChar, unicodeChar] of Object.entries(moe.mappings ?? {})) {
+    if ([...puaChar].length === 1 && [...unicodeChar].length === 1) {
+      addEdge(unicodeChar, puaChar, 'pua', 'moe-pua', '', 'MOE PUA')
+    }
+  }
+}
+
+// 5. Optional extra IDS / curated variant TSVs (char \t target \t relation \t source \t note)
 for (const extra of extraPaths) {
   if (!existsSync(extra)) continue
   for (const line of readFileSync(extra, 'utf8').split('\n')) {
     if (!line || line.startsWith('#')) continue
-    const [a, b, relation = 'ids-variant', source = 'rare-db', note = ''] = line.split('\t')
+    const [a, b, relation = 'ids-variant', source = 'rcc', note = ''] = line.split('\t')
     if (!a || !b) continue
     addEdge(a, b, relation as VariantRelation, source, '', note || undefined)
   }

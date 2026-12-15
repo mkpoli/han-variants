@@ -60,7 +60,7 @@
 𨐾	辧	-	>:reduction	mj-shrink-map
 𨑀	辜	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨑁	興	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𨑂	譶	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𨑂	譶	W	>:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,rcc,wikidata	R+12BB
 𨑃	辰	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨑄	辰	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨑅	𢩘	W	<:variant	cjkvi-variants,wikidata
@@ -79,7 +79,7 @@
 𨑐	迄	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨑑	撫	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𨑑	𨑟	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
-𨑒	徒	W	=:overlap,>:reduction,=:semantic,<:shuowen,<:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
+𨑒	徒	W	=:overlap,>:reduction,=:semantic,<:shuowen,<:variant,>:variant	cjkvi-variants,mj-shrink-map,opencc,rcc,unihan,wikidata,yitizi	R+1160
 𨑒	𨑡	W	>:variant	cjkvi-variants
 𨑒	𽓘	W	>:small-seal	unicode-ucd
 𨑒	啫	-	<:variant	cjkvi-variants
@@ -135,6 +135,7 @@
 𨑺	迍	W	<:variant	wikidata
 𨑺	佣	-	<:variant	cjkvi-variants
 𨑾	巡	W	<:variant	cjkvi-variants,wikidata
+𨑾	氹	W	>:variant	rcc	R+1074
 𨒀	從	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨒀	从	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𨒀	従	W	>:reduction	mj-shrink-map

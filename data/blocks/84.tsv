@@ -18,6 +18,7 @@
 萃	粹	-	=:borrowed	cjkvi-variants
 萃	顇	-	=:borrowed	cjkvi-variants
 萄	𦻦	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+萄	⿱艹⿹勹도	Wi	>:ids-variant	rcc	R+0874
 萄	𬜪	W	>:variant	wikidata
 萄	𽋯	W	>:small-seal	unicode-ucd
 萅	春	W	=:equivalent,>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
@@ -43,6 +44,7 @@
 萉	葩	-	>:reduction	mj-shrink-map
 萊	𦻣	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 萊	𧄚	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+萊	⿺辶萊	Wi	>:ids-variant	rcc	R+15E4
 萊	𤲓	W	>:variant	cjkvi-variants
 萊	郲	W	>:variant	cjkvi-variants
 萊	釐	W	>:variant	cjkvi-variants
@@ -126,6 +128,7 @@
 萠	蓉	-	>:variant	cjkvi-variants
 萠	蕄	-	<:reduction	mj-shrink-map
 萡	箔	W	<:variant	wikidata
+萡	薄	W	>:variant	rcc	R+07A0
 萢	𫮤	W	>:variant	cjkvi-variants
 萤	蛍	W	>:reduction	mj-shrink-map
 萤	螢	ws	>:reduction,<:simplified,>:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
@@ -158,6 +161,7 @@
 萬	𠃡	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 萬	卍	W	=:overlap,=:semantic	unihan,yitizi
 萬	𫈧	W	>:variant	cjkvi-variants,wikidata
+萬	⿱卝禺	Wi	>:ids-variant	rcc	R+0A8B
 萬	𠇰	W	>:variant	cjkvi-variants
 萬	𫮮	W	>:variant	wikidata
 萬	𰊶	W	>:variant	wikidata
@@ -294,7 +298,7 @@
 葉	𮑃	W	>:variant	wikidata
 葉	𮑒	W	>:variant	wikidata
 葉	𽈿	W	>:small-seal	unicode-ucd
-葉	叶	ws	>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+葉	叶	ws	>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A16
 葉	𰱅	w	<:specialized-semantic,>:specialized-semantic	wikidata
 葉	𰱒	w	<:specialized-semantic,>:specialized-semantic	wikidata
 葊	菴	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -388,6 +392,7 @@
 葠	𦺭	W	>:shuowen	opencc
 葠	𮑵	W	>:variant	wikidata
 葠	参	ws	>:simplified	cjkvi-variants
+葡	⿱艹⿹勹포	Wi	>:ids-variant	rcc	R+0873
 葡	備	W	<:variant	cjkvi-variants
 葡	𮑱	W	>:variant	wikidata
 葡	俻	-	<:reduction	mj-shrink-map
@@ -398,6 +403,7 @@
 董	𦱦	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 董	菫	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 董	蕫	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+董	𦬕	W	<:variant	rcc	R+07A4
 董	荲	-	<:reduction	mj-shrink-map
 葤	薵	W	>:variant	cjkvi-variants
 葤	荮	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
@@ -503,6 +509,7 @@
 葷	莗	-	<:reduction	mj-shrink-map
 葸	𦷚	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 葸	𤟧	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+葸	⿳䒑旧心	Wi	>:ids-variant	rcc	R+1139
 葸	𰱥	W	>:variant	wikidata
 葸	諰	W	>:variant	cjkvi-variants
 葸	鰓	-	=:borrowed	cjkvi-variants
@@ -590,9 +597,9 @@
 蒙	𰭒	W	>:variant	wikidata
 蒙	𮟔	W	>:variant	wikidata
 蒙	𽋤	W	>:small-seal	unicode-ucd
-蒙	懞	ws	=:overlap,<:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,unihan,wikidata,yitizi
-蒙	矇	ws	=:borrowed,=:overlap,<:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,unihan,wikidata,yitizi
-蒙	濛	ws	<:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,unihan,wikidata
+蒙	懞	ws	=:overlap,<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A00
+蒙	矇	ws	=:borrowed,=:overlap,<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,rcc,unihan,wikidata,yitizi	R+1A00
+蒙	濛	ws	<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,rcc,unihan,wikidata	R+1A00
 蒙	𰰡	ws	>:simplified,<:specialized-semantic,>:specialized-semantic	unihan,wikidata
 蒙	氋	-	<:reduction	mj-shrink-map
 蒙	霥	-	<:reduction	mj-shrink-map
@@ -604,6 +611,7 @@
 蒚	鬲	-	>:reduction	mj-shrink-map
 蒛	缺	-	>:reduction	mj-shrink-map
 蒜	䔉	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+蒜	⿱艹⿱示祘	Wi	>:ids-variant	rcc	R+14DC
 蒜	𽋒	W	>:small-seal	unicode-ucd
 蒝	𽉎	W	>:small-seal	unicode-ucd
 蒝	原	-	>:reduction	mj-shrink-map
@@ -675,6 +683,7 @@
 蒰	般	-	>:reduction	mj-shrink-map
 蒰	葮	-	>:reduction	mj-shrink-map
 蒱	蒲	-	>:reduction	mj-shrink-map
+蒲	⿰亻⿱去毋	Wi	>:ids-variant	rcc	R+0B0D
 蒲	𬈩	W	>:variant	wikidata
 蒲	𭳘	W	>:variant	wikidata
 蒲	莆	W	=:equivalent	yitizi
@@ -701,6 +710,7 @@
 蒸	𮑶	W	<:reduction,>:variant	mj-shrink-map,wikidata
 蒸	𩟘	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 蒸	𭵱	W	>:variant	wikidata
+蒸	𦭒	W	<:variant	rcc	R+14D4
 蒸	𦲶	W	>:variant	wikidata
 蒸	𦻛	W	>:variant	wikidata
 蒸	𮩈	W	>:variant	wikidata
@@ -718,6 +728,7 @@
 蒼	𡶍	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 蒼	芲	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 蒼	𦾝	W	>:variant	cjkvi-variants,wikidata
+蒼	⿳一太⿱⿻[1:]丿𫜹口	Wi	>:ids-variant	rcc	R+0AAE
 蒼	𬝑	W	>:variant	wikidata
 蒼	𽉪	W	>:small-seal	unicode-ucd
 蒼	苍	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
@@ -816,6 +827,7 @@
 蓑	簔	W	<:variant	cjkvi-variants,wikidata
 蓑	𮏣	W	<:reduction,>:variant	mj-shrink-map,wikidata
 蓑	衰	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+蓑	⿱古冄	Wi	>:ids-variant	rcc	R+0B9D
 蓑	莎	W	<:variant	cjkvi-variants
 蓑	𰱪	W	>:variant	wikidata
 蓑	簑	ws	=:equivalent,<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,opencc,wikidata,yitizi
@@ -893,6 +905,7 @@
 蓱	蓱	W	<:compatibility,=:overlap,>:variant	cjkvi-variants,unicode-ucd,yitizi
 蓱	𧁕	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 蓱	䓑	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
+蓱	⿱艹屏	Wi	>:ids-variant	rcc	R+175D
 蓱	荓	W	<:variant	cjkvi-variants
 蓱	𽋚	W	>:small-seal	unicode-ucd
 蓱	苹	-	=:borrowed	cjkvi-variants

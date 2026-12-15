@@ -261,7 +261,7 @@
 渹	訇	W	=:overlap,=:semantic	unihan,yitizi
 渹	㵾	W	<:variant	cjkvi-variants
 渹	𤃫	W	>:variant	cjkvi-variants
-渺	𡙎	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+渺	𡙎	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	cjkvi-variants,rcc,wikidata	R+1086
 渺	𢡾	W	>:variant	cjkvi-variants
 渺	淼	ws	<:simplified,<:variant	cjkvi-variants,opencc
 渺	𣺌	ws	<:simplified,>:variant	cjkvi-variants,wikidata
@@ -376,6 +376,7 @@
 湔	灒	W	>:variant	cjkvi-variants
 湔	盞	W	>:variant	cjkvi-variants
 湕	徤	-	>:reduction	mj-shrink-map
+湖	⿰山胡	Wi	>:ids-variant	rcc	R+153F
 湖	𿂀	W	>:small-seal	unicode-ucd
 湖	㾰	-	<:reduction	mj-shrink-map
 湗	葑	W	>:variant	cjkvi-variants,wikidata
@@ -422,6 +423,7 @@
 湣	㱪	-	<:reduction	mj-shrink-map
 湥	揬	-	>:reduction	mj-shrink-map
 湦	惺	-	>:reduction	mj-shrink-map
+湧	⿰氵⿱五男	Wi	>:ids-variant	rcc	R+0C0A
 湧	𭱷	W	>:variant	wikidata
 湧	涌	ws	=:equivalent,<:reduction,=:semantic,>:shuowen,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,hng-basic-data,mj-shrink-map,opencc,unihan,wikidata,yitizi
 湩	𠄉	W	>:variant	cjkvi-variants,wikidata
@@ -550,7 +552,8 @@
 源	厵	W	=:equivalent,<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
 源	厡	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 源	𠫐	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-源	𠫒	W	>:variant	cjkvi-variants,wikidata
+源	𠫒	W	<:variant,>:variant	cjkvi-variants,rcc,wikidata	R+12C5
+源	⿱𠩺⿰𠩺𠩺	Wi	>:ids-variant	rcc	R+12B0
 源	𣸼	W	>:variant	wikidata
 源	𨻣	W	>:variant	wikidata
 源	𠩠	-	<:reduction	mj-shrink-map
@@ -812,10 +815,12 @@
 滇	𾽰	W	>:small-seal	unicode-ucd
 滈	𤀰	W	>:variant	cjkvi-variants,wikidata
 滈	瀥	W	>:variant	cjkvi-variants,wikidata
+滈	⿰⿳一𭕄久号	Wi	>:ids-variant	rcc	R+07F2
 滈	鎬	W	>:variant	cjkvi-variants
 滈	𿃁	W	>:small-seal	unicode-ucd
 滉	𭲄	W	<:reduction,>:variant	mj-shrink-map,wikidata
 滉	潢	W	>:variant	cjkvi-variants
+滊	⿰米気	Wi	>:ids-variant	rcc	R+0C2D
 滊	汽	W	<:variant	cjkvi-variants
 滋	𣳯	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 滋	𤀮	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -864,6 +869,7 @@
 滓	㱰	-	<:reduction	mj-shrink-map
 滔	㴞	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 滔	𣵥	W	>:variant	cjkvi-variants,wikidata
+滔	⿰氵盃	Wi	>:ids-variant	rcc	R+1592
 滔	𿀂	W	>:small-seal	unicode-ucd
 滔	叨	-	<:variant	cjkvi-variants
 滔	謟	-	=:borrowed	cjkvi-variants
@@ -1025,6 +1031,7 @@
 滿	𭱽	W	<:reduction,>:variant	mj-shrink-map,wikidata
 滿	𭲞	W	<:reduction,>:variant	mj-shrink-map,wikidata
 滿	𭳓	W	<:reduction,>:variant	mj-shrink-map,wikidata
+滿	⿰氵⿱八雨	Wi	>:ids-variant	rcc	R+0B4B
 滿	𭰯	W	>:variant	wikidata
 滿	𭱎	W	>:variant	wikidata
 滿	𣺏	W	>:variant	wikidata
