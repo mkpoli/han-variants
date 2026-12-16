@@ -2,7 +2,7 @@
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { join } from 'node:path'
-import { createVariantStore, type VariantStore } from './index'
+import { createVariantStore, type VariantStore } from './index.js'
 
 export const DEFAULT_BLOCKS_DIR = fileURLToPath(new URL('../data/blocks', import.meta.url))
 export const DEFAULT_IDS_DIR = fileURLToPath(new URL('../data/ids', import.meta.url))

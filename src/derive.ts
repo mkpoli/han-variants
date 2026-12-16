@@ -1,7 +1,7 @@
 // Structural 異寫字 (editorial / derived tier) engine: generates 1-step component-substituted
 // and layout-alternated IDS forms from attested `components.tsv` and `layouts.tsv` rules.
 // Kept strictly separate from attested variant blocks to preserve source fidelity.
-import type { ComponentSubstitution, LayoutAlternation } from './components'
+import type { ComponentSubstitution, LayoutAlternation } from './components.js'
 
 export type DerivedVariant = {
   /** Derived IDS string. */
