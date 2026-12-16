@@ -27,7 +27,7 @@
 笋	𥰴	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 笋	𥰿	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 笋	榫	W	<:variant	cjkvi-variants
-笋	筍	ws	=:overlap,>:reduction,=:semantic,<:simplified,>:variant	cjkvi-variants,hng-basic-data,mj-shrink-map,opencc,unihan,wikidata,yitizi
+笋	筍	ws	=:overlap,>:reduction,=:semantic,<:simplified,<:variant,>:variant	cbeta,cjkvi-variants,hng-basic-data,mj-shrink-map,opencc,tongyong-guifan,unihan,wikidata,yitizi	CB01788; moe:a03003-001
 笋	𥬁	-	<:reduction	mj-shrink-map
 笋	𥳦	-	<:reduction	mj-shrink-map
 笌	芽	-	>:reduction	mj-shrink-map
@@ -43,24 +43,26 @@
 笐	𮅂	W	>:variant	wikidata
 笐	𽴠	W	>:small-seal	unicode-ucd
 笐	亢	-	>:reduction	mj-shrink-map
-笑	𥬇	W	=:overlap,<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
+笑	𥬇	W	=:overlap,<:reduction,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata,yitizi	CB20158; moe:a02989-004
+笑	㗛	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB00764; moe:a02989-005
 笑	关	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-笑	㗛	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+笑	𭉋	W	>:variant	cbeta,wikidata	CB01510; moe:a02989-011
 笑	𠺑	W	>:variant	cjkvi-variants,wikidata
+笑	𭊔	W	>:variant	cbeta,wikidata	CB14269; moe:a02989-016
+笑	⿱𫡑丂	Wi	>:ids-variant	glyphwiki
 笑	𭈎	W	>:variant	wikidata
-笑	𭉋	W	>:variant	wikidata
+笑	𠸍	W	>:variant	cbeta	CB03032
 笑	㗝	W	<:variant	wikidata
-笑	𭊔	W	>:variant	wikidata
 笑	𰩶	W	>:variant	wikidata
 笑	𰩾	W	>:variant	wikidata
 笑	𽶣	W	>:small-seal	unicode-ucd
-笑	咲	ws	=:equivalent,=:semantic,<:simplified,<:variant	cjkvi-variants,unihan,wikidata,yitizi
+笑	咲	ws	=:equivalent,=:semantic,<:simplified,<:variant,>:variant	cbeta,cjkvi-variants,unihan,wikidata,yitizi	CB01170
 笑	𰩬	w	<:specialized-semantic,>:specialized-semantic	wikidata
 笑	䇜	-	<:reduction	mj-shrink-map
 笒	筨	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 笓	篦	W	=:overlap,>:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
 笓	𦊁	W	>:variant	cjkvi-variants,wikidata
-笔	筆	ws	=:overlap,>:reduction,=:semantic,<:simplified,>:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
+笔	筆	ws	=:overlap,>:reduction,=:semantic,<:simplified,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi	CB01339; moe:a02999-001
 笕	筧	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 笖	苡	-	>:reduction	mj-shrink-map
 笗	苳	-	>:reduction	mj-shrink-map
@@ -76,6 +78,7 @@
 笚	筪	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 笛	篴	W	=:overlap,<:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
 笛	𥳤	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+笛	⿱𥫗田	Wi	>:ids-variant	glyphwiki	toki-01069370
 笛	𥴦	W	>:variant	cjkvi-variants
 笛	𽶔	W	>:small-seal	unicode-ucd
 笛	𮆀	w	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -85,13 +88,14 @@
 笝	䇱	W	<:variant	cjkvi-variants,wikidata
 笝	䈫	W	<:variant	cjkvi-variants
 笝	箇	-	>:reduction	mj-shrink-map
-笞	𢲹	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+笞	𢲹	W	<:reduction,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB00939; moe:a02996-001
 笞	𣘜	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 笞	抬	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 笞	𽶄	W	>:small-seal	unicode-ucd
 笞	治	-	=:borrowed	cjkvi-variants
 笞	㾂	-	<:reduction	mj-shrink-map
-笟	箍	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+笟	箍	W	>:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB05275; moe:b03218-001
+笠	⿱⺍立	Wi	>:ids-variant	glyphwiki
 笠	笠	W	<:compatibility	unicode-ucd
 笠	𽵶	W	>:small-seal	unicode-ucd
 笠	笈	-	<:variant	cjkvi-variants
@@ -100,9 +104,11 @@
 笢	𽴒	W	>:small-seal	unicode-ucd
 笤	苕	-	>:reduction	mj-shrink-map
 笥	𥯱	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-笥	𦭡	W	>:variant	wikidata
+笥	𦭡	W	>:variant	cbeta,wikidata	CB11707; moe:b03178-002
 笥	𽴾	W	>:small-seal	unicode-ucd
 符	苻	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+符	⿱𭕄付	Wi	>:ids-variant	glyphwiki
+符	⿱𥫗仅	Wi	>:ids-variant	glyphwiki
 符	𮅟	W	>:variant	wikidata
 符	𮕶	W	>:variant	wikidata
 符	𽴥	W	>:small-seal	unicode-ucd
@@ -111,6 +117,7 @@
 符	浮	-	=:borrowed	cjkvi-variants
 符	䒀	-	<:reduction	mj-shrink-map
 笧	冊	W	<:variant	cjkvi-variants,wikidata
+笧	⿱艹𭁨	Wi	>:ids-variant	glyphwiki
 笧	册	W	<:variant	cjkvi-variants
 笧	策	W	>:variant	cjkvi-variants
 笧	𥮫	W	>:variant	cjkvi-variants
@@ -119,15 +126,16 @@
 笧	𥬰	-	<:reduction	mj-shrink-map
 笧	䈀	-	<:reduction	mj-shrink-map
 笧	䈛	-	<:reduction	mj-shrink-map
+笨	㤓	W	<:variant,>:variant	cbeta,cjkvi-variants,wikidata	CB16220; moe:a02991-002
 笨	体	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 笨	𡍋	W	>:variant	cjkvi-variants,wikidata
 笨	𡿶	W	>:variant	cjkvi-variants,wikidata
 笨	㤒	W	=:overlap,=:semantic	unihan,yitizi
-笨	㤓	W	<:variant	cjkvi-variants,wikidata
 笨	𢜘	W	>:variant	cjkvi-variants,wikidata
+笨	⿱𥫗𫢉	Wi	>:ids-variant	glyphwiki
 笨	𽴓	W	>:small-seal	unicode-ucd
+笩	筏	W	>:reduction,<:variant	cbeta,mj-shrink-map	CB05100; moe:b03855-001,c09522
 笩	茷	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
-笩	筏	W	>:reduction	mj-shrink-map
 笪	担	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 笪	𥭧	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 笪	笡	W	=:non-cognate,<:variant	cjkvi-variants
@@ -136,6 +144,10 @@
 第	㐧	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 第	苐	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 第	𮅏	W	<:reduction,>:variant	mj-shrink-map,wikidata
+第	⿱竹弟	Wi	>:ids-variant	glyphwiki
+第	⿹兯丿	Wi	>:ids-variant	glyphwiki	unstable-bsh-f0e5
+第	⿹节丿	Wi	>:ids-variant	glyphwiki
+第	⿻𬺱弓	Wi	>:ids-variant	glyphwiki
 第	弟	W	=:borrowed,<:variant	cjkvi-variants
 第	𽶥	W	>:small-seal	unicode-ucd
 笭	䉖	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -161,13 +173,14 @@
 笳	䈔	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 笳	家	-	<:variant	cjkvi-variants
 笳	葭	-	=:borrowed	cjkvi-variants
+笴	𥯽	W	>:variant	cbeta,cjkvi-variants,wikidata	CB12433; moe:b03177-001
 笴	𣘠	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
-笴	𥯽	W	>:variant	cjkvi-variants,wikidata
 笴	簳	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 笴	杆	W	<:variant	cjkvi-variants
 笴	槁	W	<:variant	cjkvi-variants
 笴	竿	W	<:variant	cjkvi-variants
 笵	範	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map
+笵	⿱𥫗𣲆	Wi	>:ids-variant	glyphwiki
 笵	𽴣	W	>:small-seal	unicode-ucd
 笵	䇵	-	<:reduction	mj-shrink-map
 笵	䈃	-	<:reduction	mj-shrink-map
@@ -178,13 +191,15 @@
 笶	𥎨	-	<:reduction	mj-shrink-map
 笶	䒨	-	<:reduction	mj-shrink-map
 笶	𦳊	-	<:reduction	mj-shrink-map
+笷	⿱𥫗夘	Wi	>:ids-variant	glyphwiki
 笷	茆	-	>:reduction	mj-shrink-map
 笸	箥	W	>:variant	cjkvi-variants,wikidata
 笸	叵	-	>:reduction	mj-shrink-map
+笹	⿱⿰亽亽世	Wi	>:ids-variant	glyphwiki,rcc	R+0C0E
 笹	𮅉	W	<:reduction,>:variant	mj-shrink-map,wikidata
-笹	⿱⿰亽亽世	Wi	>:ids-variant	rcc	R+0C0E
+笹	⿱𥫗㔺	Wi	>:ids-variant	glyphwiki
 笺	䇳	W	<:variant	cjkvi-variants
-笺	箋	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+笺	箋	ws	<:simplified,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,yitizi
 笺	椾	ws	<:simplified	cjkvi-variants
 笺	牋	ws	<:simplified	cjkvi-variants
 笻	筇	W	=:equivalent,>:reduction,>:variant	cjkvi-variants,mj-shrink-map,yitizi
@@ -201,38 +216,50 @@
 筂	䶵	W	<:variant	cjkvi-variants
 筃	茵	W	>:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筄	𥬻	W	>:variant	cjkvi-variants,wikidata
+筄	⿱竹⿻儿⿰冫三	Wi	>:ids-variant	glyphwiki
 筄	窕	-	>:reduction	mj-shrink-map
 筅	箲	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筅	𥬗	W	=:non-cognate,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 筆	𡭩	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筆	茟	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+筆	⿱⺍⿻䒑丰	Wi	>:ids-variant	glyphwiki
 筆	𽣄	W	>:small-seal	unicode-ucd
-筆	笔	ws	=:overlap,<:reduction,=:semantic,>:simplified,<:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
+筆	笔	ws	=:overlap,<:reduction,=:semantic,>:simplified,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi	CB01339; moe:a02999-001
 筆	㻶	-	<:reduction	mj-shrink-map
 筇	笻	W	=:equivalent,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,yitizi
 筈	筶	-	<:reduction	mj-shrink-map
 筈	䒷	-	<:reduction	mj-shrink-map
+等	䒭	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB30975; moe:a02997-004
 等	䓁	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,rcc,wikidata	R+0775
 等	𡬝	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 等	𢌭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-等	䒭	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 等	𡬦	W	>:variant	cjkvi-variants,wikidata
 等	戥	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 等	朩	W	=:equivalent,<:specialized-semantic,>:specialized-semantic	wikidata,yitizi
+等	⿰等亇	Wi	>:ids-variant	glyphwiki
+等	⿱业寺	Wi	>:ids-variant	glyphwiki
+等	⿱艹⿹亍丶	Wi	>:ids-variant	glyphwiki
+等	⿱艹寸	Wi	>:ids-variant	glyphwiki
+等	⿱芏寸	Wi	>:ids-variant	cbeta	CB21717; moe:a02997-001
+等	⿺扌丶	Wi	>:ids-variant	glyphwiki	sdjt-05380
+等	⿻⿻⿻乛亅丶丶	Wi	>:ids-variant	glyphwiki
+等	⿻扌丶	Wi	>:ids-variant	glyphwiki
+等	𱽍	W	>:variant	cbeta	CB32247; moe:a02997-014
 等	𽴢	W	>:small-seal	unicode-ucd
 等	𠾡	-	>:variant	cjkvi-variants
 筊	珓	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 筊	笅	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
-筊	䉰	W	<:variant	cjkvi-variants
+筊	䉰	W	<:variant,>:variant	cbeta,cjkvi-variants	CB16226; moe:c09962,b03192-002
 筊	𽵦	W	>:small-seal	unicode-ucd
+筋	䈥	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB05424; moe:a03004-001
 筋	觔	W	=:equivalent,<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
-筋	䈥	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 筋	竻	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
+筋	荕	W	>:variant	cbeta,cjkvi-variants	CB00686; moe:a03004-008_1
+筋	𮏴	W	>:variant	cbeta,wikidata	CB01506; moe:a03004-004
+筋	⿰筋𡿨	Wi	>:ids-variant	glyphwiki
 筋	𥴤	W	>:variant	cjkvi-variants
 筋	肋	W	>:variant	cjkvi-variants
 筋	𦞬	W	>:variant	cjkvi-variants
-筋	荕	W	>:variant	cjkvi-variants
-筋	𮏴	W	>:variant	wikidata
 筋	𽱯	W	>:small-seal	unicode-ucd
 筋	𦬰	-	>:variant	cjkvi-variants
 筌	𥮡	W	>:variant	cjkvi-variants,wikidata
@@ -247,22 +274,24 @@
 筍	𬕇	W	>:variant	wikidata
 筍	𮆖	W	>:variant	wikidata
 筍	𽴋	W	>:small-seal	unicode-ucd
-筍	笋	ws	=:overlap,<:reduction,=:semantic,>:simplified,<:variant	cjkvi-variants,hng-basic-data,mj-shrink-map,opencc,unihan,wikidata,yitizi
+筍	笋	ws	=:overlap,<:reduction,=:semantic,>:simplified,<:variant,>:variant	cbeta,cjkvi-variants,hng-basic-data,mj-shrink-map,opencc,tongyong-guifan,unihan,wikidata,yitizi	CB01788; moe:a03003-001
 筏	𦨷	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筏	橃	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
+筏	笩	W	<:reduction,>:variant	cbeta,mj-shrink-map	CB05100; moe:b03855-001,c09522
 筏	𦪑	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-筏	笩	W	<:reduction	mj-shrink-map
 筏	栰	ws	=:overlap,<:reduction,=:semantic,<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
 筐	筺	W	=:equivalent,<:reduction,>:variant	cjkvi-variants,hng-basic-data,mj-shrink-map,yitizi
 筐	匡	W	<:specialized-semantic,<:variant	cjkvi-variants,wikidata
 筐	𥮟	W	>:variant	cjkvi-variants,wikidata
+筐	⿱𥫗匚	Wi	>:ids-variant	glyphwiki
+筐	⿱𥫗𠤵	Wi	>:ids-variant	glyphwiki
 筐	𫧖	W	>:variant	wikidata
 筐	𨦑	W	>:variant	wikidata
 筐	𿖠	W	>:small-seal	unicode-ucd
 筐	䒰	-	<:reduction	mj-shrink-map
 筑	𣽆	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+筑	𥬑	W	>:variant	cbeta,cjkvi-variants,wikidata	CB33266; moe:b03194-001
 筑	𥬾	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-筑	𥬑	W	>:variant	cjkvi-variants,wikidata
 筑	𥬶	W	>:variant	cjkvi-variants,wikidata
 筑	𭹥	W	>:variant	wikidata
 筑	𽶕	W	>:small-seal	unicode-ucd
@@ -280,37 +309,45 @@
 答	譗	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 答	𣌭	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 答	畗	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
+答	⿱⿻⿻⿻乛人丶一口	Wi	>:ids-variant	glyphwiki
+答	⿳八一㕣	Wi	>:ids-variant	glyphwiki
+答	⿳𥫗𠆢口	Wi	>:ids-variant	glyphwiki
 答	嗒	W	<:variant	cjkvi-variants
+策	䇿	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB15081; moe:a02998-001
 策	𠞁	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 策	𠞦	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 策	𠷽	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 策	𢄆	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-策	䇿	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 策	箣	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 策	𥳯	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+策	萗	W	>:variant	cbeta,cjkvi-variants,wikidata	CB18210; moe:a02998-021_1
 策	敇	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 策	𥫪	W	>:variant	cjkvi-variants,wikidata
 策	䇲	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 策	𥮫	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 策	𥮮	W	>:variant	cjkvi-variants,wikidata
+策	𥮵	W	>:variant	cbeta,wikidata	CB04572; moe:a02998-018
 策	𥯻	W	>:variant	cjkvi-variants,wikidata
-策	萗	W	>:variant	cjkvi-variants,wikidata
+策	⿱𥫗𠖀	Wi	>:ids-variant	glyphwiki
+策	⿱𥫗𣎾	Wi	>:ids-variant	glyphwiki
+策	⿱𥫗片	Wi	>:ids-variant	glyphwiki
 策	册	W	<:variant	cjkvi-variants
 策	𭣯	W	<:reduction	mj-shrink-map
 策	敕	W	<:variant	cjkvi-variants
 策	笧	W	<:variant	cjkvi-variants
 策	𥬰	W	>:variant	cjkvi-variants
-策	𥮵	W	>:variant	wikidata
 策	𬕕	W	>:variant	wikidata
+策	𮏯	W	>:variant	cbeta	CB08944; moe:a02998-003_1
 策	赦	W	>:variant	cjkvi-variants
 策	𽵻	W	>:small-seal	unicode-ucd
-策	筞	ws	=:equivalent,<:reduction,<:simplified,>:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
+策	筞	ws	=:equivalent,<:reduction,<:simplified,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata,yitizi	CB04571; moe:a02998-005_1
 策	筴	ws	<:simplified,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 策	憡	-	<:reduction	mj-shrink-map
 策	㩍	-	<:reduction	mj-shrink-map
 策	茦	-	<:reduction	mj-shrink-map
 策	𫇿	w	<:specialized-semantic,>:specialized-semantic	wikidata
 策	鏼	-	<:reduction	mj-shrink-map
+筗	⿱䒑⿰亻⿱一申	Wi	>:ids-variant	glyphwiki
 筘	箝	-	>:reduction	mj-shrink-map
 筘	芶	-	>:variant	cjkvi-variants
 筚	篳	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
@@ -318,11 +355,11 @@
 筛	浉	-	<:variant	cjkvi-variants
 筜	簹	ws	<:simplified	cjkvi-variants,opencc,unihan,yitizi
 筝	箏	ws	=:non-cognate,>:reduction,<:simplified,>:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
-筞	策	ws	=:equivalent,>:reduction,>:simplified,<:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
+筞	策	ws	=:equivalent,>:reduction,>:simplified,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata,yitizi	CB04571; moe:a02998-005_1
 筞	筴	-	>:reduction	mj-shrink-map
 筟	𽴭	W	>:small-seal	unicode-ucd
 筟	莩	-	>:reduction	mj-shrink-map
-筠	𥭀	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+筠	𥭀	W	<:specialized-semantic,>:specialized-semantic,>:variant	cbeta,cjkvi-variants,wikidata	CB34934; moe:A03008-001
 筠	𮅀	W	>:variant	wikidata
 筠	𽶧	W	>:small-seal	unicode-ucd
 筠	𰩿	w	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -332,7 +369,7 @@
 筡	荼	-	>:reduction	mj-shrink-map
 筢	把	-	>:reduction	mj-shrink-map
 筢	笆	-	>:reduction	mj-shrink-map
-筣	䉫	W	<:variant	cjkvi-variants,wikidata
+筣	䉫	W	<:variant,>:variant	cbeta,cjkvi-variants,wikidata	CB34763; moe:C09592-001
 筣	籬	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map
 筣	𫔣	W	>:variant	cjkvi-variants,wikidata
 筤	𮅐	W	>:variant	wikidata
@@ -367,10 +404,12 @@
 筪	匣	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 筪	笚	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 筫	質	W	>:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+筫	⿱𥫗贝	Wi	>:ids-variant	glyphwiki	bouyei-00608
 筭	算	W	=:borrowed,=:overlap,>:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
 筭	𢌺	W	>:variant	cjkvi-variants,wikidata
 筭	祘	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 筭	𥳪	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+筭	⿱⺍弄	Wi	>:ids-variant	glyphwiki
 筭	𡀜	W	>:variant	wikidata
 筭	𥫫	W	>:variant	wikidata
 筭	𮵬	W	>:variant	wikidata
@@ -384,12 +423,16 @@
 筮	𥷂	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筮	莁	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筮	𥰰	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+筮	⿱竹⿻工叹	Wi	>:ids-variant	glyphwiki
 筮	𥵼	W	>:variant	wikidata
 筮	𡋍	w	<:specialized-semantic,>:specialized-semantic	wikidata
 筮	䇰	-	<:reduction	mj-shrink-map
 筮	𥭭	-	=:non-cognate	cjkvi-variants
 筮	逝	-	=:borrowed	cjkvi-variants
-筯	箸	ws	=:overlap,=:semantic,>:simplified,>:variant	cjkvi-variants,unihan,wikidata,yitizi
+筯	⿱竹𦔳	Wi	>:ids-variant	glyphwiki
+筯	⿱𥫗㫑	Wi	>:ids-variant	glyphwiki
+筯	⿱𥫗𦔳	Wi	>:ids-variant	glyphwiki
+筯	箸	ws	=:overlap,=:semantic,>:simplified,<:variant,>:variant	cbeta,cjkvi-variants,unihan,wikidata,yitizi	CB00552; moe:b03216-001
 筰	𥯭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 筰	𦁎	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 筰	笮	W	=:borrowed,<:variant	cjkvi-variants
@@ -406,6 +449,7 @@
 筲	𥳓	W	>:variant	cjkvi-variants
 筲	䈰	ws	<:reduction,<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 筲	摷	-	<:variant	cjkvi-variants
+筳	𮅚	W	>:variant	cbeta	CB02085
 筳	𮞺	W	>:variant	wikidata
 筳	𽴫	W	>:small-seal	unicode-ucd
 筳	挺	-	=:borrowed	cjkvi-variants
@@ -434,6 +478,8 @@
 签	籤	ws	=:equivalent,<:simplified,<:specialized-semantic,>:specialized-semantic	cjkvi-variants,opencc,unihan,wikidata,yitizi
 筿	筱	W	=:equivalent,<:variant	cjkvi-variants,yitizi
 筿	篠	ws	=:equivalent,>:reduction,<:simplified,>:variant	cjkvi-variants,mj-shrink-map,opencc,yitizi
+简	⿱𭕄间	Wi	>:ids-variant	glyphwiki
+简	⿱竹⿱丶𠕌	Wi	>:ids-variant	glyphwiki
 简	簡	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 箁	䈬	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 箁	𬕃	W	>:variant	wikidata
@@ -450,12 +496,16 @@
 箄	𨲋	W	>:variant	cjkvi-variants
 箄	𨲥	W	>:variant	cjkvi-variants
 箄	𽵁	W	>:small-seal	unicode-ucd
+箅	⿱𥫗𢌿	Wi	>:ids-variant	glyphwiki	extf-05477
 箅	箄	W	<:variant	cjkvi-variants
 箅	𽴺	W	>:small-seal	unicode-ucd
-箆	篦	W	=:equivalent,>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
+箆	篦	W	=:equivalent,>:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata,yitizi	CB31325; moe:b03247-001
 箆	𫞾	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+箆	⿱笍比	Wi	>:ids-variant	glyphwiki	extd-06033
+箆	⿳𥫗囚比	Wi	>:ids-variant	glyphwiki	extd-06053
 箆	萞	-	<:reduction	mj-shrink-map
 箇	個	W	=:overlap,=:semantic,<:shuowen,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+箇	⿰箇𡿨	Wi	>:ids-variant	glyphwiki
 箇	ヶ	W	<:variant	cjkvi-variants
 箇	𮈗	W	>:variant	wikidata
 箇	𽵤	W	>:small-seal	unicode-ucd
@@ -463,8 +513,8 @@
 箇	笝	-	<:reduction	mj-shrink-map
 箇	䍛	-	<:reduction	mj-shrink-map
 箇	䓢	-	<:reduction	mj-shrink-map
+箈	䈚	W	<:variant,>:variant	cbeta,cjkvi-variants,wikidata	CB06630; moe:b03211-001
 箈	𥭜	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
-箈	䈚	W	<:variant	cjkvi-variants,wikidata
 箈	苔	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map
 箈	䈢	W	<:variant	cjkvi-variants
 箉	𮅦	W	>:variant	wikidata
@@ -474,7 +524,7 @@
 箋	䇳	W	<:variant	cjkvi-variants,wikidata
 箋	揃	W	<:variant	cjkvi-variants
 箋	𽴤	W	>:small-seal	unicode-ucd
-箋	笺	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+箋	笺	ws	>:simplified,<:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,yitizi
 箋	䉔	-	<:reduction	mj-shrink-map
 箋	菚	-	<:reduction	mj-shrink-map
 箋	䔐	-	<:reduction	mj-shrink-map
@@ -484,12 +534,15 @@
 箌	𥵢	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 箌	𥵤	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 箌	菿	W	>:variant	cjkvi-variants
-箍	笟	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+箍	笟	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB05275; moe:b03218-001
 箍	箛	W	=:overlap,=:semantic	unihan,yitizi
+箍	⿰扌𫁹	Wi	>:ids-variant	glyphwiki
+箍	⿻〇十	Wi	>:ids-variant	glyphwiki
 箎	篪	W	=:overlap,>:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
 箎	䶵	W	<:variant	cjkvi-variants
 箎	𪛔	W	>:variant	cjkvi-variants
 箏	𩗲	W	>:variant	cjkvi-variants,wikidata
+箏	⿱𥫗⿳⿰珄王八弓	Wi	>:ids-variant	glyphwiki
 箏	⿱𥫛夫	Wi	>:ids-variant	rcc	R+0B17
 箏	𬘈	W	>:variant	wikidata
 箏	𽶖	W	>:small-seal	unicode-ucd
@@ -499,7 +552,7 @@
 箑	𥯦	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 箑	𽵩	W	>:small-seal	unicode-ucd
 箑	萐	-	<:reduction	mj-shrink-map
-箒	帚	ws	=:overlap,=:semantic,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,unihan,wikidata,yitizi
+箒	帚	ws	=:overlap,=:semantic,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cbeta,cjkvi-variants,unihan,wikidata,yitizi	CB17330
 箒	𬝉	w	<:specialized-semantic,>:specialized-semantic	wikidata
 箓	簏	W	>:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 箓	𥭼	W	=:spoofing,>:variant	cjkvi-variants,unihan
@@ -529,6 +582,8 @@
 箕	𦋊	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 箕	𠵶	W	>:variant	cjkvi-variants,wikidata
 箕	萁	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+箕	⿰箕𡿨	Wi	>:ids-variant	glyphwiki
+箕	⿱巛㐁	Wi	>:ids-variant	glyphwiki
 箕	⿳罒𦝁罒	Wi	>:ids-variant	rcc	R+09D0
 箕	其	W	<:variant	cjkvi-variants
 箕	𢌰	W	>:variant	wikidata
@@ -542,13 +597,17 @@
 箕	鸡	-	>:variant	cjkvi-variants
 箖	籃	W	=:overlap,=:semantic	unihan,yitizi
 算	筭	W	=:borrowed,=:overlap,<:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
+算	𥮅	W	<:reduction,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB32437; moe:a03013-002
 算	祘	W	=:equivalent,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata,yitizi
 算	笇	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-算	𥮅	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+算	𮅕	W	<:reduction,>:variant	cbeta,mj-shrink-map,wikidata	CB08579; moe:a03013-016
 算	𥳪	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 算	𢌺	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 算	𥬷	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
-算	𮅕	W	<:reduction,>:variant	mj-shrink-map,wikidata
+算	⿱竹㫒	Wi	>:ids-variant	glyphwiki
+算	⿱竹狊	Wi	>:ids-variant	glyphwiki
+算	⿱𥫗㫒	Wi	>:ids-variant	glyphwiki	jgj-006240
+算	⿳竹祘廾	Wi	>:ids-variant	glyphwiki
 算	撰	W	<:variant	cjkvi-variants
 算	𥫫	W	>:variant	wikidata
 算	𰩯	W	>:variant	wikidata
@@ -566,11 +625,13 @@
 箘	䇱	-	<:reduction	mj-shrink-map
 箙	𥵩	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 箙	𩋟	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+箙	⿰氵魔	Wi	>:ids-variant	glyphwiki
 箙	服	W	<:variant	cjkvi-variants
 箙	𤰈	W	>:variant	cjkvi-variants
 箙	韛	W	>:variant	cjkvi-variants
 箙	𽶀	W	>:small-seal	unicode-ucd
 箚	剳	W	=:equivalent,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata,yitizi
+箚	⿰合刂	Wi	>:ids-variant	glyphwiki
 箚	𭄕	W	>:variant	wikidata
 箚	劄	ws	>:simplified,<:variant	cjkvi-variants,opencc,wikidata
 箚	札	ws	=:equivalent,>:simplified	opencc,yitizi
@@ -590,6 +651,7 @@
 箝	㟛	-	<:reduction	mj-shrink-map
 箝	筘	-	<:reduction	mj-shrink-map
 箞	𮅒	W	<:reduction,>:variant	mj-shrink-map,wikidata
+箞	⿳𥫗大己	Wi	>:ids-variant	glyphwiki
 箞	㒽	-	<:reduction	mj-shrink-map
 箞	㟡	-	<:reduction	mj-shrink-map
 箞	菤	-	<:reduction	mj-shrink-map
@@ -601,6 +663,8 @@
 箠	棰	ws	>:simplified,<:variant	cjkvi-variants
 管	𥭨	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 管	菅	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+管	⿱𥫗宮	Wi	>:ids-variant	glyphwiki	toki-01070050
+管	⿳𥫗宀𠯭	Wi	>:ids-variant	glyphwiki	toki-01070080
 管	⿳艹冖⿰丨又	Wi	>:ids-variant	rcc	R+1A0C
 管	𬋩	W	>:variant	wikidata
 管	琯	W	<:variant	cjkvi-variants
@@ -634,6 +698,7 @@
 箭	𥰸	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 箭	𥲫	W	>:variant	cjkvi-variants,wikidata
 箭	翦	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+箭	⿱𥫗歬	Wi	>:ids-variant	glyphwiki
 箭	𬕰	W	>:variant	wikidata
 箭	晉	-	=:borrowed	cjkvi-variants
 箮	喧	-	<:variant	cjkvi-variants
@@ -660,9 +725,10 @@
 箸	櫡	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 箸	𣥧	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 箸	著	W	=:overlap,>:variant	cjkvi-variants,yitizi
+箸	⿰丨丨	Wi	>:ids-variant	glyphwiki
 箸	𥯄	W	>:variant	wikidata
 箸	𽵃	W	>:small-seal	unicode-ucd
-箸	筯	ws	=:overlap,=:semantic,<:simplified,<:variant	cjkvi-variants,unihan,wikidata,yitizi
+箸	筯	ws	=:overlap,=:semantic,<:simplified,<:variant,>:variant	cbeta,cjkvi-variants,unihan,wikidata,yitizi	CB00552; moe:b03216-001
 箸	宁	-	=:borrowed	cjkvi-variants
 箹	𥬓	W	>:variant	cjkvi-variants,wikidata
 箹	𽶐	W	>:small-seal	unicode-ucd
@@ -681,10 +747,14 @@
 箿	葺	-	>:reduction	mj-shrink-map
 節	節	W	<:compatibility,>:reduction,<:shinjitai,>:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
 節	𢎟	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+節	莭	W	<:reduction,>:variant	cbeta,cjkvi-variants,mj-shrink-map	CB13776; moe:a03007-002
 節	𠐉	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 節	卪	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 節	𫂉	W	<:reduction,>:variant	mj-shrink-map,wikidata
-節	莭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+節	⿰茛卩	Wi	>:ids-variant	glyphwiki
+節	⿱𰀢即	Wi	>:ids-variant	glyphwiki
+節	⿱𥫗𰆊	Wi	>:ids-variant	glyphwiki
+節	⿱𥫗𭅺	Wi	>:ids-variant	glyphwiki
 節	兯	W	<:variant	wikidata
 節	𢎛	W	>:variant	cjkvi-variants
 節	節	W	<:compatibility	unicode-ucd
@@ -694,6 +764,11 @@
 節	卩	w	<:specialized-semantic,>:specialized-semantic	unihan
 節	㘉	-	<:reduction	mj-shrink-map
 節	㮞	-	=:borrowed	cjkvi-variants
+篁	⿱竹愚	Wi	>:ids-variant	glyphwiki
+篁	⿱⺮愚	Wi	>:ids-variant	glyphwiki
+篁	⿱竹湦	Wi	>:ids-variant	glyphwiki
+篁	⿱𥫗愚	Wi	>:ids-variant	glyphwiki	gt-34318
+篁	⿱𥫗𦤃	Wi	>:ids-variant	glyphwiki
 篁	𽴚	W	>:small-seal	unicode-ucd
 篁	䇸	-	<:reduction	mj-shrink-map
 篃	䉋	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -702,9 +777,13 @@
 篃	眉	-	>:reduction	mj-shrink-map
 範	笵	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 範	𮅯	W	<:reduction,>:variant	mj-shrink-map,wikidata
+範	𫈣	W	>:variant	cbeta,wikidata	CB08879; moe:a03019-003
+範	⿰車⿱竹㔾	Wi	>:ids-variant	glyphwiki
+範	⿰車笵	Wi	>:ids-variant	glyphwiki
+範	⿱竹凡	Wi	>:ids-variant	glyphwiki
+範	⿱𥫗𰹱	Wi	>:ids-variant	glyphwiki
 範	𭐃	W	>:variant	wikidata
 範	𭹬	W	>:variant	wikidata
-範	𫈣	W	>:variant	wikidata
 範	𿫎	W	>:small-seal	unicode-ucd
 範	范	ws	=:borrowed,>:simplified,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 範	汎	-	<:substitute	cjkvi-variants
@@ -716,23 +795,30 @@
 篅	𦵓	W	>:variant	cjkvi-variants,wikidata
 篅	圌	W	<:variant	cjkvi-variants
 篅	𽵙	W	>:small-seal	unicode-ucd
+篆	蒃	W	<:reduction,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB02377; moe:a03021-001
 篆	𡩀	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-篆	蒃	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+篆	篆	W	<:compatibility,>:variant	glyphwiki,unicode-ucd
 篆	𫁾	W	>:variant	wikidata
-篆	篆	W	<:compatibility	unicode-ucd
 篆	𽴖	W	>:small-seal	unicode-ucd
 篆	𡩚	w	<:specialized-semantic,>:specialized-semantic	wikidata
 篇	⿱𭕄⿸尸𠕁	Wi	>:ids-variant	rcc	R+06AD
+篇	⿱竹戹	Wi	>:ids-variant	glyphwiki
+篇	⿱竹遍	Wi	>:ids-variant	glyphwiki
 篇	𽴘	W	>:small-seal	unicode-ucd
 篇	編	-	>:substitute	cjkvi-variants
 築	𥭰	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 築	𥯹	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+築	築	W	<:compatibility,>:variant	cjkvi-variants,glyphwiki,unicode-ucd
 築	𥰺	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 築	𥲒	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 築	𥴀	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 築	𥵭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-築	築	W	<:compatibility,>:variant	cjkvi-variants,unicode-ucd
 築	𥴁	W	>:variant	cjkvi-variants,wikidata
+築	⿱巩木	Wi	>:ids-variant	glyphwiki
+築	⿱竹木	Wi	>:ids-variant	glyphwiki
+築	⿱𥫗木	Wi	>:ids-variant	glyphwiki
+築	⿱筑寸	Wi	>:ids-variant	glyphwiki
+築	⿳𥫗⿰工几寸	Wi	>:ids-variant	glyphwiki
 築	𮅭	W	>:variant	wikidata
 築	𮅱	W	>:variant	wikidata
 築	簗	W	>:variant	wikidata
@@ -743,23 +829,25 @@
 築	祝	-	=:borrowed	cjkvi-variants
 築	篫	-	<:reduction	mj-shrink-map
 篊	葓	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-篋	匧	W	=:overlap,<:reduction,=:semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
+篋	匧	W	=:overlap,<:reduction,=:semantic,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi	CB05085; moe:b03229-001
 篋	𮎿	W	>:variant	wikidata
 篋	𿖞	W	>:small-seal	unicode-ucd
 篋	箧	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 篌	𥰉	W	>:variant	cjkvi-variants,wikidata
 篌	葔	-	<:reduction	mj-shrink-map
 篍	𥰂	W	>:variant	cjkvi-variants,wikidata
+篍	⿱𥫗穐	Wi	>:ids-variant	glyphwiki
 篍	萩	-	>:reduction	mj-shrink-map
-篎	𥰚	W	>:variant	cjkvi-variants,wikidata
+篎	𥰚	W	>:variant	cbeta,cjkvi-variants,wikidata	CB17358; moe:b03232-001
 篎	𽶓	W	>:small-seal	unicode-ucd
 篎	眇	-	>:reduction	mj-shrink-map
-篏	嵌	W	<:variant	cjkvi-variants,wikidata
+篏	嵌	W	<:variant	cbeta,cjkvi-variants,wikidata	CB06395; moe:a01132-003
 篏	箝	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 篏	𥮠	-	<:reduction	mj-shrink-map
 篑	簣	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 篓	簍	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 篔	䉙	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+篔	⿱竹貟	Wi	>:ids-variant	glyphwiki	cbeta-13057
 篔	筼	ws	>:simplified	cjkvi-variants,opencc,unihan,yitizi
 篕	𰪅	w	<:specialized-semantic,>:specialized-semantic	wikidata
 篕	蓋	-	>:reduction	mj-shrink-map
@@ -773,9 +861,10 @@
 篘	醔	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 篘	𨡲	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 篘	⿱𥫗𬻈	Wi	>:ids-variant	rcc	R+095D
+篘	⿳竹𫝀𫝀	Wi	>:ids-variant	glyphwiki
 篘	𥮢	W	>:variant	cjkvi-variants
 篘	𥬠	ws	>:simplified	cjkvi-variants,opencc,unihan,yitizi
-篙	㰏	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+篙	㰏	W	>:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB17667; moe:a03024-006
 篙	籇	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篙	𥮑	W	>:variant	cjkvi-variants,wikidata
 篙	𽶪	W	>:small-seal	unicode-ucd
@@ -806,11 +895,13 @@
 篠	窱	-	<:reduction	mj-shrink-map
 篠	簫	-	=:borrowed	cjkvi-variants
 篠	蓧	-	=:borrowed	cjkvi-variants
+篡	⿱目厺	Wi	>:ids-variant	glyphwiki
+篡	⿱𥫗厺	Wi	>:ids-variant	glyphwiki
 篡	⿳苜大么	Wi	>:ids-variant	rcc	R+16AD
 篡	𢸥	W	>:variant	cjkvi-variants
 篡	𮐋	W	>:variant	wikidata
 篡	𾩓	W	>:small-seal	unicode-ucd
-篡	簒	ws	=:equivalent,>:reduction,=:semantic,<:simplified,>:variant	cjkvi-variants,hng-basic-data,mj-shrink-map,unihan,wikidata,yitizi
+篡	簒	ws	=:equivalent,>:reduction,=:semantic,<:simplified,>:variant	cbeta,cjkvi-variants,hng-basic-data,mj-shrink-map,unihan,wikidata,yitizi	CB18005; moe:a03029-002
 篢	槓	W	=:overlap,=:semantic	unihan,yitizi
 篢	㔶	W	<:variant	cjkvi-variants
 篢	杠	W	=:overlap	yitizi
@@ -821,15 +912,16 @@
 篣	𬕔	-	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 篣	𥫳	-	>:variant	cjkvi-variants
 篤	笁	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+篤	䔍	W	<:variant,>:variant	cbeta,cjkvi-variants,wikidata	CB06457; moe:a03027-001
 篤	竺	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 篤	䈞	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-篤	䔍	W	<:variant	cjkvi-variants,wikidata
+篤	⿱𥫗𫠉	Wi	>:ids-variant	glyphwiki
 篤	𾯨	W	>:small-seal	unicode-ucd
 篤	笃	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 篤	督	-	=:borrowed	cjkvi-variants
 篥	篻	-	<:reduction	mj-shrink-map
 篦	笓	W	=:overlap,<:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
-篦	箆	W	=:equivalent,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
+篦	箆	W	=:equivalent,<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata,yitizi	CB31325; moe:b03247-001
 篦	枇	W	<:variant	cjkvi-variants
 篦	𫞾	W	<:reduction	mj-shrink-map
 篦	鎞	W	>:variant	cjkvi-variants
@@ -845,22 +937,26 @@
 篩	簁	W	=:overlap,=:semantic,>:variant	cjkvi-variants,unihan,yitizi
 篩	簛	W	=:overlap,=:semantic,>:variant	cjkvi-variants,unihan,yitizi
 篩	籭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+篩	⿱𥫗酒	Wi	>:ids-variant	glyphwiki
 篩	筛	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+篪	竾	W	=:equivalent,<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata,yitizi	CB12359; moe:b03248-001
 篪	箎	W	=:overlap,<:reduction,=:semantic,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata,yitizi
-篪	竾	W	=:equivalent,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
+篪	𥳠	W	<:reduction,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB14495; moe:b03248-005
+篪	䶵	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB10397; moe:b03248-007
 篪	𥬌	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篪	筂	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 篪	𥰽	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-篪	𥳠	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篪	𪛍	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
-篪	䶵	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 篪	𪛔	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
+篪	⿱𥫗⿸虍人	Wi	>:ids-variant	glyphwiki
 篪	比	W	<:variant	cjkvi-variants
 篪	𪛌	W	>:variant	wikidata
 篪	𽙐	W	>:small-seal	unicode-ucd
 篫	𢲿	W	>:variant	cjkvi-variants,wikidata
+篫	⿱𥫗⿲工手几	Wi	>:ids-variant	glyphwiki
 篫	𰔧	W	>:variant	wikidata
 篫	築	-	>:reduction	mj-shrink-map
+篬	⿱𥫗仓	Wi	>:ids-variant	glyphwiki
 篬	蒼	-	>:reduction	mj-shrink-map
 篭	籠	W	=:equivalent,<:shinjitai,>:variant	cjkvi-variants,hng-basic-data,wikidata,yitizi
 篭	𦌼	-	<:reduction	mj-shrink-map
@@ -869,10 +965,12 @@
 篯	籛	ws	=:equivalent,<:simplified	cjkvi-variants,opencc,unihan,yitizi
 篰	𥰵	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篰	𽴡	W	>:small-seal	unicode-ucd
+篱	⿱𥫗里	Wi	>:ids-variant	glyphwiki
 篱	籬	ws	>:reduction,<:simplified,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
 篱	杝	-	>:reduction	mj-shrink-map
 篲	彗	W	=:equivalent,>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata,yitizi
 篲	𥶙	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+篲	⿱𥫗𰐤	Wi	>:ids-variant	glyphwiki
 篲	蔧	W	>:variant	cjkvi-variants
 篲	𽢫	W	>:small-seal	unicode-ucd
 篳	𥴂	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -886,11 +984,13 @@
 篴	𥳤	W	>:variant	cjkvi-variants,wikidata
 篵	𥬈	ws	>:simplified,>:variant	cjkvi-variants,unihan,wikidata
 篶	𮆶	W	<:reduction,>:variant	mj-shrink-map,wikidata
+篶	⿱竹⿱正与	Wi	>:ids-variant	glyphwiki
 篷	竼	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 篷	𥭗	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篷	𥴣	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篷	𨎳	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,mj-shrink-map,wikidata
 篷	𦪪	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+篷	⿺辶𥭗	Wi	>:ids-variant	glyphwiki
 篷	鬔	-	<:reduction	mj-shrink-map
 篸	撍	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 篸	𥱄	W	>:variant	cjkvi-variants,wikidata
@@ -903,6 +1003,7 @@
 篸	簪	-	=:borrowed	cjkvi-variants
 篹	𥲻	W	=:spoofing,>:variant,=:z	cjkvi-variants,unihan,wikidata
 篹	𥶊	W	>:variant	cjkvi-variants,wikidata
+篹	⿳目大巳	Wi	>:ids-variant	glyphwiki
 篹	籫	W	>:variant	cjkvi-variants
 篹	籑	-	>:reduction	mj-shrink-map
 篹	纂	ws	>:simplified,>:variant	cjkvi-variants
@@ -914,6 +1015,7 @@
 篺	𮆰	W	>:variant	wikidata
 篺	𦩯	W	>:variant	wikidata
 篻	篥	-	>:reduction	mj-shrink-map
+篼	⿳𥫗⿴北白几	Wi	>:ids-variant	glyphwiki
 篼	𮅙	W	>:variant	wikidata
 篼	𮅷	W	>:variant	wikidata
 篼		Wp	>:pua	moe-pua	MOE PUA
@@ -927,9 +1029,13 @@
 篽	𦼼	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 篽	𩵎	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 篽	𽶟	W	>:small-seal	unicode-ucd
-篾	𥯣	W	>:variant	cjkvi-variants,wikidata
+篾	𥯣	W	>:variant	cbeta,cjkvi-variants,wikidata	CB34208; moe:a03033-002
 篾	䈼	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 篾	𥴸	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
+篾	⿱竹蔑	Wi	>:ids-variant	glyphwiki
+篾	⿱𥫗乜	Wi	>:ids-variant	glyphwiki
+篾	⿳竹𫩏戌	Wi	>:ids-variant	glyphwiki
+篾	⿳竹吅戍	Wi	>:ids-variant	glyphwiki
 篾	𥰓	W	>:variant	wikidata
 篾	𥱡	W	>:variant	wikidata
 篾	𬕪	W	>:variant	wikidata

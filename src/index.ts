@@ -130,6 +130,34 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'CC-BY-SA-4.0',
     attribution: 'Rare Character Compendium (珍字集覽, https://rare.glyphatlas.org)',
   },
+  glyphwiki: {
+    id: 'glyphwiki',
+    name: 'GlyphWiki (dump_newest_only)',
+    url: 'https://glyphwiki.org/',
+    license: 'GlyphWiki-License',
+    attribution: 'GlyphWiki contributors (https://glyphwiki.org/wiki/GlyphWiki:License)',
+  },
+  cbeta: {
+    id: 'cbeta',
+    name: 'CBETA Gaiji Database (缺字資料庫)',
+    url: 'https://github.com/cbeta-org/cbeta_gaiji',
+    license: 'CC-BY-SA-4.0',
+    attribution: 'CBETA Chinese Electronic Text Association',
+  },
+  'tongyong-guifan': {
+    id: 'tongyong-guifan',
+    name: '通用规范汉字表（2013）附件1 规范字与繁体字、异体字对照表',
+    url: 'https://github.com/mandel59/tongyongguifanhanzibiao',
+    license: 'CC0-1.0',
+    attribution: '国务院『通用规范汉字表』(国发〔2013〕23号); mandel59, CC0 1.0',
+  },
+  'mj-kanji': {
+    id: 'mj-kanji',
+    name: 'MJ文字情報一覧表 (IPA)',
+    url: 'https://moji.or.jp/mojikiban/mjlist/',
+    license: 'CC-BY-SA-2.1-JP',
+    attribution: '文字情報基盤 MJ文字情報一覧表（IPA）, CC BY-SA 2.1 JP',
+  },
   'moe-pua': {
     id: 'moe-pua',
     name: '教育部・自造字轉換字碼工具 (MOE PUA)',
@@ -221,11 +249,30 @@ export function variantKindOf(target: string): VariantKind {
   return isPuaChar(target) ? 'pua' : 'char'
 }
 
+/** Whether a string is a multi-character Ideographic Description Sequence (starts with an IDC). */
+export function isIdsSequence(text: string): boolean {
+  const chars = [...text]
+  if (chars.length < 2) return false
+  const cp = chars[0].codePointAt(0)!
+  return (cp >= 0x2ff0 && cp <= 0x2fff) || cp === 0x31ef
+}
+
 /** 256-codepoint hex block name for a single character (e.g. 叔 U+53D4 -> "53", 𠦑 U+20991 -> "209"). */
 export function variantBlock(char: string): string | null {
   const chars = [...char]
   if (chars.length !== 1) return null
   return (chars[0].codePointAt(0)! >> 8).toString(16)
+}
+
+/** Deterministic 2-hex-digit shard bucket ("00".."ff") for an unencoded IDS sequence. */
+export function idsBlock(ids: string): string | null {
+  if (!isIdsSequence(ids)) return null
+  let hash = 0x811c9dc5
+  for (let i = 0; i < ids.length; i++) {
+    hash ^= ids.charCodeAt(i)
+    hash = Math.imul(hash, 0x01000193)
+  }
+  return ((hash >>> 0) & 0xff).toString(16).padStart(2, '0')
 }
 
 function encodeFlags(link: Pick<VariantLink, 'written' | 'widens' | 'simplified' | 'kind'>): string {
@@ -240,13 +287,13 @@ function encodeFlags(link: Pick<VariantLink, 'written' | 'widens' | 'simplified'
 
 export function formatVariantBlock(rows: Map<string, VariantLink[]>): string {
   const lines: string[] = []
-  const chars = [...rows.keys()].sort((a, b) => a.codePointAt(0)! - b.codePointAt(0)!)
-  for (const char of chars) {
-    const links = rows.get(char)!
+  const keys = [...rows.keys()].sort((a, b) => (a.codePointAt(0)! - b.codePointAt(0)!) || a.localeCompare(b))
+  for (const key of keys) {
+    const links = rows.get(key)!
     for (const link of links) {
       const rels = link.relations.map(r => `${r.dir}:${r.relation}`).join(',')
       const srcs = link.sources.join(',')
-      const cols = [char, link.target, encodeFlags(link), rels, srcs]
+      const cols = [key, link.target, encodeFlags(link), rels, srcs]
       if (link.note) cols.push(link.note.replace(/[\t\n\r]/g, ' '))
       lines.push(cols.join('\t'))
     }
@@ -350,48 +397,66 @@ function compareLinks(a: VariantLink, b: VariantLink): number {
   return a.target.localeCompare(b.target)
 }
 
-export function createVariantStore(loadBlock: BlockLoader, cacheMax = 64): VariantStore {
+export type StoreOptions = {
+  /** Optional loader for sharded unencoded IDS blocks (`data/ids/<2hex>.tsv`). */
+  loadIdsBlock?: BlockLoader
+  /** Maximum cached blocks across char and IDS shards. Default: 64. */
+  cacheMax?: number
+}
+
+export function createVariantStore(loadBlock: BlockLoader, optionsOrMax: number | StoreOptions = 64): VariantStore {
+  const cacheMax = typeof optionsOrMax === 'number' ? optionsOrMax : (optionsOrMax.cacheMax ?? 64)
+  const loadIdsBlock = typeof optionsOrMax === 'number' ? undefined : optionsOrMax.loadIdsBlock
   const cache = new Map<string, Map<string, VariantLink[]>>()
   const inflight = new Map<string, Promise<Map<string, VariantLink[]> | null>>()
   const EMPTY = new Map<string, VariantLink[]>()
 
-  function remember(block: string, rows: Map<string, VariantLink[]>) {
-    cache.delete(block)
-    cache.set(block, rows)
+  function remember(key: string, rows: Map<string, VariantLink[]>) {
+    cache.delete(key)
+    cache.set(key, rows)
     if (cache.size > cacheMax) {
       const oldest = cache.keys().next().value
       if (oldest !== undefined) cache.delete(oldest)
     }
   }
 
-  async function readBlock(block: string): Promise<Map<string, VariantLink[]>> {
-    const cached = cache.get(block)
+  async function readShard(key: string, loader: BlockLoader, shard: string): Promise<Map<string, VariantLink[]>> {
+    const cached = cache.get(key)
     if (cached) {
-      remember(block, cached)
+      remember(key, cached)
       return cached
     }
-    const existing = inflight.get(block)
+    const existing = inflight.get(key)
     if (existing) return (await existing) ?? EMPTY
     const promise = (async () => {
       try {
-        const text = await loadBlock(block)
+        const text = await loader(shard)
         if (text === null) return EMPTY
         const rows = parseVariantBlock(text)
-        remember(block, rows)
+        remember(key, rows)
         return rows
       } catch {
         return null
       }
-    })().finally(() => inflight.delete(block))
-    inflight.set(block, promise)
+    })().finally(() => inflight.delete(key))
+    inflight.set(key, promise)
     return (await promise) ?? EMPTY
   }
 
-  async function rawLinks(char: string): Promise<VariantLink[]> {
-    const block = variantBlock(char)
-    if (!block) return []
-    const rows = await readBlock(block)
-    return rows.get(char) ?? []
+  async function rawLinks(form: string): Promise<VariantLink[]> {
+    const block = variantBlock(form)
+    if (block) {
+      const rows = await readShard(`c:${block}`, loadBlock, block)
+      return rows.get(form) ?? []
+    }
+    if (loadIdsBlock) {
+      const bucket = idsBlock(form)
+      if (bucket) {
+        const rows = await readShard(`i:${bucket}`, loadIdsBlock, bucket)
+        return rows.get(form) ?? []
+      }
+    }
+    return []
   }
 
   async function lookup(char: string, options: LookupOptions = {}): Promise<LookupResult> {

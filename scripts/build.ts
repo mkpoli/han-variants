@@ -1,17 +1,22 @@
-// Builds han-variants sharded data tables from upstream vocabularies:
+// Builds han-variants sharded data tables (character blocks + unencoded IDS blocks) from upstream vocabularies:
 //   - kanji-variants.tsv (Unihan, Unicode UCD/Seal, CJKVI-Variants, nk2028/yitizi, OpenCC, Wikidata, MJ縮退マップ, HNG)
-//   - Rare Character Compendium (RCC) export JSON (encoded & unencoded IDS variant relations)
+//   - grapheme-families.tsv (通用规范汉字表 tongyong-guifan, MJ文字情報一覧表 mj-kanji)
+//   - glyphwiki-dump.tar.gz (GlyphWiki unencoded IDS-to-char and encoded variant links)
+//   - cbeta_gaiji-857156a.json (CBETA Gaiji encoded & unencoded IDS variant links)
+//   - Rare Character Compendium (RCC) export JSON (encoded, char-to-IDS, and IDS-to-IDS variant relations)
 //   - cursive-glyphs/catalogue.yaml (cursive / PUA forms)
 //   - moe-pua.json (MOE PUA-to-Unicode mappings)
 //   - han-component-variants.tsv & han-layout-variants.tsv
-//   - optional extra IDS variant TSVs (char \t target \t relation \t source \t note)
+//   - optional extra IDS variant TSVs (a \t b \t relation \t source \t note)
 //
 // Usage:
-//   bun scripts/build.ts [--variants PATH] [--rcc PATH] [--cursive PATH] [--moe-pua PATH] [--components PATH] [--layouts PATH] [--extra PATH]
+//   bun scripts/build.ts [--variants PATH] [--families PATH] [--glyphwiki PATH] [--cbeta PATH] [--rcc PATH] [--cursive PATH] [--moe-pua PATH] [--components PATH] [--layouts PATH] [--extra PATH]
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import {
   formatVariantBlock,
+  idsBlock,
+  isIdsSequence,
   isSymmetricRelation,
   KEPT_APART,
   NOT_WIDENED,
@@ -29,7 +34,7 @@ const ROOT = resolve(import.meta.dir, '..')
 
 function arg(name: string, fallback: string): string {
   const idx = process.argv.indexOf(name)
-  return idx !== -1 && process.argv[idx + 1] ? resolve(process.argv[idx + 1]) : resolve(ROOT, fallback)
+  return idx !== -1 && process.argv[idx + 1] ? resolve(process.argv[idx + 1]) : fallback ? resolve(ROOT, fallback) : ''
 }
 
 function allArgs(name: string): string[] {
@@ -41,6 +46,9 @@ function allArgs(name: string): string[] {
 }
 
 const variantsPath = arg('--variants', '../glyph-atlas/data/vocab/kanji-variants.tsv')
+const familiesPath = arg('--families', '../glyph-atlas/data/vocab/grapheme-families.tsv')
+const glyphwikiPath = arg('--glyphwiki', '../han-input/cache/glyphwiki-dump.tar.gz')
+const cbetaPath = arg('--cbeta', '../han-input/cache/cbeta_gaiji-857156a.json')
 const rccPath = arg('--rcc', '')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -50,6 +58,12 @@ const extraPaths = allArgs('--extra')
 
 const SAWNDIP_TAG = 'sawndip/variant'
 const SAWNDIP_ITEM = 'Q923677'
+const IS_HAN_OR_PART = /[\p{Script=Han}\u2E80-\u2FDF\u31C0-\u31EF\u2FF0-\u2FFF]/u
+
+function isCleanIds(text: string): boolean {
+  if (!isIdsSequence(text)) return false
+  return [...text].every(ch => IS_HAN_OR_PART.test(ch))
+}
 
 function claimCounts(relation: VariantRelation, claim: string): boolean {
   if (relation === 'reduction' && !REDUCTION_KINDS.some(kind => claim.includes(kind))) return false
@@ -75,9 +89,13 @@ type PairAgg = {
   notes: Set<string>
 }
 
-// Nested map: char -> target -> PairAgg
+// Nested map: form (single char or IDS sequence) -> target -> PairAgg
 const graph = new Map<string, Map<string, PairAgg>>()
 const sourceCounts = new Map<string, number>()
+
+function isIndexableForm(form: string): boolean {
+  return [...form].length === 1 || isCleanIds(form)
+}
 
 function addDirected(
   from: string,
@@ -89,7 +107,7 @@ function addDirected(
   widens: boolean,
   note?: string,
 ) {
-  if (from === to) return
+  if (from === to || !isIndexableForm(from) || !isIndexableForm(to)) return
   let targets = graph.get(from)
   if (!targets) graph.set(from, targets = new Map())
   let agg = targets.get(to)
@@ -102,34 +120,163 @@ function addDirected(
   if (KEPT_APART.has(relation)) agg.simplified = true
   agg.relations.set(`${dir}:${relation}`, { dir, relation })
   agg.sources.add(source)
-  if (note) agg.notes.add(note)
+  if (note && agg.notes.size < 4) agg.notes.add(note)
 }
 
 function addEdge(a: string, b: string, relation: VariantRelation, source: string, detail: string, note?: string) {
-  if (!a || !b || a === b) return
+  if (!a || !b || a === b || !isIndexableForm(a) || !isIndexableForm(b)) return
   const written = isEdgeWritten(relation, detail)
   const widens = written && !NOT_WIDENED.has(relation)
   const sym = isSymmetricRelation(relation)
   addDirected(a, b, sym ? '=' : '>', relation, source, written, widens, note)
-  if ([...b].length === 1) {
-    addDirected(b, a, sym ? '=' : '<', relation, source, written, widens, note)
-  }
+  addDirected(b, a, sym ? '=' : '<', relation, source, written, widens, note)
   sourceCounts.set(source, (sourceCounts.get(source) ?? 0) + 1)
 }
 
-// 1. Ingest kanji-variants.tsv
+// 1. Ingest kanji-variants.tsv (Unihan, UCD/Seal, CJKVI, yitizi, OpenCC, Wikidata, MJ縮退マップ, HNG)
 if (!existsSync(variantsPath)) {
   throw new Error(`variants table not found: ${variantsPath}`)
 }
-const variantsText = readFileSync(variantsPath, 'utf8')
-for (const line of variantsText.split('\n')) {
+for (const line of readFileSync(variantsPath, 'utf8').split('\n')) {
   if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
   const [a, b, relation, source, detail = ''] = line.split('\t')
   if (!a || !b || !relation || !source) continue
   addEdge(a, b, relation as VariantRelation, source, detail)
 }
 
-// 2. Ingest cursive-glyphs catalogue.yaml (lightweight parser for its stable schema)
+// 2. Ingest additional sources from grapheme-families.tsv (tongyong-guifan, mj-kanji)
+if (existsSync(familiesPath)) {
+  const EXTRA_FAMILY_SOURCES = new Set(['tongyong-guifan', 'mj-kanji'])
+  for (const line of readFileSync(familiesPath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('#') || line.startsWith('head\t')) continue
+    const [, a, b, relation, source, , detail = ''] = line.split('\t')
+    if (!a || !b || !relation || !EXTRA_FAMILY_SOURCES.has(source)) continue
+    const mapped: VariantRelation = relation === 'simplified' ? 'simplified' : 'variant'
+    addEdge(a, b, mapped, source, detail)
+  }
+}
+
+// 3. Ingest GlyphWiki dump_newest_only.txt (unencoded IDS-to-char + encoded-to-encoded variants)
+if (existsSync(glyphwikiPath)) {
+  const proc = Bun.spawnSync(['tar', '-xOf', glyphwikiPath, 'dump_newest_only.txt'], { maxBuffer: 512 * 1024 * 1024 })
+  if (proc.exitCode === 0) {
+    const text = new TextDecoder().decode(proc.stdout)
+    const uHex = /^u([0-9a-f]{4,6})$/
+    const isIdsName = (n: string) => /^u2ff[0-9a-f](?:-u[0-9a-f]{4,6})+$/i.test(n)
+    const decodeIdsName = (n: string) => n.split('-').map(p => String.fromCodePoint(parseInt(p.slice(1), 16))).join('')
+    const seenGw = new Set<string>()
+
+    for (const line of text.split('\n')) {
+      const parts = line.split('|')
+      if (parts.length < 3) continue
+      const name = parts[0].trim()
+      const related = parts[1].trim()
+      const data = parts[2].trim()
+      const relM = uHex.exec(related)
+      if (!relM || related === 'u3013') continue
+      const baseChar = String.fromCodePoint(parseInt(relM[1], 16))
+      if (!/\p{Script=Han}/u.test(baseChar)) continue
+
+      const nameM = uHex.exec(name)
+      if (nameM && name !== related) {
+        const ch = String.fromCodePoint(parseInt(nameM[1], 16))
+        if (/\p{Script=Han}/u.test(ch)) {
+          const key = `${baseChar}\t${ch}`
+          if (!seenGw.has(key)) {
+            seenGw.add(key)
+            addEdge(baseChar, ch, 'variant', 'glyphwiki', '')
+          }
+        }
+      } else if (isIdsName(name)) {
+        const ids = decodeIdsName(name)
+        if (isCleanIds(ids)) {
+          const key = `${baseChar}\t${ids}`
+          if (!seenGw.has(key)) {
+            seenGw.add(key)
+            addEdge(baseChar, ids, 'ids-variant', 'glyphwiki', '')
+          }
+        }
+      } else if (data.startsWith('99:0:0:0:0:200:200:')) {
+        const ref = data.split('$')[0].split(':')[7]?.split('@')[0] ?? ''
+        if (isIdsName(ref)) {
+          const ids = decodeIdsName(ref)
+          if (isCleanIds(ids)) {
+            const key = `${baseChar}\t${ids}`
+            if (!seenGw.has(key)) {
+              seenGw.add(key)
+              addEdge(baseChar, ids, 'ids-variant', 'glyphwiki', '', name)
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// 4. Ingest CBETA Gaiji (encoded variants + unencoded IDS variants converted from CBETA arithmetic formulas)
+function cbetaFormulaToIds(raw: string): string | null {
+  const s = raw.trim().replace(/^\[|\]$/g, '')
+  if (!s || /[?\-+]/.test(s)) return null
+  // Parse simple recursive CBETA composition with * (left-right ⿰), / (top-bottom ⿱), @ (surround ⿴)
+  let pos = 0
+  const chars = [...s]
+  const parseExpr = (): string | null => {
+    let left = parseAtom()
+    if (!left) return null
+    while (pos < chars.length) {
+      const op = chars[pos]
+      if (op !== '*' && op !== '/' && op !== '@') break
+      pos++
+      const right = parseAtom()
+      if (!right) return null
+      const idc = op === '*' ? '⿰' : op === '/' ? '⿱' : '⿴'
+      left = `${idc}${left}${right}`
+    }
+    return left
+  }
+  const parseAtom = (): string | null => {
+    if (pos >= chars.length) return null
+    if (chars[pos] === '(') {
+      pos++
+      const inner = parseExpr()
+      if (!inner || chars[pos] !== ')') return null
+      pos++
+      return inner
+    }
+    const ch = chars[pos++]
+    return IS_HAN_OR_PART.test(ch) ? ch : null
+  }
+  const ids = parseExpr()
+  return ids && pos === chars.length && isCleanIds(ids) ? ids : null
+}
+
+if (existsSync(cbetaPath)) {
+  type CbetaEntry = {
+    uni_char?: string
+    norm_uni_char?: string
+    norm_big5_char?: string
+    composition?: string
+    moe_variant_id?: string
+  }
+  const cbeta = JSON.parse(readFileSync(cbetaPath, 'utf8')) as Record<string, CbetaEntry>
+  for (const [cbId, entry] of Object.entries(cbeta)) {
+    const norms = [...new Set([entry.norm_uni_char, entry.norm_big5_char].filter((c): c is string => typeof c === 'string' && [...c].length === 1 && /\p{Script=Han}/u.test(c)))]
+    if (!norms.length) continue
+    const note = entry.moe_variant_id ? `${cbId}; moe:${entry.moe_variant_id}` : cbId
+    if (entry.uni_char && [...entry.uni_char].length === 1 && /\p{Script=Han}/u.test(entry.uni_char)) {
+      for (const norm of norms) {
+        if (entry.uni_char !== norm) addEdge(norm, entry.uni_char, 'variant', 'cbeta', '', note)
+      }
+    } else if (entry.composition) {
+      const ids = cbetaFormulaToIds(entry.composition)
+      if (ids) {
+        for (const norm of norms) addEdge(norm, ids, 'ids-variant', 'cbeta', '', note)
+      }
+    }
+  }
+}
+
+// 5. Ingest cursive-glyphs catalogue.yaml
 const cursiveRows: string[] = ['char\tpua\tslug\tlabel\tdescription']
 if (existsSync(cursivePath)) {
   const yaml = readFileSync(cursivePath, 'utf8')
@@ -157,28 +304,13 @@ if (existsSync(cursivePath)) {
   }
 
   for (const line of yaml.split('\n')) {
-    if (/^  U\+[0-9A-Fa-f]+:\s*$/.test(line)) {
-      flushForm()
-      currentChar = ''
-      inForms = false
-      continue
-    }
+    if (/^  U\+[0-9A-Fa-f]+:\s*$/.test(line)) { flushForm(); currentChar = ''; inForms = false; continue }
     const charMatch = /^    char:\s*(\S+)\s*$/.exec(line)
-    if (charMatch) {
-      currentChar = charMatch[1]
-      continue
-    }
-    if (/^    forms:\s*$/.test(line)) {
-      inForms = true
-      continue
-    }
+    if (charMatch) { currentChar = charMatch[1]; continue }
+    if (/^    forms:\s*$/.test(line)) { inForms = true; continue }
     if (!inForms) continue
     const slugMatch = /^      ([a-z0-9_-]+):\s*$/.exec(line)
-    if (slugMatch) {
-      flushForm()
-      currentSlug = slugMatch[1]
-      continue
-    }
+    if (slugMatch) { flushForm(); currentSlug = slugMatch[1]; continue }
     const puaMatch = /^        pua:\s*(U\+[0-9A-Fa-f]+)\s*$/.exec(line)
     if (puaMatch) { currentPua = puaMatch[1]; continue }
     const labelMatch = /^        label:\s*(.+?)\s*$/.exec(line)
@@ -189,7 +321,7 @@ if (existsSync(cursivePath)) {
   flushForm()
 }
 
-// 3. Ingest Rare Character Compendium (RCC) export JSON
+// 6. Ingest Rare Character Compendium (RCC) export JSON — char-to-char, char-to-IDS, AND IDS-to-IDS!
 function decodeUnicodeToken(raw: string): string | null {
   const m = /^U\+([0-9A-Fa-f]{4,6})\b/.exec(raw.trim())
   if (!m) return null
@@ -201,12 +333,22 @@ function formatRccCode(id: number): string {
   return `R+${id.toString(16).toUpperCase().padStart(4, '0')}`
 }
 
-const rccArgIdx = process.argv.indexOf('--rcc')
-if (rccArgIdx !== -1 && rccPath && existsSync(rccPath)) {
+if (rccPath && existsSync(rccPath)) {
   type RccClaim = { kind: string; value: string; data?: { charset?: string; relationship?: string } | null }
   type RccEntry = { id: number; ids?: string | null; claims?: RccClaim[] }
-  const parsed = JSON.parse(readFileSync(rccPath, 'utf8'))
-  const entries: RccEntry[] = Array.isArray(parsed) ? parsed : (parsed.entries ?? [])
+  const rawRcc = readFileSync(rccPath, 'utf8')
+  let entries: RccEntry[]
+  try {
+    const parsed = JSON.parse(rawRcc)
+    entries = Array.isArray(parsed) ? parsed : (parsed.entries ?? [])
+  } catch {
+    // Handle streamed export truncated after `"entries":[...]` inside trailing `"merged":[...]`
+    const marker = ',"merged":['
+    const cut = rawRcc.indexOf(marker)
+    if (cut === -1) throw new Error(`Failed to parse RCC export: ${rccPath}`)
+    const parsed = JSON.parse(`${rawRcc.slice(0, cut)}}`)
+    entries = parsed.entries ?? []
+  }
   const formsById = new Map<number, { encoded: string[]; ids: string | null }>()
 
   for (const e of entries) {
@@ -249,25 +391,20 @@ if (rccArgIdx !== -1 && rccPath && existsSync(rccPath)) {
           if (target === form) continue
           const targetSingle = [...target].length === 1
           const formSingle = [...form].length === 1
-          if (!targetSingle && !formSingle) continue
           const mappedRel: VariantRelation = rel === 'simplified'
             ? 'simplified'
             : (!targetSingle || !formSingle)
               ? 'ids-variant'
               : rel === 'unifiable' ? 'equivalent' : 'variant'
-          // Always orient single-char -> IDS when one side is unencoded IDS so the encoded char block holds it.
-          if (targetSingle && !formSingle) {
-            addEdge(target, form, mappedRel, 'rcc', '', code)
-          } else {
-            addEdge(form, target, mappedRel, 'rcc', '', code)
-          }
+          if (targetSingle && !formSingle) addEdge(target, form, mappedRel, 'rcc', '', code)
+          else addEdge(form, target, mappedRel, 'rcc', '', code)
         }
       }
     }
   }
 }
 
-// 4. Ingest MOE PUA mappings (han-input/data/moe-pua.json)
+// 7. Ingest MOE PUA mappings
 if (existsSync(moePuaPath)) {
   const moe = JSON.parse(readFileSync(moePuaPath, 'utf8')) as { mappings?: Record<string, string> }
   for (const [puaChar, unicodeChar] of Object.entries(moe.mappings ?? {})) {
@@ -277,7 +414,7 @@ if (existsSync(moePuaPath)) {
   }
 }
 
-// 5. Optional extra IDS / curated variant TSVs (char \t target \t relation \t source \t note)
+// 8. Optional extra IDS / curated variant TSVs (a \t b \t relation \t source \t note)
 for (const extra of extraPaths) {
   if (!existsSync(extra)) continue
   for (const line of readFileSync(extra, 'utf8').split('\n')) {
@@ -288,18 +425,22 @@ for (const extra of extraPaths) {
   }
 }
 
-// 4. Write sharded 256-codepoint blocks
+// 9. Write sharded character blocks (`data/blocks/<hex>.tsv`) AND unencoded IDS blocks (`data/ids/<2hex>.tsv`)
 const blocksDir = join(ROOT, 'data', 'blocks')
+const idsDir = join(ROOT, 'data', 'ids')
 rmSync(blocksDir, { recursive: true, force: true })
+rmSync(idsDir, { recursive: true, force: true })
 mkdirSync(blocksDir, { recursive: true })
+mkdirSync(idsDir, { recursive: true })
 
-const blocks = new Map<string, Map<string, VariantLink[]>>()
+const charBlocks = new Map<string, Map<string, VariantLink[]>>()
+const idsBlocks = new Map<string, Map<string, VariantLink[]>>()
+let charNodes = 0
+let idsNodes = 0
 let totalPairs = 0
 let widenedPairs = 0
 
-for (const [char, targets] of graph) {
-  const block = variantBlock(char)
-  if (!block) continue
+for (const [form, targets] of graph) {
   const links: VariantLink[] = []
   for (const [target, agg] of targets) {
     const widens = agg.rawWidens && !agg.simplified
@@ -318,26 +459,39 @@ for (const [char, targets] of graph) {
     })
   }
   links.sort((a, b) => Number(b.widens) - Number(a.widens) || b.sources.length - a.sources.length || a.target.localeCompare(b.target))
-  let map = blocks.get(block)
-  if (!map) blocks.set(block, map = new Map())
-  map.set(char, links)
+
+  const cBlock = variantBlock(form)
+  if (cBlock) {
+    charNodes++
+    let map = charBlocks.get(cBlock)
+    if (!map) charBlocks.set(cBlock, map = new Map())
+    map.set(form, links)
+  } else {
+    const iBlock = idsBlock(form)
+    if (iBlock) {
+      idsNodes++
+      let map = idsBlocks.get(iBlock)
+      if (!map) idsBlocks.set(iBlock, map = new Map())
+      map.set(form, links)
+    }
+  }
 }
 
-for (const [block, rows] of blocks) {
-  writeFileSync(join(blocksDir, `${block}.tsv`), formatVariantBlock(rows))
-}
+for (const [block, rows] of charBlocks) writeFileSync(join(blocksDir, `${block}.tsv`), formatVariantBlock(rows))
+for (const [bucket, rows] of idsBlocks) writeFileSync(join(idsDir, `${bucket}.tsv`), formatVariantBlock(rows))
 
-// 5. Write cursive.tsv, components.tsv, layouts.tsv, meta.json
 writeFileSync(join(ROOT, 'data', 'cursive.tsv'), cursiveRows.join('\n') + '\n')
 if (existsSync(componentsPath)) copyFileSync(componentsPath, join(ROOT, 'data', 'components.tsv'))
 if (existsSync(layoutsPath)) copyFileSync(layoutsPath, join(ROOT, 'data', 'layouts.tsv'))
 
 const meta = {
-  characters: graph.size,
+  characters: charNodes,
+  idsForms: idsNodes,
   directedPairs: totalPairs,
   widenedDirectedPairs: widenedPairs,
-  blocks: blocks.size,
+  blocks: charBlocks.size,
+  idsBlocks: idsBlocks.size,
   sources: Object.fromEntries([...sourceCounts.entries()].sort((a, b) => b[1] - a[1])),
 }
 writeFileSync(join(ROOT, 'data', 'meta.json'), JSON.stringify(meta, null, 2) + '\n')
-console.log(`Built han-variants: ${meta.characters} characters, ${meta.directedPairs} directed pairs (${meta.widenedDirectedPairs} widened) across ${meta.blocks} blocks.`)
+console.log(`Built han-variants: ${meta.characters} chars + ${meta.idsForms} unencoded IDS forms, ${meta.directedPairs} directed pairs (${meta.widenedDirectedPairs} widened) across ${meta.blocks} char blocks + ${meta.idsBlocks} IDS blocks.`)

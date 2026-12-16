@@ -125,6 +125,31 @@ describe('han-variants', () => {
     expect(rev.widened).toContain('雞')
   })
 
+  test('supports unencoded IDS-only lookups and 2-hop expansion (GlyphWiki, CBETA, RCC)', async () => {
+    // 叔 now includes unencoded IDS variants from GlyphWiki & RCC
+    const shu = await store.lookup('叔')
+    expect(shu.ids).toContain('⿰尗刂')
+    expect(shu.ids).toContain('⿰𰍪又')
+    expect(shu.ids).toContain('⿰𣏔又')
+    expect(shu.ids).toContain('⿰𱼀木')
+
+    // Reverse lookup directly from an unencoded IDS sequence (⿰尗刂)
+    const unenc = await store.lookup('⿰尗刂')
+    expect(unenc.widened).toContain('叔')
+    expect(unenc.links.some(l => l.sources.includes('glyphwiki'))).toBe(true)
+
+    // 2-hop expansion from unencoded IDS ⿰尗刂 reaches 叔, 𠦑, 尗, and sibling unencoded IDS
+    const expanded = await store.expand('⿰尗刂', { hops: 2, limit: 32 })
+    expect(expanded).toContain('叔')
+    expect(expanded).toContain('𠦑')
+    expect(expanded).toContain('尗')
+
+    // CBETA unencoded IDS (CB00042: [八/異] -> ⿱八異 -> 兾 / 冀)
+    const cbeta = await store.lookup('⿱八異')
+    expect(cbeta.widened).toContain('兾')
+    expect(cbeta.links.some(l => l.sources.includes('cbeta'))).toBe(true)
+  })
+
   test('parses component and layout variant tables and exposes source metadata', () => {
     const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
     const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))
