@@ -173,6 +173,14 @@ describe('han-variants', () => {
     // flip_lr on 禾 derives ⿰火禾 (秋 <-> 秌)
     expect(derived.some(d => d.kind === 'layout' && d.ids === '⿰火禾')).toBe(true)
     expect(derived.some(d => d.kind === 'component')).toBe(true)
+
+    // Strict anchor position and directionality: ⿰山⬚ -> ⿱山⬚ matches ⿰山木 (and reverse ⿱山木), NOT ⿰木山
+    const shanLeft = deriveIdsVariants('⿰山木', index, layouts)
+    expect(shanLeft.some(d => d.kind === 'layout' && d.ids === '⿱山木' && d.from === '⿰山⬚' && d.to === '⿱山⬚')).toBe(true)
+    const shanTop = deriveIdsVariants('⿱山木', index, layouts)
+    expect(shanTop.some(d => d.kind === 'layout' && d.ids === '⿰山木' && d.from === '⿱山⬚' && d.to === '⿰山⬚')).toBe(true)
+    const shanRight = deriveIdsVariants('⿰木山', index, layouts)
+    expect(shanRight.some(d => d.kind === 'layout' && d.ids === '⿱木山')).toBe(false)
   })
 
   test('parses component and layout variant tables and exposes source metadata', () => {

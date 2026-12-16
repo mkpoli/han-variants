@@ -101,39 +101,36 @@ export function deriveIdsVariants(
   }
   walk(parsed.node, n => n)
 
-  // 2. Top-level layout alternations anchored on a matching child (e.g. flip_lr ⿰AB <-> ⿰BA)
+  // 2. Top-level layout alternations matched strictly against rule.a / rule.b pattern slots (`⬚` wildcard)
+  const matchBinaryPattern = (pattern: string, op: string, leftStr: string, rightStr: string): string | null => {
+    const p = [...pattern]
+    if (p.length !== 3 || p[0] !== op) return null
+    if (p[1] === '⬚' && p[2] === rightStr) return leftStr
+    if (p[2] === '⬚' && p[1] === leftStr) return rightStr
+    return null
+  }
+  const applyBinaryPattern = (pattern: string, captured: string): string | null => {
+    const p = [...pattern]
+    if (p.length !== 3) return null
+    if (p[1] === '⬚') return `${p[0]}${captured}${p[2]}`
+    if (p[2] === '⬚') return `${p[0]}${p[1]}${captured}`
+    return null
+  }
+
   if (typeof parsed.node !== 'string' && parsed.node.parts.length === 2) {
     const [left, right] = parsed.node.parts
     const leftStr = serializeTree(left)
     const rightStr = serializeTree(right)
     for (const rule of layouts) {
-      if (rule.rule === 'flip_lr' && parsed.node.op === '⿰' && (leftStr === rule.anchor || rightStr === rule.anchor)) {
-        push({
-          ids: `⿰${rightStr}${leftStr}`,
-          kind: 'layout',
-          from: rule.a,
-          to: rule.b,
-          count: rule.count,
-        })
-      } else if (rule.rule === 'flip_tb' && parsed.node.op === '⿱' && (leftStr === rule.anchor || rightStr === rule.anchor)) {
-        push({
-          ids: `⿱${rightStr}${leftStr}`,
-          kind: 'layout',
-          from: rule.a,
-          to: rule.b,
-          count: rule.count,
-        })
-      } else if (rule.rule === 'lr_to_tb' && (leftStr === rule.anchor || rightStr === rule.anchor)) {
-        const nextOp = parsed.node.op === '⿰' ? '⿱' : parsed.node.op === '⿱' ? '⿰' : null
-        if (nextOp) {
-          push({
-            ids: `${nextOp}${leftStr}${rightStr}`,
-            kind: 'layout',
-            from: rule.a,
-            to: rule.b,
-            count: rule.count,
-          })
-        }
+      const capA = matchBinaryPattern(rule.a, parsed.node.op, leftStr, rightStr)
+      if (capA !== null) {
+        const nextIds = applyBinaryPattern(rule.b, capA)
+        if (nextIds) push({ ids: nextIds, kind: 'layout', from: rule.a, to: rule.b, count: rule.count })
+      }
+      const capB = matchBinaryPattern(rule.b, parsed.node.op, leftStr, rightStr)
+      if (capB !== null) {
+        const nextIds = applyBinaryPattern(rule.a, capB)
+        if (nextIds) push({ ids: nextIds, kind: 'layout', from: rule.b, to: rule.a, count: rule.count })
       }
     }
   }
