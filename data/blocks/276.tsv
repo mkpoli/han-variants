@@ -18,8 +18,8 @@
 𧘒	𧘙	W	>:variant	cjkvi-variants
 𧘓	𧜕	W	>:variant	cjkvi-variants,wikidata
 𧘓	𧛒	W	>:variant	cjkvi-variants
-𧘔	衦	-	<:reduction	mj-shrink-map
-𧘔	衧	-	<:reduction	mj-shrink-map
+𧘔	衦	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𧘔	衧	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𧘗	𧙴	W	>:variant	wikidata
 𧘘	衧	W	<:variant	cjkvi-variants,wikidata
 𧘙	襻	W	<:variant	cjkvi-variants,wikidata
@@ -29,7 +29,7 @@
 𧘛	祗	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𧘛	𧘢	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𧘜	衦	-	=:non-cognate	cjkvi-variants
-𧘝	表	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB08017; moe:a03710-002
+𧘝	表	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	CB08017; moe:a03710-002; table4_1
 𧘝	𾞾	W	>:small-seal	unicode-ucd
 𧘟	袚	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𧘠	衯	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
@@ -50,8 +50,8 @@
 𧘭	𾠇	W	>:small-seal	unicode-ucd
 𧘯	裔	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𧘰	表	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𧘱	䃾	-	<:reduction	mj-shrink-map
-𧘱	䘣	-	<:reduction	mj-shrink-map
+𧘱	䃾	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𧘱	䘣	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𧘲	祉	W	<:variant	wikidata
 𧘵	襻	W	<:variant	cjkvi-variants,wikidata
 𧘶	救	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB33077; moe:a01725-001
@@ -71,7 +71,7 @@
 𧙄	袚	W	<:variant	cjkvi-variants,wikidata
 𧙇	衴	W	<:variant	cjkvi-variants
 𧙇	袕	W	<:variant	cjkvi-variants
-𧙈	祠	-	>:reduction	mj-shrink-map
+𧙈	祠	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𧙉	𧙵	W	>:variant	cjkvi-variants
 𧙉	𧛿	W	>:variant	cjkvi-variants
 𧙉	𧝏	W	>:variant	cjkvi-variants
@@ -130,7 +130,7 @@
 𧙹	禍	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𧙻	⿰衤律	Wi	>:ids-variant	glyphwiki
 𧙿	旅	W	<:variant	cbeta,wikidata	CB16490; moe:a01763-008
-𧚀	梅	-	>:reduction	mj-shrink-map
+𧚀	梅	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𧚃	䙎	W	<:variant	cjkvi-variants
 𧚄	𬓬	W	<:reduction,>:variant	mj-shrink-map,wikidata
 𧚇	絻	W	<:variant	cjkvi-variants

@@ -11,7 +11,7 @@
 𣴊	𤀕	-	>:variant	cjkvi-variants
 𣴊	色	-	<:variant	cjkvi-variants
 𣴎	承	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𣴎	羕	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
+𣴎	羕	W	<:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji	table4_2
 𣴑	流	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB30258; moe:a02188-004
 𣴒	汏	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𣴒	汱	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -102,8 +102,8 @@
 𣴾	沱	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𣴾	沲	W	<:variant	cjkvi-variants
 𣵀	涅	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB29810; moe:b02111-001
+𣵀	湼	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
 𣵀	泥	-	=:borrowed	cjkvi-variants
-𣵀	湼	-	<:reduction	mj-shrink-map
 𣵂	飲	W	<:variant	cjkvi-variants,wikidata
 𣵂	𣶗	W	>:variant	cjkvi-variants
 𣵈	𣴩	W	<:variant	cjkvi-variants
@@ -300,6 +300,7 @@
 𣷩	洕	W	<:variant	cjkvi-variants,wikidata
 𣷪	汪	W	<:variant	cjkvi-variants,wikidata
 𣷫	敖	W	<:variant	cjkvi-variants,wikidata
+𣷫	游	W	<:variant	nyukanseiji	table4_1
 𣷬	淵	W	<:variant	cbeta,cjkvi-variants,wikidata	CB30966; moe:a02234-043
 𣷰	⿰氵巖	Wi	>:ids-variant	glyphwiki
 𣷳	⿰氵㡳	Wi	>:ids-variant	glyphwiki	tudien-13818
@@ -309,6 +310,7 @@
 𣷸	㴀	W	<:variant	wikidata
 𣷹	添	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𣷹	𣸸	W	>:variant	cjkvi-variants
+𣷹		Wp	>:pua	nyukanseiji	table4_2:U+F3D2
 𣷺	⿱羽又	Wi	>:ids-variant	glyphwiki
 𣷻	洹	W	<:shuowen,<:variant	cjkvi-variants,opencc,wikidata
 𣷻	𣵨	W	<:variant	cjkvi-variants

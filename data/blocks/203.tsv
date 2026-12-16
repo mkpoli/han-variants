@@ -2,7 +2,7 @@
 𠌀	𠍂	W	>:variant	cjkvi-variants
 𠌁	𠊬	W	<:variant	cjkvi-variants
 𠌁	𠌋	W	>:variant	wikidata
-𠌂	傘	W	=:spoofing,<:variant	cjkvi-variants,unihan,wikidata
+𠌂	傘	W	=:spoofing,<:variant	cjkvi-variants,tongyong-guifan,unihan,wikidata
 𠌂	伞	ws	>:simplified	cjkvi-variants
 𠌃	⿰亻畄	Wi	>:ids-variant	glyphwiki
 𠌄	展	W	<:variant	wikidata
@@ -54,6 +54,8 @@
 𠌪	𽧨	W	>:small-seal	unicode-ucd
 𠌫	蹕	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB17299; moe:b04954-001
 𠌫	⿰亻毕	Wi	>:ids-variant	glyphwiki
+𠌫	跸	W	>:variant	nyukanseiji	table4_1
+𠌫		Wp	>:pua	nyukanseiji	table4_2:U+F80B
 𠌫	𢕏	-	<:reduction	mj-shrink-map
 𠌬	徲	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠌭	𢕑	W	>:variant	cjkvi-variants
@@ -122,9 +124,9 @@
 𠍮	倕	W	<:variant	cjkvi-variants,wikidata
 𠍯	徶	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠍰	偫	W	<:variant	cjkvi-variants,wikidata
+𠍱	㗱	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𠍱	集	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𠍱	⿱倠木	Wi	>:ids-variant	glyphwiki
-𠍱	㗱	-	<:reduction	mj-shrink-map
 𠍱	雦	-	<:reduction	mj-shrink-map
 𠍱	雧	-	<:reduction	mj-shrink-map
 𠍲	渠	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
@@ -153,8 +155,8 @@
 𠍻	儔	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠍽	啥	W	<:variant	cbeta,cjkvi-variants,wikidata	CB02211; moe:b00364-001
 𠍾	偃	W	<:variant	wikidata
+𠎁	㷵	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𠎁	黑	W	>:variant	rcc	R+103D
-𠎁	㷵	-	<:reduction	mj-shrink-map
 𠎂	僦	W	<:variant	cjkvi-variants,wikidata
 𠎃	傘	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠎅	⿰亻⿳𫜹一寸	Wi	>:ids-variant	glyphwiki
@@ -250,7 +252,7 @@
 𠏜	僐	W	<:variant	cjkvi-variants,wikidata
 𠏞	貸	W	<:variant	cjkvi-variants,wikidata
 𠏟	⿰亻禀	Wi	>:ids-variant	glyphwiki
-𠏡	零	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𠏡	零	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	table4_1
 𠏡	仙	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠏢	𠉗	ws	>:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 𠏣	篽	W	<:variant	cjkvi-variants,wikidata

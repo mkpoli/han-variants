@@ -49,6 +49,10 @@ const variantsPath = arg('--variants', '../glyph-atlas/data/vocab/kanji-variants
 const familiesPath = arg('--families', '../glyph-atlas/data/vocab/grapheme-families.tsv')
 const glyphwikiPath = arg('--glyphwiki', '../han-input/cache/glyphwiki-dump.tar.gz')
 const cbetaPath = arg('--cbeta', '../han-input/cache/cbeta_gaiji-857156a.json')
+const tghbPath = arg('--tghb', '')
+const nyukanPath = arg('--nyukan', '')
+const joyoPath = arg('--joyo', '')
+const doonPath = arg('--doon', '')
 const rccPath = arg('--rcc', '')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -410,6 +414,78 @@ if (existsSync(moePuaPath)) {
   for (const [puaChar, unicodeChar] of Object.entries(moe.mappings ?? {})) {
     if ([...puaChar].length === 1 && [...unicodeChar].length === 1) {
       addEdge(unicodeChar, puaChar, 'pua', 'moe-pua', '', 'MOE PUA')
+    }
+  }
+}
+
+// 7b. Ingest Mojidata upstream tables: TGHB (通用规范汉字表), nyukanseiji (入管正字), joyokanjihyo (常用漢字表), doon (同音の漢字による書きかえ)
+if (tghbPath && existsSync(tghbPath)) {
+  for (const line of readFileSync(tghbPath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('序号\t')) continue
+    const [, norm, trad, variant] = line.split('\t')
+    const n = norm?.trim(), t = trad?.trim(), v = variant?.trim()
+    if (n && t && [...n].length === 1 && [...t].length === 1 && n !== t) {
+      addEdge(t, n, 'simplified', 'tongyong-guifan', '')
+    }
+    if (v && [...v].length === 1) {
+      if (t && [...t].length === 1 && v !== t) addEdge(t, v, 'variant', 'tongyong-guifan', '')
+      else if (n && [...n].length === 1 && v !== n) addEdge(n, v, 'variant', 'tongyong-guifan', '')
+    }
+  }
+}
+
+if (nyukanPath && existsSync(nyukanPath)) {
+  const nyukan = JSON.parse(readFileSync(nyukanPath, 'utf8')) as Record<string, string[][]>
+  for (const [tableName, rows] of Object.entries(nyukan)) {
+    for (const row of rows) {
+      if (!Array.isArray(row) || row.length < 2) continue
+      const srcCp = parseInt(row[0], 16)
+      if (!Number.isFinite(srcCp)) continue
+      const srcChar = String.fromCodePoint(srcCp)
+      const isSrcPua = srcCp >= 0xe000 && srcCp <= 0xf8ff
+      for (const hex of row.slice(1)) {
+        const dstCp = parseInt(hex, 16)
+        if (!Number.isFinite(dstCp) || dstCp === srcCp) continue
+        const dstChar = String.fromCodePoint(dstCp)
+        if (isSrcPua) addEdge(dstChar, srcChar, 'pua', 'nyukanseiji', '', `${tableName}:U+${row[0].toUpperCase()}`)
+        else addEdge(dstChar, srcChar, 'variant', 'nyukanseiji', '', tableName)
+      }
+    }
+  }
+}
+
+if (joyoPath && existsSync(joyoPath)) {
+  type JoyoRow = { subject?: string; kangxi?: string[] | null; acceptable?: string[] | null }
+  const seenJoyo = new Set<string>()
+  for (const row of JSON.parse(readFileSync(joyoPath, 'utf8')) as JoyoRow[]) {
+    const subj = row.subject?.trim()
+    if (!subj || [...subj].length !== 1) continue
+    for (const k of row.kangxi ?? []) {
+      const ch = k.trim()
+      if ([...ch].length === 1 && ch !== subj && !seenJoyo.has(`${ch}\t${subj}`)) {
+        seenJoyo.add(`${ch}\t${subj}`)
+        addEdge(ch, subj, 'shinjitai', 'joyokanjihyo', '')
+      }
+    }
+    for (const acc of row.acceptable ?? []) {
+      const ch = acc.trim()
+      if ([...ch].length === 1 && ch !== subj && !seenJoyo.has(`${subj}\t${ch}`)) {
+        seenJoyo.add(`${subj}\t${ch}`)
+        addEdge(subj, ch, 'variant', 'joyokanjihyo', '', '許容字体')
+      }
+    }
+  }
+}
+
+if (doonPath && existsSync(doonPath)) {
+  const seenDoon = new Set<string>()
+  for (const line of readFileSync(doonPath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('書きかえる漢字\t')) continue
+    const [from, to] = line.split('\t')
+    const a = from?.trim(), b = to?.trim()
+    if (a && b && [...a].length === 1 && [...b].length === 1 && a !== b && !seenDoon.has(`${a}\t${b}`)) {
+      seenDoon.add(`${a}\t${b}`)
+      addEdge(a, b, 'substitute', 'doon', '')
     }
   }
 }

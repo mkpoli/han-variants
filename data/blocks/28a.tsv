@@ -6,7 +6,7 @@
 𨨅	𲈃	ws	>:simplified	unihan
 𨨆	銙	W	<:variant	cjkvi-variants,wikidata
 𨨏	⿰釒七	Wi	>:ids-variant	glyphwiki
-𨨏	𬭛	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata
+𨨏	𬭛	ws	>:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata
 𨨒	⿰钅受	Wi	>:ids-variant	glyphwiki
 𨨕	鏒	W	<:variant	cjkvi-variants
 𨨖	琴	W	<:variant	cjkvi-variants,wikidata
@@ -15,8 +15,8 @@
 𨨛	𫓼	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata
 𨨝	𬭘	ws	>:simplified,>:variant	cjkvi-variants,unihan,wikidata
 𨨞	斧	W	<:variant	cjkvi-variants,wikidata
+𨨞	䗄	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𨨞	⿰釒⿱攵斤	Wi	>:ids-variant	glyphwiki
-𨨞	䗄	-	<:reduction	mj-shrink-map
 𨨞	𲈇	ws	>:simplified	unihan
 𨨟	鏓	W	<:variant	cjkvi-variants,wikidata
 𨨠	鋦	W	<:variant	cjkvi-variants,wikidata
@@ -28,7 +28,7 @@
 𨨣	⿰钅𰋙	Wi	>:ids-variant	glyphwiki
 𨨥	⿰钅罙	Wi	>:ids-variant	glyphwiki
 𨨧	⿰钅妾	Wi	>:ids-variant	glyphwiki
-𨨩	䛱	-	<:reduction	mj-shrink-map
+𨨩	䛱	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𨨩	𲈅	ws	>:simplified	unihan
 𨨫	⿰金釆	Wi	>:ids-variant	glyphwiki
 𨨫	⿰金采	Wi	>:ids-variant	cbeta	CB24501
@@ -88,6 +88,7 @@
 𨩰	𫟾	ws	>:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata
 𨩱	鏟	W	<:variant	cbeta,cjkvi-variants,wikidata	CB13528; moe:a04338-006
 𨩱	⿰钅彦	Wi	>:ids-variant	glyphwiki
+𨩱	铲	W	>:variant	nyukanseiji	table4_1
 𨩱	𠚿	-	<:reduction	mj-shrink-map
 𨩱	𨪑	-	<:reduction	mj-shrink-map
 𨩱	𨲨	-	<:reduction	mj-shrink-map
@@ -147,6 +148,8 @@
 𨪗	𨮱	W	>:variant	wikidata
 𨪘	錽	W	<:variant	wikidata
 𨪙	鏘	W	<:variant	cjkvi-variants,wikidata
+𨪙	锵	W	>:variant	nyukanseiji	table4_1
+𨪙	鳉	W	>:variant	nyukanseiji	table4_2
 𨪙	𮣗	-	<:reduction	mj-shrink-map
 𨪛	⿰釒𠩤	Wi	>:ids-variant	glyphwiki
 𨪜	𮸚	ws	>:simplified,>:variant	unihan,wikidata
@@ -184,7 +187,7 @@
 𨫋	𨫵	-	>:variant	cjkvi-variants
 𨫌	⿰钅晋	Wi	>:ids-variant	glyphwiki
 𨫍	鏸	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𨫍	鏭	-	<:reduction	mj-shrink-map
+𨫍	鏭	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𨫎	珍	W	<:variant	wikidata
 𨫏	鋝	W	<:variant	cjkvi-variants,wikidata
 𨫐	銍	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata

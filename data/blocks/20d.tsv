@@ -17,7 +17,7 @@
 𠴘	譐	-	<:variant	cjkvi-variants
 𠴚	怍	-	<:variant	cjkvi-variants
 𠴛	𡃕	ws	<:simplified	cjkvi-variants,opencc
-𠴟	咩	ws	>:simplified,<:variant	cjkvi-variants,wikidata
+𠴟	咩	ws	>:simplified,<:variant	cjkvi-variants,tongyong-guifan,wikidata
 𠴡	莞	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠴢	聲	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠴢	声	W	>:reduction	mj-shrink-map
@@ -30,6 +30,7 @@
 𠴩	⿳厶甘廾	Wi	>:ids-variant	glyphwiki
 𠴪	唰	W	<:variant	cjkvi-variants,wikidata
 𠴫	𠱙	W	<:variant	cjkvi-variants,wikidata
+𠴫	婌	W	<:variant	nyukanseiji	table4_2
 𠴫	寂	W	<:variant	cjkvi-variants
 𠴫	𽐧	W	>:small-seal	unicode-ucd
 𠴬	喋	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB15199; moe:a00632-001
@@ -40,7 +41,7 @@
 𠴰	嘔	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠴰	歐	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𠴰	欧	W	>:reduction	mj-shrink-map
-𠴰	咱	ws	>:simplified,<:variant	cjkvi-variants
+𠴰	咱	ws	>:simplified,<:variant	cjkvi-variants,tongyong-guifan
 𠴱	胡	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𠴲	誻	W	<:variant	cbeta,cjkvi-variants,wikidata	CB05736; moe:b04680-001
 𠴲	沓	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
@@ -67,8 +68,10 @@
 𠵃	囋	W	<:variant	cjkvi-variants
 𠵄	冔	W	<:variant	wikidata
 𠵄	𦊯	W	>:variant	cjkvi-variants
-𠵅	婲	-	<:reduction	mj-shrink-map
-𠵅	㬸	-	<:reduction	mj-shrink-map
+𠵅	婲	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𠵅	㬸	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𠵅		Wp	>:pua	nyukanseiji	table4_2:U+F3BA
+𠵅		Wp	>:pua	nyukanseiji	table4_2:U+F3BB
 𠵆	⿰口擔	Wi	>:ids-variant	glyphwiki
 𠵇	𫫀	W	>:variant	cjkvi-variants
 𠵊	善	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB34284; moe:a03222-005
@@ -145,8 +148,9 @@
 𠶮	善	-	>:reduction	mj-shrink-map
 𠶰	奝	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𠶲	𠷄	W	>:variant	cjkvi-variants,wikidata
-𠶳	啓	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
+𠶳	啓	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 𠶳	啟	W	<:variant	cjkvi-variants,wikidata
+𠶳	諬	W	<:variant	nyukanseiji	table4_1
 𠶴	𠯗	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠶴	咂	W	<:variant	cjkvi-variants
 𠶵	杞	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map

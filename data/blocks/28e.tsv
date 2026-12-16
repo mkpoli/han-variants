@@ -39,11 +39,11 @@
 𨸚	級	W	=:overlap,>:reduction,=:semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,yitizi
 𨸛	屹	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𨸛	阣	W	<:variant	cjkvi-variants
-𨸜	投	-	>:reduction	mj-shrink-map
+𨸜	投	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𨸝	氏	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𨸝	阺	W	=:overlap,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata,yitizi
 𨸞	阺	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
-𨸟	䧢	ws	<:reduction,<:simplified,<:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
+𨸟	䧢	ws	<:reduction,<:simplified,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji,opencc,unihan,wikidata,yitizi	table4_1
 𨸠	𢻌	W	<:variant	cjkvi-variants
 𨸥	阱	W	<:shuowen,<:variant	cjkvi-variants,opencc,wikidata
 𨸥	穽	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
@@ -72,8 +72,9 @@
 𨸳	𨹃	W	>:variant	cjkvi-variants
 𨸳	垜	-	>:reduction	mj-shrink-map
 𨸴	師	W	<:variant	wikidata
+𨸶	胓	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𨸶	䦿	W	>:variant	nyukanseiji	table4_2
 𨸶	陣	W	<:variant	wikidata
-𨸶	胓	-	<:reduction	mj-shrink-map
 𨸷	阸	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𨸷	厄	W	<:variant	cjkvi-variants
 𨸷	𿬶	W	>:small-seal	unicode-ucd
@@ -285,6 +286,7 @@
 𨻪	陵	W	>:reduction,=:semantic,<:shuowen,<:variant	cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata
 𨻪	𿬂	W	>:small-seal	unicode-ucd
 𨻫	隴	W	<:variant	cbeta,cjkvi-variants,wikidata	CB34827; moe:A04447-008
+𨻫	陇	W	>:variant	nyukanseiji	table4_1
 𨻭	隑	W	<:variant	cjkvi-variants,wikidata
 𨻯	隑	W	<:variant	cjkvi-variants,wikidata
 𨻰	陳	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata

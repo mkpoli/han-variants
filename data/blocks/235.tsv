@@ -45,7 +45,7 @@
 𣔱	㮴	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𣔱	艘	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𣔲	𣐒	W	<:variant	cjkvi-variants,wikidata
-𣔳	柝	W	>:reduction,<:shuowen,<:variant	cbeta,cjkvi-variants,mj-shrink-map,opencc,wikidata	CB10382; moe:b01667-003
+𣔳	柝	W	>:reduction,<:shuowen,<:variant	cbeta,cjkvi-variants,mj-shrink-map,nyukanseiji,opencc,wikidata	CB10382; moe:b01667-003; table4_1
 𣔳	𾁿	W	>:small-seal	unicode-ucd
 𣔴	㽕	W	<:variant	cjkvi-variants,wikidata
 𣔵	𣛳	W	>:variant	cjkvi-variants,wikidata
@@ -154,7 +154,9 @@
 𣖐	拍	W	<:variant	wikidata
 𣖑	掏	W	<:variant	cjkvi-variants,wikidata
 𣖒	棎	W	<:variant	cjkvi-variants,wikidata
-𣖔	榞	-	<:reduction	mj-shrink-map
+𣖔	榞	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𣖔	㴟	W	>:variant	nyukanseiji	table4_2
+𣖔	㷞	W	>:variant	nyukanseiji	table4_2
 𣖙	⿰木羙	Wi	>:ids-variant	glyphwiki
 𣖙	𭩽	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𣖙	楣	-	<:variant	cjkvi-variants
@@ -198,6 +200,7 @@
 𣖿	職	-	>:reduction	mj-shrink-map
 𣗀	楷	W	<:variant	cjkvi-variants,wikidata
 𣗂	楚	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𣗄	塃	W	>:variant	nyukanseiji	table4_2
 𣗆	槃	W	<:variant	wikidata
 𣗇	⿰木⿱覀灬	Wi	>:ids-variant	glyphwiki	extd-03974
 𣗇	⿱栖灬	Wi	>:ids-variant	glyphwiki
@@ -205,7 +208,7 @@
 𣗈	案	W	<:variant	wikidata
 𣗉	𣕄	W	<:variant	cjkvi-variants
 𣗊	樠	ws	<:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata
-𣗋	欓	ws	<:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+𣗋	欓	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,yitizi
 𣗌	𣖙	-	<:variant	cjkvi-variants
 𣗑	⿰木阵	Wi	>:ids-variant	glyphwiki
 𣗓	𬄞	W	>:variant	wikidata

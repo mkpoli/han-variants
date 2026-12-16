@@ -148,8 +148,8 @@
 𠁳	⿲⿲丨𰀁丨𰀁丨	Wi	>:ids-variant	glyphwiki
 𠁳	⿻山⿰𰀁𰀁	Wi	>:ids-variant	glyphwiki
 𠁳	𫵮	W	>:variant	wikidata
-𠁴	龜	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𠁴	亀	W	>:reduction	mj-shrink-map
+𠁴	龜	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	table4_1
+𠁴	亀	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_1
 𠁵	𠁹	W	>:variant	cjkvi-variants
 𠁷	丳	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠁹	⿰中与	Wi	>:ids-variant	glyphwiki
@@ -249,12 +249,12 @@
 𠂣	隱	W	<:variant	cjkvi-variants
 𠂣	𾞳	W	>:small-seal	unicode-ucd
 𠂤	堆	W	=:borrowed,>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,unihan,wikidata
+𠂤	㢈	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
+𠂤	㢑	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
 𠂤	𣳨	W	=:overlap,=:semantic	unihan,yitizi
 𠂤	𫡆	W	>:variant	wikidata
 𠂤	𿫽	W	>:small-seal	unicode-ucd
 𠂤	㠯	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𠂤	㢈	-	<:reduction	mj-shrink-map
-𠂤	㢑	-	<:reduction	mj-shrink-map
 𠂤	魁	-	=:borrowed	cjkvi-variants
 𠂥	官	W	<:variant	cjkvi-variants
 𠂥	𠂨	W	=:non-cognate,>:variant	cjkvi-variants
@@ -353,7 +353,7 @@
 𠃚	丩	W	<:variant	wikidata
 𠃚	糾	W	<:variant	cjkvi-variants
 𠃚	𽙸	W	>:small-seal	unicode-ucd
-𠃜	尸	W	<:variant	cjkvi-variants,wikidata
+𠃜	尸	W	<:variant	cjkvi-variants,nyukanseiji,wikidata	table4_2
 𠃝	荟	-	<:variant	cjkvi-variants
 𠃞	禮	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠃞	礼	W	>:reduction	mj-shrink-map

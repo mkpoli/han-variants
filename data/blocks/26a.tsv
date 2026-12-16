@@ -43,9 +43,9 @@
 𦨛	𦩷	W	>:variant	cjkvi-variants
 𦨜	舸	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𦨝	𦨢	W	>:variant	cjkvi-variants,wikidata
-𦨞	䎇	-	<:reduction	mj-shrink-map
-𦨞	䑢	-	<:reduction	mj-shrink-map
-𦨞	䚀	-	<:reduction	mj-shrink-map
+𦨞	䎇	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𦨞	䑢	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𦨞	䚀	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𦨟	觶	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𦨟	般	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𦨠	𦨢	W	>:variant	cjkvi-variants,wikidata
@@ -100,12 +100,12 @@
 𦩏	津	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𦩓	⿰舟參	Wi	>:ids-variant	glyphwiki
 𦩗	朕	W	<:variant	cjkvi-variants,wikidata
+𦩘	䑰	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𦩘	𮎊	W	>:variant	wikidata
 𦩘	𮎑	W	>:variant	wikidata
 𦩘	𨦈	W	>:variant	wikidata
 𦩘	舵	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𦩘	艇	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𦩘	䑰	-	<:reduction	mj-shrink-map
 𦩙	䑼	W	<:variant	cjkvi-variants,wikidata
 𦩝	𦪒	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 𦩞	兪	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
@@ -168,9 +168,9 @@
 𦪪	竼	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𦪪	篷	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𦪬	𦩥	W	<:variant	cjkvi-variants,wikidata
+𦪭	艇	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
+𦪭	達	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𦪭	𬜔	ws	>:simplified,>:variant	cjkvi-variants,unihan,wikidata
-𦪭	艇	-	>:reduction	mj-shrink-map
-𦪭	達	-	>:reduction	mj-shrink-map
 𦪮	艖	W	<:variant	cjkvi-variants,wikidata
 𦪰	𦪈	W	<:variant	cjkvi-variants,wikidata
 𦪱	濟	W	<:variant	cjkvi-variants
@@ -181,8 +181,8 @@
 𦪶	𦫈	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 𦪶	⿰舟彖	Wi	>:ids-variant	glyphwiki
 𦪶	欚	W	<:variant	cjkvi-variants
-𦪷	艒	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𦪷	䁼	-	<:reduction	mj-shrink-map
+𦪷	艒	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	table4_1
+𦪷	䁼	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𦪸	艖	W	<:variant	cjkvi-variants,wikidata
 𦪺	䑿	W	<:variant	cjkvi-variants,wikidata
 𦪼	⿰舟⿱⿰禾⿱尤匕日	Wi	>:ids-variant	glyphwiki
@@ -275,3 +275,4 @@
 𦫾	𦬊	W	>:variant	cjkvi-variants
 𦫿	艾	W	<:variant	cbeta,cjkvi-variants,wikidata	CB07835; moe:a03428-005
 𦫿	⿱䒑又	Wi	>:ids-variant	glyphwiki	irg2015-03546
+𦫿		Wp	>:pua	nyukanseiji	table4_2:U+F0E3

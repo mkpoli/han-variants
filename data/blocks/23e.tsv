@@ -11,7 +11,7 @@
 𣸈	𮳇	W	>:variant	wikidata
 𣸈	𿃾	W	>:small-seal	unicode-ucd
 𣸈	滾	-	>:reduction	mj-shrink-map
-𣸉	澾	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𣸉	澾	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	table4_1
 𣸋	畎	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𣸌	𣹇	W	>:variant	cjkvi-variants,wikidata
 𣸌	艐	W	<:variant	cjkvi-variants
@@ -38,7 +38,7 @@
 𣸞	熳	-	>:reduction	mj-shrink-map
 𣸟	洌	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𣸡	漆	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𣸣	濆	ws	<:simplified,<:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
+𣸣	濆	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,yitizi
 𣸤	⿰氵昘	Wi	>:ids-variant	rcc	R+103F; R+1040
 𣸤	凌	W	>:variant	rcc	R+1040
 𣸤	塄	W	>:variant	rcc	R+1040
@@ -84,8 +84,8 @@
 𣹞	溕	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𣹞	濛	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𣹟	灨	W	<:variant	cbeta,cjkvi-variants,wikidata	CB05834; moe:b02369-002
+𣹟	湏	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𣹟	贛	W	<:variant	cjkvi-variants
-𣹟	湏	-	>:reduction	mj-shrink-map
 𣹠	涴	W	<:variant	cjkvi-variants,wikidata
 𣹡	坻	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𣹡	汦	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -115,7 +115,7 @@
 𣹮	淠	W	<:variant	cjkvi-variants
 𣹰	浸	W	>:reduction,<:variant	cbeta,cjkvi-variants,mj-shrink-map,wikidata	CB11185; moe:a02204-002
 𣹰	𣺎	W	>:variant	cjkvi-variants
-𣹱	洽	-	>:reduction	mj-shrink-map
+𣹱	洽	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𣹲	𣸒	W	<:variant	cjkvi-variants,wikidata
 𣹲	漽	W	<:variant	cjkvi-variants,wikidata
 𣹲	𣖸	W	<:variant	cjkvi-variants
@@ -145,7 +145,7 @@
 𣺄	湴	W	<:variant	cjkvi-variants,wikidata
 𣺅	潟	W	<:variant	wikidata
 𣺆	漁	W	<:variant	wikidata
-𣺌	渺	ws	>:simplified,<:variant	cjkvi-variants,wikidata
+𣺌	渺	ws	>:simplified,<:variant	cjkvi-variants,tongyong-guifan,wikidata
 𣺍	湀	W	<:variant	cjkvi-variants,wikidata
 𣺎	浸	W	<:variant	cjkvi-variants,wikidata
 𣺎	𣹰	W	<:variant	cjkvi-variants

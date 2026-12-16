@@ -36,8 +36,8 @@
 𥐫	鑛	W	>:reduction	mj-shrink-map
 𥐬	矻	W	<:variant	cjkvi-variants
 𥐭	杵	W	<:variant	wikidata
-𥐮	礋	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𥐮	䂘	-	<:reduction	mj-shrink-map
+𥐮	礋	W	<:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	table4_1
+𥐮	䂘	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𥐯	𥖅	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 𥐰	𥕥	ws	<:simplified,>:variant	cjkvi-variants,opencc,unihan,wikidata,yitizi
 𥐱	𥑀	W	>:variant	wikidata
@@ -93,10 +93,10 @@
 𥑣	𥑽	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
 𥑣	砈	W	<:variant	cjkvi-variants
 𥑤	釉	W	<:variant	cbeta,cjkvi-variants,wikidata	CB34209; moe:a04254-003
+𥑥	姓	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
+𥑥	硃	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𥑥	⿰䂖生	Wi	>:ids-variant	glyphwiki
 𥑥	䂳	W	<:variant	wikidata
-𥑥	姓	-	>:reduction	mj-shrink-map
-𥑥	硃	-	>:reduction	mj-shrink-map
 𥑦	砉	W	<:variant	wikidata
 𥑧	䂤	W	<:variant	cjkvi-variants,wikidata
 𥑨	硇	W	<:variant	cjkvi-variants,wikidata
@@ -114,10 +114,10 @@
 𥑶	磊	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𥑶	礧	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𥑶	礨	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
+𥑷	硬	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𥑷	𥒏	W	>:variant	cjkvi-variants
 𥑷	䃋	W	<:variant	wikidata
 𥑷	𥔢	W	>:variant	cjkvi-variants
-𥑷	硬	-	>:reduction	mj-shrink-map
 𥑺	磀	W	<:variant	cjkvi-variants,wikidata
 𥑻	珗	W	<:variant	cjkvi-variants,wikidata
 𥑽	𥑣	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
@@ -158,7 +158,7 @@
 𥒪	䃕	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𥒪	磱	W	<:variant	cjkvi-variants,wikidata
 𥒯	煉	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𥒰	哺	-	>:reduction	mj-shrink-map
+𥒰	哺	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𥒴	硭	W	<:variant	cjkvi-variants,wikidata
 𥒵	䂙	W	<:variant	cjkvi-variants,wikidata
 𥒵	𰻱	W	>:variant	wikidata
@@ -196,6 +196,7 @@
 𥓗	𥕁	W	>:variant	cjkvi-variants
 𥓗	𥖭	W	>:variant	cjkvi-variants
 𥓘	碭	W	<:variant	wikidata
+𥓙	榃	W	>:variant	nyukanseiji	table4_2
 𥓚	磃	W	<:variant	cjkvi-variants,wikidata
 𥓝	𬒃	ws	>:simplified	cjkvi-variants
 𥓨	揅	W	<:variant	wikidata

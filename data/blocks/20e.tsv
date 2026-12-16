@@ -90,12 +90,12 @@
 𠹢	嗀	W	<:variant	cjkvi-variants
 𠹣	𤕦	W	>:variant	cjkvi-variants,wikidata
 𠹣	𠵪	W	<:variant	cjkvi-variants
-𠹤	㥨	-	<:reduction	mj-shrink-map
+𠹤	㥨	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𠹦	㗪	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠹧	商	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠹨	殂	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𠹩	羣	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 𠹩	群	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
-𠹩	羣	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 𠹪	䞤	W	<:variant	cjkvi-variants,wikidata
 𠹫	嗇	W	<:variant	cjkvi-variants,wikidata
 𠹬	禍	W	<:variant	wikidata
@@ -115,12 +115,12 @@
 𠺑	笑	W	<:variant	cjkvi-variants,wikidata
 𠺓	啀	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map,wikidata
 𠺓	嘊	W	<:variant	cjkvi-variants
+𠺕	媹	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+𠺕	嵧	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𠺕	⿰口⿱比由	Wi	>:ids-variant	glyphwiki	u20e95-itaiji-001
 𠺕	⿰口㽞	Wi	>:ids-variant	glyphwiki	cbeta-26884
 𠺕	𭋖	W	>:variant	wikidata
 𠺕	嘹	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𠺕	媹	-	<:reduction	mj-shrink-map
-𠺕	嵧	-	<:reduction	mj-shrink-map
 𠺖	𭈈	ws	>:simplified,>:variant	unihan,wikidata
 𠺛	耄	W	<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,wikidata
 𠺛	𦒺	W	<:specialized-semantic,>:specialized-semantic,>:variant	cjkvi-variants,wikidata
@@ -209,7 +209,7 @@
 𠻲	𭊆	W	>:variant	wikidata
 𠻳	⿰口勑	Wi	>:ids-variant	glyphwiki
 𠻳	⿰口敇	Wi	>:ids-variant	glyphwiki
-𠻳	嗽	ws	>:reduction,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,wikidata
+𠻳	嗽	ws	>:reduction,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	cjkvi-variants,mj-shrink-map,tongyong-guifan,wikidata
 𠻳	㘀	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𠻶	嗼	W	<:shuowen,<:variant	cjkvi-variants,opencc,wikidata
 𠻶	𽐨	W	>:small-seal	unicode-ucd

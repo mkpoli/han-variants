@@ -151,6 +151,27 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'CC0-1.0',
     attribution: '国务院『通用规范汉字表』(国发〔2013〕23号); mandel59, CC0 1.0',
   },
+  nyukanseiji: {
+    id: 'nyukanseiji',
+    name: '出入国在留管理庁 在留カード等に係る漢字氏名の表記等に関する告示 別表第四 (nyukanseiji)',
+    url: 'https://github.com/mandel59/nyukanseiji',
+    license: 'Japan-Government-Notice',
+    attribution: '出入国在留管理庁; structured by mandel59/nyukanseiji (mojidata)',
+  },
+  joyokanjihyo: {
+    id: 'joyokanjihyo',
+    name: '文化庁 常用漢字表 (joyokanjihyo)',
+    url: 'https://github.com/mandel59/joyokanjihyo',
+    license: 'Japan-Government-Notice',
+    attribution: '文化庁『常用漢字表』; structured by mandel59/joyokanjihyo (mojidata)',
+  },
+  doon: {
+    id: 'doon',
+    name: '文化庁 同音の漢字による書きかえ (1956)',
+    url: 'https://github.com/mandel59/doonnokanjiniyorukakikae',
+    license: 'CC0-1.0',
+    attribution: '国語審議会『同音の漢字による書きかえ』; mandel59, CC0 1.0',
+  },
   'mj-kanji': {
     id: 'mj-kanji',
     name: 'MJ文字情報一覧表 (IPA)',

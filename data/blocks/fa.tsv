@@ -1,20 +1,21 @@
-切	切	W	>:compatibility	unicode-ucd
-度	度	W	>:compatibility	unicode-ucd
-拓	拓	W	>:compatibility	unicode-ucd
-糖	糖	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
-宅	宅	W	>:compatibility	unicode-ucd
-洞	洞	W	>:compatibility	unicode-ucd
-暴	暴	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
-輻	輻	W	>:compatibility	unicode-ucd
-行	行	W	>:compatibility	unicode-ucd
-降	降	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
-見	見	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
-廓	廓	W	>:compatibility	unicode-ucd
-兀	兀	W	>:compatibility	unicode-ucd
+切	切	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+度	度	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+拓	拓	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+糖	糖	W	>:compatibility,<:variant	glyphwiki,nyukanseiji,unicode-ucd	table4_1
+宅	宅	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+洞	洞	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+暴	暴	W	>:compatibility,<:variant	glyphwiki,nyukanseiji,unicode-ucd	table4_1
+輻	輻	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+行	行	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+降	降	W	>:compatibility,<:variant	glyphwiki,nyukanseiji,unicode-ucd	table4_1
+見	見	W	>:compatibility,<:variant	glyphwiki,nyukanseiji,unicode-ucd	table4_1
+廓	廓	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
+兀	兀	W	>:compatibility,<:variant	nyukanseiji,unicode-ucd	table4_1
 嗀	嗀	W	>:compatibility	unicode-ucd
-﨎	雙	-	>:reduction	mj-shrink-map
-﨏	唂	-	<:reduction	mj-shrink-map
-塚	塚	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+嗀	殼	W	<:variant	nyukanseiji	table4_2
+﨎	雙	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
+﨏	唂	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+塚	塚	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 塚	𠣥	-	<:reduction	mj-shrink-map
 﨑	崎	W	>:reduction,=:semantic,<:variant	cbeta,cjkvi-variants,mj-shrink-map,unihan	CB32358; moe:a01124-001
 﨑	埼	W	=:semantic,<:variant	cjkvi-variants,unihan
@@ -24,14 +25,18 @@
 﨑	𥔎	W	=:semantic,>:variant	cjkvi-variants,unihan
 﨑	⿰山⿱立可	Wi	>:ids-variant	glyphwiki	gt-73177
 﨑	陭	W	=:semantic	unihan
+﨑		Wp	>:pua	nyukanseiji	table4_1:U+EFE4
+﨑		Wp	>:pua	nyukanseiji	table4_1:U+F40C
 﨑	𡼋	-	<:reduction	mj-shrink-map
 晴	晴	W	>:compatibility,<:variant	cjkvi-variants,glyphwiki,unicode-ucd
 晴	暒	W	<:variant	cjkvi-variants
+﨓	𡠞	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 﨓	⿰木⿱䒑⿰彳寸	Wi	>:ids-variant	glyphwiki
 﨓	⿰木⿱䒑付	Wi	>:ids-variant	glyphwiki	shincho-05193
 﨓	⿰木⿸⿱丷厂付	Wi	>:ids-variant	glyphwiki
 﨓	⿰木蒔	Wi	>:ids-variant	glyphwiki
-﨓	𡠞	-	<:reduction	mj-shrink-map
+﨔	榉	W	>:variant	nyukanseiji	table4_1
+﨔	櫸	W	>:variant	nyukanseiji	table4_1
 﨔	欅	W	<:variant	cjkvi-variants
 凞	凞	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd
 凞	熙	W	<:variant	cbeta,cjkvi-variants	CB07799; moe:a02432-007
@@ -46,23 +51,25 @@
 猪	豬	W	<:variant	cjkvi-variants
 猪	𧳯	-	<:reduction	mj-shrink-map
 益	益	W	>:compatibility,=:semantic,<:variant	cjkvi-variants,glyphwiki,unicode-ucd,unihan
-礼	礼	W	>:compatibility,=:semantic,<:variant	glyphwiki,unicode-ucd,unihan
+礼	礼	W	>:compatibility,=:semantic,<:variant	glyphwiki,nyukanseiji,unicode-ucd,unihan	table4_1
 礼	禮	W	=:semantic,<:variant	cbeta,cjkvi-variants,unihan	CB20154; moe:a02906-017
-神	神	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+神	神	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 神	𥙍	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 神	𥚞	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 神	𥛃	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 神	𥛠	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 神	𥜩	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-祥	祥	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+祥	祥	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 祥	𢒑	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+祥	㬕	W	>:variant	nyukanseiji	table4_2
 祥	𮃁	W	<:reduction	mj-shrink-map
-福	福	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+祥		Wp	>:pua	nyukanseiji	table4_1:U+EFDC
+福	福	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 福	𤔜	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 福	𮂊	W	<:reduction	mj-shrink-map
 福	褔	W	<:reduction	mj-shrink-map
 福	𮂔	-	<:reduction	mj-shrink-map
-靖	靖	W	>:compatibility,<:variant	cjkvi-variants,glyphwiki,unicode-ucd
+靖	靖	W	>:compatibility,<:variant	cjkvi-variants,glyphwiki,nyukanseiji,unicode-ucd	table4_1
 靖	竫	W	<:variant	cjkvi-variants
 精	精	W	>:compatibility,<:variant	cjkvi-variants,glyphwiki,unicode-ucd
 精	䊒	W	<:variant	cjkvi-variants
@@ -70,33 +77,39 @@
 羽	𦏲	W	>:variant	cjkvi-variants
 﨟	臈	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 﨟	臘	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
+﨟	䔽	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+﨟	䔾	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+﨟	藒	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+﨟		Wp	>:pua	nyukanseiji	table4_2:U+F2EE
 﨟	𦡳	-	<:reduction	mj-shrink-map
-﨟	䔽	-	<:reduction	mj-shrink-map
-﨟	䔾	-	<:reduction	mj-shrink-map
-﨟	藒	-	<:reduction	mj-shrink-map
 蘒	蘒	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
 蘒	𦵒	-	<:reduction	mj-shrink-map
-諸	諸	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+諸	諸	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 諸	𢒕	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 諸	𣦁	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+諸	譇	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 諸	𧭷	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-諸	譇	-	<:reduction	mj-shrink-map
-﨣	赳	W	>:reduction,<:variant	cbeta,mj-shrink-map	CB33981; moe:a03991-003
+諸	诸	W	>:variant	nyukanseiji	table4_1
+﨣	赳	W	>:reduction,<:variant	cbeta,mj-shrink-map,nyukanseiji	CB33981; moe:a03991-003; table4_1
 﨣	𧺯	W	=:z	cjkvi-variants
 﨤	返	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 﨤	𬩔	W	>:variant	wikidata
 逸	逸	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
-都	都	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+都	都	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 都	𨛷	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+都	鄑	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 都	𨟞	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 都	𨜁	W	>:variant	cjkvi-variants
 都	𮟾	W	<:reduction	mj-shrink-map
-都	鄑	-	<:reduction	mj-shrink-map
 﨧	⿰钅孝	Wi	>:ids-variant	glyphwiki
+﨧	硣	W	<:variant	nyukanseiji	table4_2
+﨧	銠	W	<:variant	nyukanseiji	table4_2
 﨨	⿰钅幸	Wi	>:ids-variant	glyphwiki
+﨨	婞	W	<:variant	nyukanseiji	table4_2
+﨨	錴	W	<:variant	nyukanseiji	table4_2
+﨩	搗	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
+﨩	隝	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 﨩	⿰阝岛	Wi	>:ids-variant	glyphwiki
-﨩	搗	-	>:reduction	mj-shrink-map
-﨩	隝	-	>:reduction	mj-shrink-map
 飯	飯	W	>:compatibility,<:variant	cjkvi-variants,glyphwiki,unicode-ucd
 飯	飰	W	<:variant	cjkvi-variants
 飯	𩚳	W	>:variant	cjkvi-variants
@@ -108,74 +121,77 @@
 鶴	鶴	W	>:compatibility,<:variant	cbeta,cjkvi-variants,glyphwiki,unicode-ucd	CB15112; moe:a04740-004
 郞	郞	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
 隷	隷	W	>:compatibility,<:variant	glyphwiki,unicode-ucd
-侮	侮	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+侮	侮	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+侮	㑄	W	<:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 侮	𠆸	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-侮	㑄	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 侮	㚢	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 侮	娒	-	<:reduction	mj-shrink-map
-僧	僧	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-免	免	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+僧	僧	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+免	免	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 免	𭀠	-	<:reduction	mj-shrink-map
-勉	勉	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+勉	勉	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 勉	𠢖	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-勉	葂	-	<:reduction	mj-shrink-map
-勤	勤	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-卑	卑	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+勉	葂	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+勤	勤	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+卑	卑	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 卑	𡮁	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 卑	𤰞	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 卑	𭅡	W	<:reduction	mj-shrink-map
-喝	喝	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+喝	喝	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 喝	𠿒	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 喝	𡀽	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 喝	𡁁	-	<:reduction	mj-shrink-map
-嘆	嘆	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+嘆	嘆	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 嘆	𡂥	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 嘆	𣥁	-	<:reduction	mj-shrink-map
-器	器	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+器	器	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 器	𡄛	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 器	𦈯	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 器	噐	W	<:variant	cjkvi-variants
-塀	塀	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-墨	墨	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-層	層	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+塀	塀	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+墨	墨	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+層	層	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+層	层	W	>:variant	nyukanseiji	table4_1
 屮	屮	W	>:compatibility,=:non-cognate,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
 屮	𠂇	-	<:reduction	mj-shrink-map
 屮	㔫	-	<:reduction	mj-shrink-map
 屮	屮	-	=:non-cognate	cjkvi-variants
-悔	悔	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+悔	悔	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 悔	𢙽	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-悔	烸	-	<:reduction	mj-shrink-map
-慨	慨	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+悔	烸	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+慨	慨	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 慨	嘅	-	<:reduction	mj-shrink-map
 慨	𢟪	-	<:reduction	mj-shrink-map
-憎	憎	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+憎	憎	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 憎	噌	-	<:variant	cjkvi-variants
 憎	䁬	-	<:variant	cjkvi-variants
-懲	懲	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
-懲	惩	W	<:reduction	mj-shrink-map
-敏	敏	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+懲	懲	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+懲	惩	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
+懲	㠞	W	>:variant	nyukanseiji	table4_2
+敏	敏	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 敏	勄	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-既	既	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-既	黖	-	<:reduction	mj-shrink-map
-暑	暑	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-梅	梅	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+既	既	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+既	黖	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+暑	暑	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+梅	梅	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+梅	挴	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 梅	𣒫	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 梅	楳	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 梅	槑	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-梅	挴	-	<:reduction	mj-shrink-map
+梅	䋦	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+梅	𧚀	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 梅	𭩱	-	<:reduction	mj-shrink-map
-梅	䋦	-	<:reduction	mj-shrink-map
-梅	𧚀	-	<:reduction	mj-shrink-map
-海	海	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+海	海	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+海	嗨	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 海	𣴴	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-海	嗨	-	<:reduction	mj-shrink-map
 渚	渚	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
-漢	漢	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+漢	漢	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 漢	𣶔	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 漢	㵄	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 漢	𤁉	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+漢	汉	W	>:variant	nyukanseiji	table4_1
 漢	𭲑	-	<:reduction	mj-shrink-map
-煮	煮	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+煮	煮	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 煮	𤆯	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 煮	䰞	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 煮	煑	W	<:variant	cjkvi-variants
@@ -185,33 +201,34 @@
 煮	𤑨	-	<:reduction	mj-shrink-map
 爫	爫	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
 琢	琢	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
-琢	㙇	-	<:reduction	mj-shrink-map
-碑	碑	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+琢	㙇	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+琢		Wp	>:pua	nyukanseiji	table4_2:U+EFF3
+碑	碑	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 碑	𥓓	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-社	社	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+社	社	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 社	𣴳	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+社	䀅	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 社	𥙭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 社	𥙲	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 社	䄕	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-社	䀅	-	<:reduction	mj-shrink-map
-祉	祉	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-祈	祈	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+祉	祉	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+祈	祈	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 祈	𣄨	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 祐	祐	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
+祐	袥	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 祐	𨳾	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 祐	祏	W	<:reduction	mj-shrink-map
 祐	𧙗	W	<:reduction	mj-shrink-map
 祐	𮁩	-	<:reduction	mj-shrink-map
-祐	袥	-	<:reduction	mj-shrink-map
-祖	祖	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+祖	祖	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 祖	𥘲	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-祖	䔃	-	<:reduction	mj-shrink-map
-祝	祝	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+祖	䔃	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+祝	祝	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 祝	𥘱	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 祝	𩚶	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 祝	祱	W	<:reduction	mj-shrink-map
-禍	禍	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-禍	旤	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
+禍	禍	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+禍	旤	W	<:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 禍	𣨱	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 禍	𣨷	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 禍	䄀	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
@@ -219,47 +236,57 @@
 禍	𥚍	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 禍	𥛔	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 禍	𧙹	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+禍	祸	W	>:variant	nyukanseiji	table4_1
 禍	𣄸	-	<:reduction	mj-shrink-map
 禎	禎	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
+禎	祯	W	>:variant	nyukanseiji	table4_1
 禎	𬓲	W	<:reduction	mj-shrink-map
 禎	𬡥	W	<:reduction	mj-shrink-map
-穀	穀	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+穀	穀	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+穀	瀔	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 穀	𥝻	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 穀	糓	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-穀	瀔	-	<:reduction	mj-shrink-map
-穀	䍍	-	<:reduction	mj-shrink-map
+穀	䍍	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+穀		Wp	>:pua	nyukanseiji	table4_1:U+F7F3
 穀	𩁡	-	<:reduction	mj-shrink-map
 穀	𪇗	-	<:reduction	mj-shrink-map
-突	突	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+突	突	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 突	𡦾	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 突	宊	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
+突		Wp	>:pua	nyukanseiji	table4_1:U+F448
 突	𠖔	-	<:reduction	mj-shrink-map
 突	堗	-	<:reduction	mj-shrink-map
 突	𡧚	-	<:reduction	mj-shrink-map
 突	𡩅	-	<:reduction	mj-shrink-map
 突	𡩙	-	<:reduction	mj-shrink-map
-節	節	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+節	節	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+節	籂	W	>:variant	nyukanseiji	table4_2
+節	节	W	>:variant	nyukanseiji	table4_1
 節	𠐉	-	<:reduction	mj-shrink-map
 節	卪	-	<:reduction	mj-shrink-map
 節	𢎟	-	<:reduction	mj-shrink-map
 節	莭	-	<:reduction	mj-shrink-map
-練	練	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-練	綀	-	<:reduction	mj-shrink-map
+練	練	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+練	綀	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+練	练	W	>:variant	nyukanseiji	table4_1
 縉	縉	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
+縉	缙	W	>:variant	nyukanseiji	table4_1
 縉	𦇢	-	<:reduction	mj-shrink-map
-繁	繁	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+繁	繁	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+繁	瀪	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+繁	瀿	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 繁	䌓	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-繁	瀪	-	<:reduction	mj-shrink-map
-繁	瀿	-	<:reduction	mj-shrink-map
+繁	緐	W	>:variant	nyukanseiji	table4_1
 繁	𥿋	-	<:reduction	mj-shrink-map
 繁	䋣	-	<:reduction	mj-shrink-map
-署	署	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+署	署	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 署	𦋧	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-者	者	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-臭	臭	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+者	者	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+臭	臭	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+臭	狊	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 臭	臰	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
-臭	狊	-	<:reduction	mj-shrink-map
-臭	郹	-	<:reduction	mj-shrink-map
+臭	郹	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+臭	鄓	W	>:variant	nyukanseiji	table4_2
 艹	艹	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
 艹	艹	W	>:variant	cjkvi-variants
 艹	䒑	W	<:variant	cjkvi-variants
@@ -267,50 +294,56 @@
 艹	䒑	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 艹	艸	W	<:variant	cjkvi-variants
 艹	艹	W	<:variant	cjkvi-variants
-著	著	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+著	著	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 著	𣥧	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 著	𣋐	-	<:reduction	mj-shrink-map
-褐	褐	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+褐	褐	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+褐	䋵	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+褐	䕣	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 褐	𧝶	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 褐	𧝽	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-褐	䋵	-	<:reduction	mj-shrink-map
-褐	䕣	-	<:reduction	mj-shrink-map
-視	視	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+視	視	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 視	𤋇	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+視	眂	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
 視	𥄙	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 視	𥄚	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 視	眎	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
+視	眡	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
 視	𥅭	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 視	𥉙	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+視	䙹	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+視	䚂	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 視	𭾟	W	<:reduction	mj-shrink-map
-視	眂	-	<:reduction	mj-shrink-map
-視	眡	-	<:reduction	mj-shrink-map
-視	䙹	-	<:reduction	mj-shrink-map
-視	䚂	-	<:reduction	mj-shrink-map
+視	视	W	>:variant	nyukanseiji	table4_1
 視	𧡺	-	<:reduction	mj-shrink-map
-謁	謁	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
-謁	馤	-	<:reduction	mj-shrink-map
-謹	謹	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+謁	謁	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+謁	馤	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+謁	谒	W	>:variant	nyukanseiji	table4_1
+謹	謹	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 謹	𧭩	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-賓	賓	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+謹	谨	W	>:variant	nyukanseiji	table4_1
+賓	賓	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+賓	䆥	W	<:reduction,<:variant,>:variant	cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 賓	𡧎	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 賓	𡪛	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 賓	𡫅	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 賓	𤍘	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-賓	䆥	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 賓	𥦎	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 賓	賔	W	<:reduction,<:variant	cjkvi-variants,mj-shrink-map
 賓	𧶉	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 賓	𧶎	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-賓	顮	-	<:reduction	mj-shrink-map
-贈	贈	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+賓	顮	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
+賓	宾	W	>:variant	nyukanseiji	table4_1
+贈	贈	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 贈	𧸑	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+贈	赠	W	>:variant	nyukanseiji	table4_1
 辶	辶	W	>:compatibility,<:reduction,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd
-逸	逸	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+逸	逸	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 逸	𠡓	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 逸	𤖍	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 逸	𤖚	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-難	難	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+難	難	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
+難	㬮	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 難	𩀡	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 難	𩀤	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 難	𩁘	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
@@ -320,8 +353,8 @@
 難	𩁬	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 難	𩁳	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 難	𪇼	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
-難	㬮	-	<:reduction	mj-shrink-map
-響	響	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,mj-shrink-map,unicode-ucd,unihan
+難	难	W	>:variant	nyukanseiji	table4_1
+響	響	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 響	响	-	<:reduction	mj-shrink-map
 響	𡨇	-	<:reduction	mj-shrink-map
 響	𡪆	-	<:reduction	mj-shrink-map
@@ -332,10 +365,11 @@
 響	𩐢	-	<:reduction	mj-shrink-map
 響	𩐿	-	<:reduction	mj-shrink-map
 響	𩜋	-	<:reduction	mj-shrink-map
-頻	頻	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,mj-shrink-map,unicode-ucd,unihan
+頻	頻	W	>:compatibility,<:reduction,>:shinjitai,<:variant	cjkvi-variants,glyphwiki,joyokanjihyo,mj-shrink-map,unicode-ucd,unihan
 頻	𩓯	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 頻	𩔤	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
 頻	𩕘	W	<:reduction,>:variant	cjkvi-variants,mj-shrink-map
+頻	频	W	>:variant	nyukanseiji	table4_1
 頻	𠐺	-	<:reduction	mj-shrink-map
 頻	𨽗	-	<:reduction	mj-shrink-map
 恵	恵	W	>:compatibility	unicode-ucd
