@@ -21,6 +21,9 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **HNG 漢字字体規範史データセット** (`chise/hng-basic-data`) — basic dataset (CC-BY-SA-4.0)
 - **Cursive Glyphs** (`mkpoli/cursive-glyphs`) — normalized cursive forms & PUA links (MIT)
 - **MOE PUA** (`happyhakka.moe.edu.tw/crechar`) — Ministry of Education PUA-to-Unicode character mappings
+- **MOE 異體字字典** (`kcwu/moedict-variants`) — Taiwan Ministry of Education *Dictionary of Chinese Character Variants* A/B/C tables (incl. Extension B–G code points)
+- **IRG IWDS** (`yi-bai/iwds`) — ISO/IEC JTC1/SC2/WG2/IRG disunified character pairs
+- **Structural Derivation (`han-variants/derive`)** — Editorial tier generating 1-step component-substituted and layout-alternated 異寫字 IDS from `data/components.tsv` and `data/layouts.tsv`
 
 ## Usage
 

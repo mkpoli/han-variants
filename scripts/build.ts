@@ -49,11 +49,14 @@ const variantsPath = arg('--variants', '../glyph-atlas/data/vocab/kanji-variants
 const familiesPath = arg('--families', '../glyph-atlas/data/vocab/grapheme-families.tsv')
 const glyphwikiPath = arg('--glyphwiki', '../han-input/cache/glyphwiki-dump.tar.gz')
 const cbetaPath = arg('--cbeta', '../han-input/cache/cbeta_gaiji-857156a.json')
-const tghbPath = arg('--tghb', '')
-const nyukanPath = arg('--nyukan', '')
-const joyoPath = arg('--joyo', '')
-const doonPath = arg('--doon', '')
-const rccPath = arg('--rcc', '')
+const tghbPath = arg('--tghb', '.cache/tghb_variants.txt')
+const nyukanPath = arg('--nyukan', '.cache/nyukanseiji.json')
+const joyoPath = arg('--joyo', '.cache/joyokanjihyo.json')
+const doonPath = arg('--doon', '.cache/doon.txt')
+const moedictPath = arg('--moedict', '.cache/moedict-variants.txt')
+const iwdsPath = arg('--iwds', '../han-input/cache/iwds.xml')
+const equivalentsPath = arg('--equivalents', '../glyph-atlas/data/vocab/kanji-equivalents.tsv')
+const rccPath = arg('--rcc', '.cache/rcc-export.json')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
 const componentsPath = arg('--components', '../glyph-atlas/data/vocab/han-component-variants.tsv')
@@ -487,6 +490,77 @@ if (doonPath && existsSync(doonPath)) {
       seenDoon.add(`${a}\t${b}`)
       addEdge(a, b, 'substitute', 'doon', '')
     }
+  }
+}
+
+// 7c. Ingest Taiwan MOE 異體字字典 (kcwu/moedict-variants/list.txt)
+if (moedictPath && existsSync(moedictPath)) {
+  const decodeMoeChar = (col4: string, col5: string): string | null => {
+    const direct = col4?.trim()
+    if (direct && [...direct].length === 1 && /\p{Script=Han}/u.test(direct)) return direct
+    const pngMatch = /\/([0-9a-fA-F]{4,6})\.png$/.exec(col5?.trim() ?? '')
+    if (!pngMatch) return null
+    const cp = parseInt(pngMatch[1], 16)
+    // Skip PUA ranges (e000-f8ff, f0000-10ffff) — keep only real Unicode CJK ideographs
+    if (!Number.isFinite(cp) || cp > 0x10ffff || (cp >= 0xe000 && cp <= 0xf8ff) || cp >= 0xf0000) return null
+    const ch = String.fromCodePoint(cp)
+    return /\p{Script=Han}/u.test(ch) ? ch : null
+  }
+  const headByCode = new Map<string, string>()
+  const moeLines = readFileSync(moedictPath, 'utf8').split('\n')
+  for (const line of moeLines) {
+    if (!line) continue
+    const [id, kind, , col4 = '', col5 = ''] = line.split('\t')
+    if (kind === '正' && id && !id.includes('-')) {
+      const ch = decodeMoeChar(col4, col5)
+      if (ch) headByCode.set(id, ch)
+    }
+  }
+  const seenMoe = new Set<string>()
+  for (const line of moeLines) {
+    if (!line) continue
+    const [id, kind, , col4 = '', col5 = ''] = line.split('\t')
+    if (!id || kind === '正' || !id.includes('-')) continue
+    const headId = id.split('-')[0]
+    const headChar = headByCode.get(headId)
+    const varChar = decodeMoeChar(col4, col5)
+    if (!headChar || !varChar || headChar === varChar) continue
+    const key = `${headChar}\t${varChar}`
+    if (seenMoe.has(key)) continue
+    seenMoe.add(key)
+    addEdge(headChar, varChar, 'variant', 'moedict-variants', '', id)
+  }
+}
+
+// 7d. Ingest IRG IWDS disunified character pairs (han-input/cache/iwds.xml)
+if (iwdsPath && existsSync(iwdsPath)) {
+  const xml = readFileSync(iwdsPath, 'utf8')
+  const seenIwds = new Set<string>()
+  for (const m of xml.matchAll(/<disunified>([^<]+)<\/disunified>/g)) {
+    for (const item of m[1].split(',')) {
+      const chars = [...item.replace(/\*/g, '').trim()].filter(ch => /\p{Script=Han}/u.test(ch))
+      if (chars.length < 2) continue
+      for (let i = 0; i < chars.length; i++) {
+        for (let j = i + 1; j < chars.length; j++) {
+          const [a, b] = chars[i] < chars[j] ? [chars[i], chars[j]] : [chars[j], chars[i]]
+          const key = `${a}\t${b}`
+          if (seenIwds.has(key)) continue
+          seenIwds.add(key)
+          addEdge(a, b, 'variant', 'iwds', '')
+        }
+      }
+    }
+  }
+}
+
+// 7e. Ingest glyph-atlas kanji-equivalents.tsv (MJ X0213 itaiji & shinji-kyuji)
+if (equivalentsPath && existsSync(equivalentsPath)) {
+  for (const line of readFileSync(equivalentsPath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
+    const [a, b, relation, source] = line.split('\t')
+    if (!a || !b || a === b || [...a].length !== 1 || [...b].length !== 1) continue
+    if (source === 'mj-main-table') addEdge(a, b, 'variant', 'mj-kanji', '', relation || 'itaiji')
+    else if (source === 'mj-shrink-map' && relation === 'shinji-kyuji') addEdge(b, a, 'shinjitai', 'mj-shrink-map', '')
   }
 }
 

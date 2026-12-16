@@ -186,6 +186,20 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'factual-mapping',
     attribution: 'Ministry of Education, R.O.C., 自造字轉換字碼工具',
   },
+  'moedict-variants': {
+    id: 'moedict-variants',
+    name: '中華民國教育部《異體字字典》(kcwu/moedict-variants)',
+    url: 'https://github.com/kcwu/moedict-variants',
+    license: 'CC-BY-ND-3.0-TW / factual-mapping',
+    attribution: '中華民國教育部《異體字字典》; index compiled by kcwu/moedict-variants',
+  },
+  iwds: {
+    id: 'iwds',
+    name: 'IRG Working Document Series (yi-bai/iwds) disunified pairs',
+    url: 'https://github.com/yi-bai/iwds',
+    license: 'factual-mapping',
+    attribution: 'ISO/IEC JTC1/SC2/WG2/IRG IWDS; structured by yi-bai/iwds',
+  },
 }
 
 /** Relations under which one form may be written for another. */

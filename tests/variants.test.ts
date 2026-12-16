@@ -10,6 +10,7 @@ import {
 } from '../src/index'
 import { createFileStore } from '../src/node'
 import { parseComponentVariants, parseLayoutVariants } from '../src/components'
+import { buildComponentIndex, deriveIdsVariants } from '../src/derive'
 
 const store = createFileStore()
 
@@ -48,10 +49,11 @@ describe('han-variants', () => {
     const direct = await store.lookup('𠦑')
     expect(direct.widened).toContain('叔')
 
-    const expanded = await store.expand('𠦑', { hops: 2, limit: 20 })
+    const expanded = await store.expand('𠦑', { hops: 2, limit: 28 })
     expect(expanded).toContain('叔')
     expect(expanded).toContain('尗')
     expect(expanded).toContain('𡬟')
+    expect(expanded).toContain('⿻⿻丶廾小')
   })
 
   test('keeps simplified pairs apart from auto-widening by default (干/乾/幹)', async () => {
@@ -148,6 +150,29 @@ describe('han-variants', () => {
     const cbeta = await store.lookup('⿱八異')
     expect(cbeta.widened).toContain('兾')
     expect(cbeta.links.some(l => l.sources.includes('cbeta'))).toBe(true)
+  })
+
+  test('includes Taiwan MOE 異體字字典 (moedict-variants) and IRG IWDS disunified pairs', async () => {
+    const shu = await store.lookup('叔')
+    const moe = shu.links.find(l => l.target === '𠦑')
+    expect(moe?.sources).toContain('moedict-variants')
+    expect(moe?.note).toContain('A00474-002')
+
+    const ren = await store.lookup('任')
+    const iwds = ren.links.find(l => l.target === '仼')
+    expect(iwds?.sources).toContain('iwds')
+    expect(iwds?.widens).toBe(true)
+  })
+
+  test('derives structural 異寫字 IDS variants from components.tsv and layouts.tsv', () => {
+    const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
+    const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))
+    const index = buildComponentIndex(comps)
+    const derived = deriveIdsVariants('⿰禾火', index, layouts)
+    expect(derived.length).toBeGreaterThan(0)
+    // flip_lr on 禾 derives ⿰火禾 (秋 <-> 秌)
+    expect(derived.some(d => d.kind === 'layout' && d.ids === '⿰火禾')).toBe(true)
+    expect(derived.some(d => d.kind === 'component')).toBe(true)
   })
 
   test('parses component and layout variant tables and exposes source metadata', () => {
