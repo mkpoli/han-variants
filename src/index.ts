@@ -214,6 +214,27 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'factual-mapping',
     attribution: '中國社會科學院語言研究所《新華字典》第12版（商務印書館）',
   },
+  mcpdict: {
+    id: 'mcpdict',
+    name: '漢字音典 (MCPDict) 異體字與統一字表',
+    url: 'https://github.com/osfans/MCPDict',
+    license: 'factual-mapping',
+    attribution: '漢字音典 (MCPDict, osfans/MCPDict), 異體字與開放漢字統一字表',
+  },
+  hdic: {
+    id: 'hdic',
+    name: '古辭書異體關係（宋本玉篇・新撰字鏡・新修玉篇）',
+    url: 'https://github.com/shikeda/HDIC',
+    license: 'CC-BY-SA-4.0',
+    attribution: '池田証寿 / HDIC Project (宋本玉篇・新撰字鏡) 及新修玉篇古辭書釋義',
+  },
+  'kip-sutian': {
+    id: 'kip-sutian',
+    name: '中華民國教育部《臺灣台語常用詞辭典》異用字',
+    url: 'https://sutian.moe.edu.tw/',
+    license: 'CC-BY-ND-3.0-TW',
+    attribution: '中華民國教育部《臺灣台語常用詞辭典》異用字表',
+  },
 }
 
 /** Relations under which one form may be written for another. */

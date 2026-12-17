@@ -186,6 +186,32 @@ describe('han-variants', () => {
     expect(xh?.widens).toBe(false)
   })
 
+  test('includes MCPDict (mcpdict), CBETA IDS v1.2, HDIC classical dictionaries (hdic), and KipSutian (kip-sutian)', async () => {
+    // MCPDict adds Unicode Ext-H/I/J variants (e.g. 漆 <-> 𱦙)
+    const qi = await store.lookup('漆')
+    const mcp = qi.links.find(l => l.target === '𱦙')
+    expect(mcp?.sources).toContain('mcpdict')
+    expect(mcp?.widens).toBe(true)
+
+    // CBETA IDS v1.2 adds unencoded IDS variants (e.g. 冀 <-> ⿱⺈異)
+    const ji = await store.lookup('冀')
+    const cbIds = ji.links.find(l => l.target === '⿱⺈異')
+    expect(cbIds?.sources).toContain('cbeta')
+    expect(cbIds?.kind).toBe('ids')
+
+    // HDIC classical dictionaries (宋本玉篇/新撰字鏡/新修玉篇) link 耄 <-> 𠅸 (新撰字鏡:古作)
+    const mao = await store.lookup('耄')
+    const hdic = mao.links.find(l => l.target === '𠅸')
+    expect(hdic?.sources).toContain('hdic')
+    expect(hdic?.note).toContain('新撰字鏡')
+
+    // KipSutian 異用字 links 啉 <-> 飲 as non-widening substitute
+    const lin = await store.lookup('啉')
+    const kip = lin.links.find(l => l.target === '飲')
+    expect(kip?.sources).toContain('kip-sutian')
+    expect(kip?.widens).toBe(false)
+  })
+
   test('derives structural 異寫字 IDS variants from components.tsv and layouts.tsv', () => {
     const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
     const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))

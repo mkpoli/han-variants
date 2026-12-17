@@ -11,7 +11,9 @@
 //
 // Usage:
 //   bun scripts/build.ts [--variants PATH] [--families PATH] [--glyphwiki PATH] [--cbeta PATH] [--rcc PATH] [--cursive PATH] [--moe-pua PATH] [--components PATH] [--layouts PATH] [--extra PATH]
-import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { Database } from 'bun:sqlite'
 import { join, resolve } from 'node:path'
 import {
   formatVariantBlock,
@@ -58,6 +60,11 @@ const iwdsPath = arg('--iwds', '../han-input/cache/iwds.xml')
 const equivalentsPath = arg('--equivalents', '../glyph-atlas/data/vocab/kanji-equivalents.tsv')
 const chdPath = arg('--chd', '../han-input/cache/variant-tables/computer-hanzi-dictionary.csv')
 const xinhua12Path = arg('--xinhua12', '../han-input/cache/variant-tables/xinhua12-with-variants.txt')
+const mcpdictDbPath = arg('--mcpdict-db', '../han-input/cache/mcpdict/x/assets/databases/mcpdict.db')
+const mcpdictOpenccDir = arg('--mcpdict-opencc', '../han-input/cache/mcpdict/x/assets/opencc')
+const cbetaIdsXlsxPath = arg('--cbeta-ids-xlsx', '../han-input/cache/cbeta-workbooks/CBETA難字庫IDS版_1.2.xlsx')
+const dictQDir = arg('--dict-q', '../han-input/cache/dictionary-q')
+const kipSutianPath = arg('--kip-sutian', '../han-input/cache/kun-KipSutianData-20261019-0109.json')
 const rccPath = arg('--rcc', '.cache/rcc-export.json')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -693,6 +700,184 @@ if (xinhua12Path && existsSync(xinhua12Path)) {
         seenXh.add(key)
         addEdge(ch, head, 'simplified', 'xinhua12', '')
       }
+    }
+  }
+}
+
+function isPuaCode(cp: number): boolean {
+  return (cp >= 0xE000 && cp <= 0xF8FF) || cp >= 0xF0000
+}
+
+// 7h. Ingest 漢字音典 (MCPDict) 異體字 column + HZUnified/HZOld
+if (mcpdictDbPath && existsSync(mcpdictDbPath)) {
+  const seenMcp = new Set<string>()
+  const db = new Database(mcpdictDbPath, { readonly: true })
+  const rows = db.query("SELECT c0, c6 FROM mcpdict_content WHERE c6 IS NOT NULL AND c6 != ''").all() as Array<{ c0: string; c6: string }>
+  for (const row of rows) {
+    const head = row.c0?.trim()
+    if (!head || [...head].length !== 1) continue
+    const cp1 = head.codePointAt(0) ?? 0
+    if (isPuaCode(cp1)) continue
+    for (const tok of row.c6.split(/\s+/)) {
+      if (!tok || [...tok].length !== 1 || tok === head) continue
+      const cp2 = tok.codePointAt(0) ?? 0
+      if (isPuaCode(cp2)) continue
+      const [a, b] = head < tok ? [head, tok] : [tok, head]
+      const key = `${a}\t${b}`
+      if (seenMcp.has(key)) continue
+      seenMcp.add(key)
+      addEdge(a, b, 'variant', 'mcpdict', '')
+    }
+  }
+  db.close()
+
+  for (const fn of ['HZUnified.txt', 'HZOld.txt']) {
+    const p = join(mcpdictOpenccDir, fn)
+    if (!existsSync(p)) continue
+    for (const line of readFileSync(p, 'utf8').split(/\r?\n/)) {
+      const parts = line.split('\t')
+      if (parts.length < 2) continue
+      const src = parts[0].trim()
+      if ([...src].length !== 1 || isPuaCode(src.codePointAt(0) ?? 0)) continue
+      for (const dst of parts[1].trim().split(/\s+/)) {
+        if (!dst || [...dst].length !== 1 || dst === src || isPuaCode(dst.codePointAt(0) ?? 0)) continue
+        const [a, b] = src < dst ? [src, dst] : [dst, src]
+        const key = `${a}\t${b}`
+        if (seenMcp.has(key)) continue
+        seenMcp.add(key)
+        addEdge(a, b, 'variant', 'mcpdict', '')
+      }
+    }
+  }
+}
+
+// 7i. Ingest CBETA難字庫IDS版_1.2.xlsx (additional encoded & unencoded IDS variants)
+const VALID_CBETA_IDS = /^[\u2FF0-\u2FFF][\u2FF0-\u2FFF\u2E80-\u2FDF\u31C0-\u31EF\p{Script=Han}]+$/u
+if (cbetaIdsXlsxPath && existsSync(cbetaIdsXlsxPath)) {
+  const unzipXml = (entry: string): string => {
+    const res = spawnSync('unzip', ['-p', cbetaIdsXlsxPath, entry], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
+    return res.status === 0 ? res.stdout : ''
+  }
+  const ssXml = unzipXml('xl/sharedStrings.xml')
+  const sheetXml = unzipXml('xl/worksheets/sheet1.xml')
+  if (ssXml && sheetXml) {
+    const decodeXml = (s: string) =>
+      s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+       .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+       .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+    const shared: string[] = []
+    for (const m of ssXml.matchAll(/<si>([\s\S]*?)<\/si>/g)) {
+      let val = ''
+      for (const t of m[1].matchAll(/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g)) val += decodeXml(t[1])
+      shared.push(val)
+    }
+    const seenCbetaX = new Set<string>()
+    let isFirst = true
+    for (const rowM of sheetXml.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)) {
+      if (isFirst) { isFirst = false; continue }
+      const cells: Record<string, string> = {}
+      for (const cellM of rowM[1].matchAll(/<c\b([^>]*)>([\s\S]*?)<\/c>/g)) {
+        const attrs = cellM[1]
+        const refM = /r="([A-Z]+)\d+"/.exec(attrs)
+        const vM = /<v>([\s\S]*?)<\/v>/.exec(cellM[2])
+        if (!refM || !vM) continue
+        const isShared = /t="s"/.test(attrs)
+        cells[refM[1]] = isShared ? (shared[Number(vM[1])] ?? '') : decodeXml(vM[1])
+      }
+      const cbCode = (cells.A ?? '').trim()
+      const info = cells.G ?? ''
+      const uniM = /【Unicode：(.)】/u.exec(info)
+      const normM = /【Big5通用字:\s*([^】]+)】/u.exec(info)
+      const est = (cells.F ?? '').trim()
+      const mach = (cells.E ?? '').trim()
+      const uni = uniM ? uniM[1] : ([...est].length === 1 && /\p{Script=Han}/u.test(est) && !isPuaCode(est.codePointAt(0) ?? 0) ? est : '')
+      const norms = normM ? [...normM[1]].filter(ch => /\p{Script=Han}/u.test(ch) && !isPuaCode(ch.codePointAt(0) ?? 0)) : []
+      const pickIds = (s: string) => (VALID_CBETA_IDS.test(s) && [...s].length >= 3 ? s : '')
+      const ids = pickIds(est) || pickIds(mach)
+      for (const norm of norms) {
+        if (uni && uni !== norm) {
+          const key = `e\t${norm}\t${uni}`
+          if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(norm, uni, 'variant', 'cbeta', '', cbCode || undefined) }
+        }
+        if (ids) {
+          const key = `i\t${norm}\t${ids}`
+          if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(norm, ids, 'ids-variant', 'cbeta', '', cbCode || undefined) }
+        }
+      }
+      if (uni && ids) {
+        const key = `i\t${uni}\t${ids}`
+        if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(uni, ids, 'ids-variant', 'cbeta', '', cbCode || undefined) }
+      }
+    }
+  }
+}
+
+// 7j. Ingest HDIC / Classical dictionary explicit variant glosses (宋本玉篇 syp, 新撰字鏡 tsj, 新修玉篇 xinxiu-yupian)
+if (dictQDir && existsSync(dictQDir)) {
+  const META_STOP = new Set([...'正俗通今古或二三四五六七八九十百千萬上下前後左右非並同又亦見音反切字文書本作從从省聲義與如之也者云曰謂即乃為無不一別增誤訛譌異重複出詳註注解釋訓讀名姓'])
+  const PAT_ZUO = /(?:^|[。，、：\s])(古|俗|正|今|或|亦)作([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{33FFF}])(?:[。，、；\s]|$)/gu
+  const PAT_TSJ_SAME = /(?:^|[。：:\s])([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{33FFF}])字同[。\s$]/gu
+  const DICT_LABELS: Record<string, string> = {
+    syp: '宋本玉篇',
+    tsj: '新撰字鏡',
+    'xinxiu-yupian': '新修玉篇',
+  }
+  const seenHdic = new Set<string>()
+  for (const fn of readdirSync(dictQDir).sort()) {
+    if (!fn.endsWith('.gz')) continue
+    const data = JSON.parse(new TextDecoder().decode(Bun.gunzipSync(readFileSync(join(dictQDir, fn))))) as Record<string, Record<string, unknown>>
+    for (const [ch, dd] of Object.entries(data)) {
+      if ([...ch].length !== 1 || isPuaCode(ch.codePointAt(0) ?? 0)) continue
+      for (const dictKey of ['syp', 'tsj', 'xinxiu-yupian'] as const) {
+        const entries = dd[dictKey]
+        if (!Array.isArray(entries)) continue
+        const label = DICT_LABELS[dictKey]
+        for (const item of entries) {
+          if (!Array.isArray(item) || typeof item[1] !== 'string') continue
+          const txt = item[1]
+          for (const m of txt.matchAll(PAT_ZUO)) {
+            const t = m[2]
+            if (t === ch || META_STOP.has(t)) continue
+            const [a, b] = ch < t ? [ch, t] : [t, ch]
+            const key = `${a}\t${b}\t${dictKey}`
+            if (seenHdic.has(key)) continue
+            seenHdic.add(key)
+            addEdge(a, b, 'variant', 'hdic', '', `${label}:${m[1]}作`)
+          }
+          if (dictKey === 'tsj') {
+            for (const m of txt.matchAll(PAT_TSJ_SAME)) {
+              const t = m[1]
+              if (t === ch || META_STOP.has(t)) continue
+              const [a, b] = ch < t ? [ch, t] : [t, ch]
+              const key = `${a}\t${b}\t${dictKey}`
+              if (seenHdic.has(key)) continue
+              seenHdic.add(key)
+              addEdge(a, b, 'variant', 'hdic', '', `${label}:字同`)
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// 7k. Ingest 中華民國教育部《臺灣台語常用詞辭典》單字異用字 (non-widening substitute)
+if (kipSutianPath && existsSync(kipSutianPath)) {
+  const rawKip = readFileSync(kipSutianPath, 'utf8').replace(/\bNaN\b/g, 'null')
+  const entries = JSON.parse(rawKip) as Array<{ 異用字?: Array<{ 漢字?: string; 異用字?: string }> }>
+  const seenKip = new Set<string>()
+  for (const e of entries) {
+    if (!Array.isArray(e.異用字)) continue
+    for (const item of e.異用字) {
+      const a0 = item.漢字?.trim() ?? ''
+      const b0 = item.異用字?.trim() ?? ''
+      if ([...a0].length !== 1 || [...b0].length !== 1 || a0 === b0) continue
+      if (!/\p{Script=Han}/u.test(a0) || !/\p{Script=Han}/u.test(b0)) continue
+      const [a, b] = a0 < b0 ? [a0, b0] : [b0, a0]
+      const key = `${a}\t${b}`
+      if (seenKip.has(key)) continue
+      seenKip.add(key)
+      addEdge(a, b, 'substitute', 'kip-sutian', '', '台語異用字')
     }
   }
 }

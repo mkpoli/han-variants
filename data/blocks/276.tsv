@@ -1,24 +1,24 @@
-𧘀	導	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A01067-004
-𧘂	衝	W	=:overlap,>:reduction,=:semantic,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	A03705-003; CB00593; moe:a03705-003
+𧘀	導	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A01067-004
+𧘂	衝	W	=:overlap,>:reduction,=:semantic,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	A03705-003; CB00593; CB00593; moe:a03705-003
 𧘂	𽖧	W	>:small-seal	unicode-ucd
 𧘃	䘕	W	<:variant	chd,cjkvi-variants
-𧘄	導	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01067-002
+𧘄	導	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01067-002
 𧘅	衏	W	<:variant	chd,cjkvi-variants
 𧘅	䘕	W	<:variant	chd,cjkvi-variants
-𧘅	𲀟	ws	>:simplified	chd
-𧘆	衢	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03707-001
+𧘅	𲀟	ws	>:simplified,>:variant	chd,mcpdict
+𧘆	衢	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03707-001
 𧘇	𱍸	W	>:variant	wikidata
 𧘇	意	W	<:variant	chd	漢越語研究
-𧘉	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03727-001
-𧘊	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03727-002
+𧘉	裔	W	>:reduction,<:variant	chd,cjkvi-variants,hdic,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03727-001; 新修玉篇:俗作
+𧘊	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03727-002
 𧘊	𾟸	W	>:small-seal	unicode-ucd
-𧘋	襻	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12836-001
-𧘎	衧	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04463-001
+𧘋	襻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12836-001
+𧘎	衧	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04463-001
 𧘏	躬	W	<:variant	chd,cjkvi-variants
 𧘐	袥	W	<:variant	chd,cjkvi-variants
-𧘒	襻	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12836-003
+𧘒	襻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12836-003
 𧘒	𧘙	W	>:variant	chd,cjkvi-variants
-𧘓	𧜕	W	>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12606-001
+𧘓	𧜕	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12606-001
 𧘓	𧛒	W	>:variant	chd,cjkvi-variants
 𧘔	衦	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𧘔	衧	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
@@ -27,67 +27,68 @@
 𧘗	𧙴	W	>:variant	wikidata
 𧘘	衧	W	<:variant	chd,cjkvi-variants,wikidata
 𧘘	𧙶	W	>:variant	chd	漢語俗字叢考
-𧘙	襻	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12836-002
+𧘙	襻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12836-002
 𧘙	𧘒	W	<:variant	chd,cjkvi-variants
-𧘚	衧	W	<:shuowen,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,opencc,wikidata	B04463-002
+𧘚	衧	W	<:shuowen,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,opencc,wikidata	B04463-002
 𧘚	𾟧	W	>:small-seal	unicode-ucd
 𧘛	𧘢	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,wikidata	中華字海
 𧘛	祗	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𧘜	衦	-	=:non-cognate	cjkvi-variants
-𧘝	表	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A03710-002; CB08017; moe:a03710-002; table4_1
+𧘝	表	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A03710-002; CB08017; CB08017; moe:a03710-002; table4_1
 𧘝	𾞾	W	>:small-seal	unicode-ucd
 𧘞	𥘥	W	<:variant	chd	疑難字考釋與研究
 𧘞	𧘧	W	>:variant	chd	漢語俗字叢考; 疑難字續考
 𧘞	襡	W	<:variant	chd	漢語俗字叢考
-𧘟	袚	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04483-001
+𧘟	袚	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04483-001
 𧘟	𣐈	W	<:variant	chd	龍龕手鏡研究
-𧘠	衯	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04475-001
-𧘡	褾	W	<:variant	cbeta,chd,cjkvi-variants,moedict-variants,wikidata	B04552-001; CB30020; moe:b04552-001
+𧘠	衯	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04475-001
+𧘡	褾	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04552-001; CB30020; CB30020; moe:b04552-001
 𧘡	𥘤	W	<:variant	chd
 𧘢	𧘛	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,wikidata	中華字海
 𧘢	祗	W	<:variant	chd	龍龕手鏡研究
 𧘢	袛	W	<:variant	chd	漢語俗字叢考
-𧘣	袾	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04500-001; CB34431; moe:b04500-001
-𧘤	袧	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04488-001
+𧘣	袾	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04500-001; CB34431; CB34431; moe:b04500-001
+𧘤	袧	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04488-001
 𧘥	紐	W	<:variant	chd,cjkvi-variants
 𧘥	紐	W	>:variant	chd
 𧘥	吜	-	<:variant	cjkvi-variants
 𧘥	𭩪	-	>:variant	wikidata
-𧘦	表	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03710-001
+𧘦	表	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03710-001
 𧘧	𧘞	W	<:variant	chd	漢語俗字叢考; 疑難字續考
-𧘨	䘟	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12616-001
+𧘨	䘟	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12616-001
 𧘨	𧘩	W	>:variant	chd	疑難字考釋與研究
 𧘨	袤	W	<:variant	chd	龍龕手鏡研究
 𧘨	𧚐	W	>:variant	chd	疑難字考釋與研究
 𧘩	𧘨	W	<:variant	chd	疑難字考釋與研究
-𧘪	邪	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A04202-002
+𧘪	邪	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A04202-002
 𧘪	衺	W	<:variant	chd,cjkvi-variants
-𧘫	𧝏	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12772-001
-𧘬	襻	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12836-004
-𧘭	衾	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,opencc,wikidata	B04477-001
+𧘫	𧝏	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12772-001
+𧘬	襻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12836-004
+𧘭	衾	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,opencc,wikidata	B04477-001
 𧘭	𾠇	W	>:small-seal	unicode-ucd
-𧘯	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03727-004
-𧘰	表	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03710-006
+𧘯	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03727-004
+𧘰	表	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03710-006
 𧘱	䃾	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𧘱	䘣	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 𧘲	祉	W	<:variant	wikidata
-𧘵	襻	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12836-005
-𧘶	救	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01725-001; CB33077; moe:a01725-001
+𧘵	襻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12836-005
+𧘶	救	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01725-001; CB33077; CB33077; moe:a01725-001
 𧘶	⿰衤攴	Wi	>:ids-variant	glyphwiki
-𧘷	衸	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12622-001; 疑難字續考
+𧘷	衸	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12622-001; 疑難字續考
 𧘷	𧙆	W	>:variant	chd	疑難字續考
 𧘺	⿰衤鳳	Wi	>:ids-variant	glyphwiki
 𧘻	祈	W	<:variant	wikidata
 𧘼	衷	W	<:variant	wikidata
 𧘽	𾠕	W	>:small-seal	unicode-ucd
 𧘿	𥘺	W	<:variant	wikidata
-𧙀	𧞪	W	=:overlap,=:semantic,>:variant	chd,cjkvi-variants,unihan,yitizi
+𧙀	𧞪	W	=:overlap,=:semantic,>:variant	chd,cjkvi-variants,mcpdict,unihan,yitizi
 𧙀	𥘸	W	<:variant	wikidata
 𧙀	𬡏	W	>:variant	wikidata
-𧙁	䘣	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12665-001
-𧙂	袚	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04483-006
-𧙃	𧙑	W	>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12625-001
-𧙄	袚	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04483-003
+𧙁	䘣	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12665-001
+𧙂	袚	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04483-006
+𧙃	𧙑	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12625-001
+𧙃	㫊	W	<:variant	hdic	宋本玉篇:亦作
+𧙄	袚	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04483-003
 𧙆	衸	W	<:variant	chd	疑難字續考
 𧙆	𧘷	W	<:variant	chd	疑難字續考
 𧙇	衴	W	<:variant	chd,cjkvi-variants
@@ -96,52 +97,53 @@
 𧙉	𧙵	W	>:variant	chd,cjkvi-variants
 𧙉	𧛿	W	>:variant	chd,cjkvi-variants
 𧙉	𧝏	W	>:variant	chd,cjkvi-variants
-𧙊	裀	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04499-001
-𧙋	只	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A00493-002
+𧙊	裀	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04499-001
+𧙋	只	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00493-002
 𧙋	𧝊	ws	<:simplified	chd,cjkvi-variants
-𧙌	袍	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03721-003
-𧙍	袟	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04486-001
+𧙌	袍	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03721-003
+𧙍	袟	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04486-001
 𧙍	袠	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
-𧙍	祑	W	<:variant	cbeta	CB11890; moe:b04486-001
+𧙍	祑	W	<:variant	cbeta	CB11890; CB11890; moe:b04486-001
 𧙍	帙	-	>:reduction	mj-shrink-map
-𧙎	袧	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04488-002
-𧙏	袖	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03720-001
+𧙎	袧	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04488-002
+𧙏	袖	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03720-001
 𧙏	⿱亠𰢼	Wi	>:ids-variant	glyphwiki
 𧙏	裏	W	>:reduction	mj-shrink-map
-𧙐	衾	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04477-002
-𧙑	𧙃	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12625-001
-𧙒	𧙧	W	>:variant	chd,cjkvi-variants,wikidata
+𧙐	衾	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04477-002
+𧙑	𧙃	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12625-001
+𧙒	𧙧	W	>:variant	chd,cjkvi-variants,mcpdict,wikidata
 𧙒	𧙧	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants	C12617-001
-𧙖	祜	W	<:variant	cbeta,wikidata	CB05846; moe:b03046-002
+𧙖	祜	W	<:variant	cbeta,wikidata	CB05846; CB05846; moe:b03046-002
 𧙗	祐	W	>:reduction	mj-shrink-map
 𧙗	祐	W	>:reduction	mj-shrink-map
-𧙘	袍	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03721-001
+𧙘	袍	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03721-001
 𧙛	⿰布彡	Wi	>:ids-variant	glyphwiki
 𧙛	⿰布衣	Wi	>:ids-variant	glyphwiki
 𧙛	𥿠	-	<:variant	cjkvi-variants
 𧙛	䋠	-	<:variant	cjkvi-variants
 𧙛	𰳳	-	>:variant	wikidata
-𧙜	裝	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03731-003
+𧙜	裝	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03731-003
 𧙜	装	W	>:reduction	mj-shrink-map
 𧙜	痎	-	<:variant	cjkvi-variants
 𧙞	𧚏	W	>:variant	chd	漢語俗字叢考; 疑難字續考
-𧙟	袣	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12637-001; 疑難字考釋與研究
+𧙟	袣	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12637-001; 疑難字考釋與研究
 𧙟	𫀍	W	>:variant	chd,cjkvi-variants	中華字海; 疑難字考釋與研究
 𧙠	䠼	W	<:variant	chd,cjkvi-variants,wikidata
-𧙢	𧝊	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12775-001
+𧙢	𧝊	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12775-001
 𧙢	飾	W	<:variant	chd	漢語俗字叢考
 𧙤	𬡖	ws	>:simplified,>:variant	chd,cjkvi-variants,wikidata
-𧙥	襱	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12828-001
+𧙥	襱	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12828-001
 𧙥	𫀈	W	>:variant	chd,cjkvi-variants	中華字海
 𧙦	𧝏	W	>:variant	wikidata
-𧙧	𧙧	W	<:compatibility,<:variant,>:variant	chd,cjkvi-variants,glyphwiki,moedict-variants,unicode-ucd	C12617-002
-𧙧	𧙒	W	<:variant	chd,cjkvi-variants,wikidata
-𧙨	衽	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04467-001
+𧙧	𧙧	W	<:compatibility,<:variant,>:variant	chd,cjkvi-variants,glyphwiki,mcpdict,moedict-variants,unicode-ucd	C12617-002
+𧙧	𧙒	W	<:variant	chd,cjkvi-variants,mcpdict,wikidata
+𧙨	衽	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04467-001
 𧙨	袵	-	>:reduction	mj-shrink-map
-𧙩	裂	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03724-001
-𧙩	㡂	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C03094-002
+𧙩	裂	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03724-001
+𧙩	㡂	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C03094-002
 𧙩	裂	W	>:variant	chd
-𧙪	褢	W	<:variant	cbeta,chd,cjkvi-variants,moedict-variants,wikidata	B04547-001; CB03680; moe:b04547-001
+𧙩	𧙷	W	>:variant	hdic	宋本玉篇:或作
+𧙪	褢	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04547-001; CB03680; CB03680; moe:b04547-001
 𧙬	𧚾	W	>:variant	cjkvi-variants,iwds
 𧙭	𧝑	W	>:variant	chd	疑難字續考
 𧙭	𧝣	W	>:variant	chd	疑難字續考
@@ -149,44 +151,47 @@
 𧙰	衮	W	<:variant	chd,cjkvi-variants
 𧙰	袞	W	<:variant	wikidata
 𧙴	𧘗	W	<:variant	wikidata
-𧙵	𧝏	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12772-002
+𧙵	𧝏	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12772-002
 𧙵	𧙉	W	<:variant	chd,cjkvi-variants
 𧙶	𧘘	W	<:variant	chd	漢語俗字叢考
-𧙷	裂	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03724-002
+𧙷	裂	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03724-002
 𧙷	裂	W	>:variant	chd
-𧙹	禍	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A02902-007
+𧙷	𧙩	W	<:variant	hdic	宋本玉篇:或作
+𧙹	禍	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02902-007
 𧙹	禍	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map
 𧙺	袥	W	<:variant	chd	漢語俗字叢考
 𧙻	⿰衤律	Wi	>:ids-variant	glyphwiki
 𧙾	㒅	W	<:variant	chd	漢語俗字叢考
-𧙿	旅	W	<:variant	cbeta,wikidata	CB16490; moe:a01763-008
+𧙿	旅	W	<:variant	cbeta,wikidata	CB16490; CB16490; moe:a01763-008
+𧙿	依	W	<:variant	mcpdict
 𧚀	梅	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 𧚃	䙎	W	<:variant	chd,cjkvi-variants
 𧚄	𬓬	W	<:reduction,>:variant	mj-shrink-map,wikidata
 𧚄	䄉	W	<:variant	chd	疑難字續考
 𧚇	絻	W	<:variant	chd,cjkvi-variants
-𧚈	帺	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C03116-003
-𧚊	㡇	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C03098-002
-𧚌	裝	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03731-001; CB34433; moe:a03731-001
+𧚈	帺	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C03116-003
+𧚊	㡇	W	<:variant	chd,cjkvi-variants,hdic,mcpdict,moedict-variants,wikidata	C03098-002; 宋本玉篇:亦作
+𧚋	袶	W	<:variant	hdic	新修玉篇:亦作
+𧚌	裝	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03731-001; CB34433; CB34433; moe:a03731-001
 𧚌	装	W	>:reduction	mj-shrink-map
-𧚍	裘	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,opencc,wikidata	A03730-002
+𧚍	裘	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,opencc,wikidata	A03730-002
 𧚍	𾠻	W	>:small-seal	unicode-ucd
-𧚎	䙄	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12730-001
+𧚎	䙄	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12730-001
 𧚏	𧙞	W	<:variant	chd	漢語俗字叢考; 疑難字續考
 𧚏	襡	W	<:variant	chd	漢語俗字叢考
 𧚐	𧘨	W	<:variant	chd	疑難字考釋與研究
-𧚑	裓	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12679-001
-𧚒	裝	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A03731-004
-𧚕	移	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A02925-014
-𧚛	裻	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04524-001
-𧚜	褫	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03750-001; CB34774; moe:A03750-001
-𧚝	裁	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,opencc,wikidata	A03723-001
+𧚑	裓	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12679-001
+𧚒	裝	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A03731-004
+𧚕	移	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02925-014
+𧚛	裻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04524-001
+𧚜	褫	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03750-001; CB34774; CB34774; moe:A03750-001
+𧚝	裁	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,opencc,wikidata	A03723-001
 𧚝	𾞶	W	>:small-seal	unicode-ucd
-𧚞	裔	W	<:variant	cbeta,chd,cjkvi-variants,moedict-variants,wikidata	A03727-005; CB30666; moe:a03727-005
+𧚞	裔	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A03727-005; CB30666; CB30666; moe:a03727-005
 𧚡	縞	W	<:variant	chd	漢語俗字叢考
-𧚤	袳	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12666-001
-𧚦	褋	W	<:variant	cbeta,chd,cjkvi-variants,moedict-variants,wikidata	B04529-001; CB04805; moe:b04529-001
-𧚧	帢	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B00923-004
+𧚤	袳	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12666-001
+𧚦	褋	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04529-001; CB04805; CB04805; moe:b04529-001
+𧚧	帢	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B00923-004
 𧚨	緁	W	<:variant	chd,cjkvi-variants
 𧚨	𧚪	W	>:variant	chd,cjkvi-variants
 𧚨	𾟇	W	>:small-seal	unicode-ucd
@@ -194,30 +199,30 @@
 𧚪	𧚨	W	<:variant	chd,cjkvi-variants
 𧚫	旌	W	<:variant	chd,cjkvi-variants
 𧚬	𢃐	W	<:variant	chd	疑難字續考
-𧚮	𧜣	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	C12768-001
+𧚮	𧜣	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C12768-001
 𧚮	𬡡	W	>:variant	wikidata
-𧚰	綴	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A03136-001
+𧚰	綴	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A03136-001
 𧚰	裰	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
-𧚱	褒	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03745-001
+𧚱	褒	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03745-001
 𧚱	襃	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
-𧚲	裂	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,opencc,wikidata	A03724-003
+𧚲	裂	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,opencc,wikidata	A03724-003
 𧚲	裂	W	>:variant	chd
 𧚲	𾠔	W	>:small-seal	unicode-ucd
-𧚳	製	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03740-001; CB08950; moe:a03740-001
-𧚴	襁	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04553-001
+𧚳	製	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03740-001; CB08950; CB08950; moe:a03740-001
+𧚴	襁	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04553-001
 𧚴	繦	W	>:reduction	mj-shrink-map
 𧚴	襁	W	>:variant	chd
 𧚵	𪗋	W	>:variant	chd,cjkvi-variants
-𧚶	裁	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A03723-002
+𧚶	裁	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A03723-002
 𧚷	𧛚	W	>:variant	chd	漢語俗字叢考
-𧚸	繃	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03170-001
+𧚸	繃	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03170-001
 𧚸	䙖	W	<:variant	chd,cjkvi-variants
-𧚹	袞	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03716-003
+𧚹	袞	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03716-003
 𧚹	衮	W	<:variant	chd,cjkvi-variants
-𧚺	褷	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04555-001
-𧚻	褶	W	<:variant	chd,cjkvi-variants,wikidata
+𧚺	褷	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04555-001
+𧚻	褶	W	<:variant	chd,cjkvi-variants,mcpdict,wikidata
 𧚼	䘶	W	<:variant	moedict-variants,wikidata	C18452-002
-𧚽	裨	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A03741-003
+𧚽	裨	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A03741-003
 𧚾	𧙬	W	<:variant	cjkvi-variants,iwds
 𧚾	喪	W	<:variant	wikidata
 𧚿	聚	W	<:variant	wikidata
@@ -233,23 +238,23 @@
 𧛆	⿰衤⿱水臼	Wi	>:ids-variant	glyphwiki
 𧛇	⿰示長	Wi	>:ids-variant	glyphwiki
 𧛇	⿰礻長	Wi	>:ids-variant	glyphwiki
-𧛐	幄	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B00932-002
-𧛑	裀	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04499-002
-𧛒	𧜬	W	>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12729-001
+𧛐	幄	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B00932-002
+𧛑	裀	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04499-002; CB15571
+𧛒	𧜬	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12729-001
 𧛒	𧘓	W	<:variant	chd,cjkvi-variants
 𧛒	𧜕	W	>:variant	chd,cjkvi-variants
 𧛒	𧝆	W	>:variant	chd	漢語俗字叢考
-𧛓	褰	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04542-001
-𧛔	𧝴	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12804-002
+𧛓	褰	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B04542-001
+𧛔	𧝴	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12804-002
 𧛔	𢃝	W	<:variant	chd,cjkvi-variants
 𧛔	裻	W	<:variant	chd,cjkvi-variants
 𧛔	𾟙	W	>:small-seal	unicode-ucd
-𧛕	帽	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01180-003
+𧛕	帽	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01180-003
 𧛕	帽	W	>:variant	chd
-𧛖	衪	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04464-002
+𧛖	衪	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04464-002
 𧛖	袘	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
-𧛘	襋	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04559-001
-𧛙	褒	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03745-003
+𧛘	襋	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04559-001
+𧛙	褒	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03745-003
 𧛙	襃	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
 𧛙	⿳亠𰠀𧘇	Wi	>:ids-variant	glyphwiki
 𧛚	⿰衤思	Wi	>:ids-variant	rcc	R+1045; R+1046
@@ -257,49 +262,51 @@
 𧛚	𥚸	W	<:variant	wikidata
 𧛚	衫	W	>:variant	rcc	R+1046
 𧛚	𧚷	W	<:variant	chd	漢語俗字叢考
-𧛛	襟	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03756-003
-𧛛	䘳	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12714-002
+𧛛	襟	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03756-003
+𧛛	䘳	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12714-002
 𧛛	⿰衤侌	Wi	>:ids-variant	glyphwiki
-𧛜	䋽	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C10296-002
-𧛝	䙕	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12769-001
-𧛞	𧛫	W	>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12723-001
+𧛜	䋽	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C10296-002
+𧛝	䙕	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12769-001
+𧛞	𧛫	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12723-001
 𧛟	𮂇	W	>:variant	wikidata
-𧛠	裓	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	C12679-002
-𧛡	縿	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B03454-008
-𧛢	𧝉	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12798-003
+𧛠	裓	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C12679-002
+𧛡	縿	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B03454-008
+𧛢	𧝉	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12798-003
 𧛢	𦅧	W	<:variant	chd,cjkvi-variants
-𧛣	袈	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03717-004
-𧛣	毠	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12716-001
-𧛤	幒	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C03175-008
+𧛣	袈	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03717-004
+𧛣	毠	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12716-001
+𧛤	幒	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C03175-008
 𧛤	衳	W	<:variant	chd,cjkvi-variants
 𧛤	𧜢	W	>:variant	chd,cjkvi-variants
+𧛤	𢃭	W	<:variant	hdic	宋本玉篇:或作
 𧛤	𧝮	W	>:variant	chd	疑難字續考
-𧛥	㡚	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C03154-001
+𧛥	㡚	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C03154-001
 𧛥	褠	W	<:variant	chd,cjkvi-variants
-𧛦	囊	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A00720-002
+𧛦	囊	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00720-002
 𧛦	嚢	-	>:reduction	mj-shrink-map
-𧛧	袳	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12666-003
-𧛨	裔	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03727-007; CB30932; moe:a03727-007
+𧛧	袳	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12666-003
+𧛨	裔	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03727-007; CB30932; CB30932; moe:a03727-007
 𧛨	𧛲	W	>:variant	chd,cjkvi-variants
-𧛩	袧	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04488-003
-𧛪	𧜅	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12737-001
-𧛫	𧛞	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12723-001
-𧛬	裙	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03728-005
+𧛩	袧	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04488-003
+𧛪	𧜅	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12737-001
+𧛫	𧛞	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12723-001
+𧛬	裙	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03728-005
 𧛯	裂	W	<:variant	wikidata
 𧛱	⿱保𧘇	Wi	>:ids-variant	glyphwiki
-𧛲	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03727-006
+𧛲	裔	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03727-006
 𧛲	𧛨	W	<:variant	chd,cjkvi-variants
-𧛳	䙄	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12730-002
+𧛳	䙄	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12730-002
 𧛴	襈	W	<:variant	chd,cjkvi-variants,wikidata
-𧛵	裂	W	<:variant	cbeta,chd,cjkvi-variants,wikidata	CB12937; moe:a03724-004
+𧛵	裂	W	<:variant	cbeta,chd,cjkvi-variants,wikidata	CB12937; CB12937; moe:a03724-004
 𧛵	裂	W	>:variant	chd
 𧛸	𢃸	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C18453-001
-𧛸	𬡎	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
-𧛺	䙙	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12757-001
+𧛸	𬡎	ws	>:simplified,>:variant	chd,cjkvi-variants,mcpdict,unihan,wikidata
+𧛺	䙙	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12757-001
 𧛺	𧞽	W	>:variant	chd,cjkvi-variants
 𧛼	𥛖	W	<:variant	wikidata
-𧛽	褽	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04557-001
+𧛽	褽	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B04557-001
 𧛽	𧜷	W	>:variant	chd,cjkvi-variants
-𧛾	𧜡	W	>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12743-001
-𧛿	𧝏	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12772-003
+𧛾	𧜡	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12743-001
+𧛾	𧜅	W	>:variant	hdic	新修玉篇:亦作
+𧛿	𧝏	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C12772-003
 𧛿	𧙉	W	<:variant	chd,cjkvi-variants

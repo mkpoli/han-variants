@@ -6,7 +6,7 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 
 - **Rare Character Compendium (珍字集覽, RCC)** (`rare.glyphatlas.org/api/export?format=json`) — attested encoded, char-to-IDS, and IDS-to-IDS variant/unifiable/simplified relations (CC-BY-SA-4.0)
 - **GlyphWiki** (`glyphwiki.org`) — unencoded IDS-to-char and encoded variant links (GlyphWiki License)
-- **CBETA Gaiji** (`cbeta-org/cbeta_gaiji`) — Buddhist/historical encoded and unencoded IDS variants with MOE variant IDs (CC-BY-SA-4.0)
+- **CBETA Gaiji & IDS v1.2** (`cbeta-org/cbeta_gaiji`, `CBETA難字庫IDS版_1.2`) — Buddhist/historical encoded and unencoded IDS variants with MOE variant IDs (CC-BY-SA-4.0)
 - **Unicode Han Database (Unihan 18.0.0)** — `Unihan_Variants.txt` (Unicode-3.0)
 - **Unicode Character Database & SealSources** — `UnicodeData.txt`, `SealSources.txt` (Unicode-3.0)
 - **CJKVI Variants Database** (`cjkvi/cjkvi-variants`) — HYDZD, HYDCD, MOE `twedu`, Koseki, JIS X 0212/0213, Joyo, Jinmei, Hyogai, etc. (Public Domain)
@@ -25,6 +25,9 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **IRG IWDS** (`yi-bai/iwds`) — ISO/IEC JTC1/SC2/WG2/IRG disunified character pairs
 - **Computer Hanzi Dictionary (`chd`)** — Scholarly monograph compilation (楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海、康熙字典、集韻、韓國人名、二簡字等)
 - **《新華字典》第12版 (`xinhua12`)** — 繁簡與異體字對照表（非自動擴展層）
+- **漢字音典 (`mcpdict`)** (`osfans/MCPDict`) — 異體字與開放漢字統一字表，涵蓋Unicode擴展區A–J
+- **古辭書異體關係 (`hdic`)** (`shikeda/HDIC`) — 宋本玉篇・新撰字鏡・新修玉篇古辭書釋義（古作・俗作・正作・今作・或作・亦作・字同）
+- **臺灣台語常用詞辭典 (`kip-sutian`)** (`sutian.moe.edu.tw`) — 教育部單字異用字對照表（非自動擴展層）
 - **Structural Derivation (`han-variants/derive`)** — Editorial tier generating 1-step component-substituted and layout-alternated 異寫字 IDS from `data/components.tsv` and `data/layouts.tsv`
 
 ## Usage
