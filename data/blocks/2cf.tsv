@@ -120,6 +120,7 @@
 𬽣	片	W	>:reduction	mj-shrink-map
 𬽣	行	W	<:variant	wikidata
 𬽥	𬼑	-	<:variant	wikidata
+𬽥	假	ws	<:simplified,>:simplified	chd	繁簡關係(二簡字)
 𬽦	仇	W	>:reduction,<:variant	cbeta,mj-shrink-map,wikidata	CB05698; moe:a00073-002
 𬽧	久	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𬽧	⿰亻乆	Wi	>:ids-variant	glyphwiki
@@ -134,7 +135,8 @@
 𬽮	⿳一巿𠆢	Wi	>:ids-variant	glyphwiki
 𬽮	佩	W	<:variant	wikidata
 𬽯	叵	W	<:variant	wikidata
-𬽰	侀	W	<:variant	wikidata
+𬽰	侀	W	<:variant	chd,wikidata	大正大藏經
+𬽰	侀	W	>:variant	chd	大正大藏經
 𬽱	𰠍	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𬽱	𭻚	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𬽲	佗	W	<:variant	wikidata
@@ -144,6 +146,7 @@
 𬽵	拊	W	<:variant	wikidata
 𬽶	伉	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𬽷	壙	W	>:reduction,<:variant	mj-shrink-map,wikidata
+𬽷	儣	W	<:shinjitai,>:shinjitai	chd
 𬽸	仰	W	<:variant	wikidata
 𬽹	役	W	>:reduction,<:variant	cbeta,mj-shrink-map,wikidata	CB16680; moe:a01277-006
 𬽹	伇	W	<:variant	iwds
@@ -161,7 +164,7 @@
 𬾅	𭓃	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𬾅	扢	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𬾆	劫	W	<:variant	wikidata
-𬾇	𰂑	W	>:variant	wikidata
+𬾇	𰂑	ws	<:simplified,>:simplified,>:variant	chd,wikidata
 𬾈	倻	W	<:variant	wikidata
 𬾉	徒	W	<:variant	cbeta,wikidata	CB04832; moe:a01288-006
 𬾊	俞	W	<:variant	wikidata
@@ -174,7 +177,7 @@
 𬾓	𠋷	W	<:variant	wikidata
 𬾔	𠊲	W	<:variant	wikidata
 𬾕	舍	W	<:variant	wikidata
-𬾖	㒣	ws	<:simplified,<:variant	unihan,wikidata
+𬾖	㒣	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
 𬾖	𬾪	-	>:variant	wikidata
 𬾗	侯	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𬾘	飛	W	>:reduction,<:variant	mj-shrink-map,wikidata
@@ -185,10 +188,11 @@
 𬾝	倄	W	<:variant	wikidata
 𬾞	𲑥	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𬾟	𰇵	-	<:specialized-semantic,>:specialized-semantic	wikidata
+𬾠	偬	W	<:variant	chd	大正大藏經
 𬾠	傯	W	<:variant	wikidata
 𬾡	𬾥	W	>:variant	wikidata
 𬾡	𭀎	W	>:variant	wikidata
-𬾣	𠐮	ws	<:simplified,<:variant	unihan,wikidata
+𬾣	𠐮	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
 𬾤	抵	W	<:variant	wikidata
 𬾥	𬾡	W	<:variant	wikidata
 𬾧	綴	W	<:variant	wikidata
@@ -225,7 +229,7 @@
 𬿇	𭶼	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𬿈	候	W	<:variant	wikidata
 𬿉	并	W	<:variant	wikidata
-𬿋	𰷔	W	>:variant	wikidata
+𬿋	𰷔	ws	<:simplified,>:simplified,>:variant	chd,wikidata
 𬿍	僱	W	<:variant	wikidata
 𬿏	愆	W	<:variant	cbeta,wikidata	CB06718; moe:b01150-021
 𬿐	倵	-	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -258,8 +262,8 @@
 𬿭	⿲亻𮧯亍	Wi	>:ids-variant	glyphwiki
 𬿯	憾	W	<:variant	wikidata
 𬿲	優	W	>:reduction,<:variant	mj-shrink-map,wikidata
-𬿳	㑕	W	<:variant	wikidata
 𬿳	穢	W	<:variant	wikidata
+𬿳	㑕	ws	<:simplified,>:simplified,<:variant	chd,wikidata
 𬿵	僕	W	<:variant	wikidata
 𬿶	⿰亻⿱隹勿	Wi	>:ids-variant	glyphwiki
 𬿶	傷	W	<:variant	wikidata

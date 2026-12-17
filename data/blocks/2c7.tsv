@@ -4,7 +4,8 @@
 𬜂	⿴𦥑林	Wi	>:ids-variant	glyphwiki
 𬜂	𦉢	W	<:variant	wikidata
 𬜃	沐	W	<:variant	wikidata
-𬜅	舚	W	<:variant	wikidata
+𬜅	舚	W	<:variant	chd,wikidata	漢語俗字叢考
+𬜅	𦧒	W	<:variant	chd	漢語俗字叢考
 𬜆	𠰏	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬜆	𤇮	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬜇	𠽓	W	<:variant	wikidata
@@ -15,7 +16,7 @@
 𬜎	𠹰	W	<:variant	wikidata
 𬜒	舧	W	<:variant	wikidata
 𬜓	舒	W	<:variant	wikidata
-𬜔	𦪭	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬜔	𦪭	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬜕	帆	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬜖	躻	W	<:variant	wikidata
 𬜙	⿳止冖止	Wi	>:ids-variant	glyphwiki
@@ -25,37 +26,56 @@
 𬜝	牟	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬜠	茯	W	<:variant	wikidata
 𬜡	岳	W	<:variant	wikidata
-𬜤	菣	ws	<:simplified,<:variant	cjkvi-variants,wikidata
-𬜥	葻	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬜤	菣	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,wikidata
+𬜥	葻	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬜦	𦴬	W	<:variant	wikidata
-𬜧	蕟	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬜨	薉	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬜧	蕟	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬜨	薉	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬜨	𰬸	ws	<:simplified,>:simplified	chd	繁簡關係(二簡字)
 𬜪	萄	W	<:variant	wikidata
-𬜬	蔄	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata
+𬜬	蔄	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12
 𬜭	⿱艹它	Wi	>:ids-variant	glyphwiki
 𬜮	芻	W	<:variant	wikidata
-𬜯	䓣	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata
-𬜯	㒼	ws	<:simplified	cjkvi-variants
+𬜯	䓣	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12
+𬜯	㒼	ws	<:simplified,>:simplified	chd,cjkvi-variants
 𬜶	菀	W	<:variant	cjkvi-variants,wikidata
 𬜶	⿱𤇾夗	Wi	>:ids-variant	glyphwiki
 𬜷	冶	W	<:variant	cjkvi-variants
-𬜸	蘹	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬜺	𦶆	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬜻	華	W	>:reduction,<:variant	cbeta,mj-shrink-map,wikidata	CB31823
+𬜸	蘹	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬜺	𦶆	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬜻	華	W	>:reduction,<:variant	cbeta,chd,mj-shrink-map,wikidata	CB31823
 𬜻	⿱艹⿻干从	Wi	>:ids-variant	glyphwiki
 𬜻	⿳艹从干	Wi	>:ids-variant	glyphwiki	toki-01077410
-𬜾	藖	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬜿	蔮	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬜻	𠌶	W	<:variant	chd
+𬜻	华	W	<:variant	chd
+𬜻	𠫫	W	<:variant	chd
+𬜻	𡼀	W	<:variant	chd
+𬜻	𡾀	W	<:variant	chd
+𬜻	𣓚	W	<:variant	chd
+𬜻	花	W	<:variant	chd
+𬜻	花	W	>:variant	chd
+𬜻	𦮴	W	<:variant	chd
+𬜻	𦰗	W	<:variant	chd
+𬜻	華	W	>:variant	chd
+𬜻	𫈐	W	<:variant	chd
+𬜻	𦶎	W	<:variant	chd
+𬜻	䔢	W	<:variant	chd
+𬜻	蕐	W	<:variant	chd
+𬜻	𦾓	W	<:variant	chd
+𬜻	蘤	W	<:variant	chd
+𬜻	𧅅	W	<:variant	chd
+𬜾	藖	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬜿	蔮	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬝀	荓	W	<:variant	wikidata
-𬝁	䔡	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬝃	𤎤	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬝁	䔡	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬝃	𤎤	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬝄	瑩	W	<:variant	wikidata
 𬝅	旂	W	<:variant	wikidata
 𬝇	享	W	<:variant	wikidata
 𬝉	棳	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬝉	箒	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𬝊	𦸷	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬝋	蠞	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬝊	𦸷	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬝋	蠞	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬝌	⿰木苩	Wi	>:ids-variant	glyphwiki
 𬝍	⿱艹𤪙	Wi	>:ids-variant	glyphwiki
 𬝏	蔑	W	<:variant	wikidata
@@ -74,7 +94,7 @@
 𬝛	韭	W	<:variant	wikidata
 𬝜	蔌	W	<:variant	wikidata
 𬝟	圃	W	<:variant	wikidata
-𬝠	𦽒	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬝠	𦽒	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬝡	艿	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬝢	葵	W	<:variant	wikidata
 𬝦	稈	W	<:variant	wikidata
@@ -82,9 +102,9 @@
 𬝫	蓂	W	<:variant	wikidata
 𬝬	蓂	W	<:variant	wikidata
 𬝮	𦫼	W	<:variant	wikidata
-𬝯	薲	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬝯	薲	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬝱	揈	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𬝴	䕼	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬝴	䕼	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬝵	⿱艹软	Wi	>:ids-variant	rcc	R+11B4
 𬝶	茜	W	<:variant	wikidata
 𬝸	蔬	W	<:variant	wikidata
@@ -99,25 +119,28 @@
 𬞈	蔗	W	<:variant	cjkvi-variants,wikidata
 𬞉	⿱艹𣷠	Wi	>:ids-variant	glyphwiki	nihonjin-no-tsukutta-kanji-344
 𬞊	薴	W	<:variant	wikidata
-𬞋	𦾶	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬞋	𦾶	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬞎	𣘽	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬞏	薑	W	<:variant	cjkvi-variants,wikidata
 𬞑	𤊭	W	<:variant	wikidata
 𬞒	⿱万口	Wi	>:ids-variant	glyphwiki
-𬞕	蘭	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
-𬞘	藬	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬞕	蘭	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𬞕	蘭	ws	<:simplified	chd
+𬞘	藬	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬞛	載	W	<:variant	wikidata
 𬞞	蔬	W	<:variant	cbeta,wikidata	CB12864; moe:a03551-001
-𬞟	蘋	ws	<:simplified,>:simplified,<:variant,>:variant	cjkvi-variants,opencc,rcc,tongyong-guifan,unihan,wikidata	R+1A88
+𬞟	蘋	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,rcc,tongyong-guifan,unihan,wikidata,xinhua12	R+1A88
 𬞢	𣖚	W	<:variant	wikidata
-𬞣	𧂅	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬞣	𧂅	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬞤	萹	W	<:variant	wikidata
 𬞦	彞	W	<:variant	wikidata
 𬞦	彝	-	>:reduction	mj-shrink-map
 𬞨	𧀜	W	<:variant	wikidata
 𬞩	蒿	W	<:variant	wikidata
+𬞩	薹	W	<:variant	chd	大正大藏經
+𬞩	𱾭	W	>:variant	chd	大正大藏經
 𬞪	芫	W	<:variant	wikidata
-𬞫	蘫	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬞫	蘫	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬞮	蓮	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬞯	夔	W	<:variant	wikidata
 𬞯	䕫	W	<:variant	cjkvi-variants
@@ -134,7 +157,7 @@
 𬞾	蔭	W	<:variant	wikidata
 𬞿	幕	W	<:variant	wikidata
 𬟀	滕	W	<:variant	wikidata
-𬟁	虉	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata
+𬟁	虉	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12
 𬟃	𧅭	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𬟄	蘋	W	<:variant	wikidata
 𬟅	躇	W	<:variant	wikidata
@@ -143,8 +166,8 @@
 𬟌	尊	W	<:variant	wikidata
 𬟍	藕	W	<:variant	wikidata
 𬟏	⿱艹龜	Wi	>:ids-variant	glyphwiki
-𬟓	薰	W	>:reduction,<:variant	cbeta,mj-shrink-map,wikidata	CB02899
-𬟓	勲	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
+𬟓	薰	W	>:reduction,<:variant	cbeta,chd,mj-shrink-map,wikidata	CB02899; 韓國人名
+𬟓	勲	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map	5200号通達
 𬟓	蘍	W	<:variant	cjkvi-variants
 𬟓	薫	-	>:reduction	mj-shrink-map
 𬟕	蒖	W	<:variant	wikidata
@@ -157,7 +180,7 @@
 𬟡	⿳艹⿲止百匕夂	Wi	>:ids-variant	glyphwiki
 𬟡	夔	W	<:variant	wikidata
 𬟥	𫊚	W	<:variant	wikidata
-𬟪	覤	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬟪	覤	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬟫	獻	W	<:variant	wikidata
 𬟮	赫	W	<:variant	wikidata
 𬟯	𧈜	W	<:variant	wikidata
@@ -168,7 +191,7 @@
 𬟵	𡴉	W	<:variant	wikidata
 𬟵	䖠	W	<:variant	cjkvi-variants
 𬟹	𮔚	-	>:variant	wikidata
-𬟺	𧐱	ws	<:simplified,<:variant	cjkvi-variants,unihan,wikidata
+𬟺	𧐱	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
 𬟻	蝳	W	<:variant	wikidata
 𬟻	𬠶	W	>:variant	wikidata
 𬟻	𮬭	-	>:variant	wikidata
@@ -180,6 +203,6 @@
 𬟼	蜶	-	<:variant	cjkvi-variants
 𬟼	蟆	-	<:variant	cjkvi-variants
 𬟼	𲿢	-	<:specialized-semantic,>:specialized-semantic	wikidata
-𬟽	蝀	ws	<:simplified,<:variant,>:variant	cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata
-𬟾	𧍴	ws	<:simplified,<:variant	cjkvi-variants,wikidata
+𬟽	蝀	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12
+𬟾	𧍴	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,wikidata
 𬟿	蛋	W	<:variant	wikidata

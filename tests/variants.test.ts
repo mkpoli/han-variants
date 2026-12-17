@@ -164,6 +164,28 @@ describe('han-variants', () => {
     expect(iwds?.widens).toBe(true)
   })
 
+  test('includes Computer Hanzi Dictionary monographs (chd) and Xinhua 12th ed. (xinhua12)', async () => {
+    // 大正大藏經 links 尗 <-> 𰍪 (Ext G)
+    const shu = await store.lookup('尗')
+    const taisho = shu.links.find(l => l.target === '𰍪')
+    expect(taisho?.sources).toContain('chd')
+    expect(taisho?.note).toContain('大正大藏經')
+    expect(taisho?.widens).toBe(true)
+
+    // 疑難字考釋與研究 links 導 <-> 檤
+    const dao = await store.lookup('導')
+    const yinan = dao.links.find(l => l.target === '檤')
+    expect(yinan?.sources).toContain('chd')
+    expect(yinan?.note).toContain('疑難字考釋與研究')
+
+    // 《新華字典》第12版 links 发 <-> 發 as non-widening simplified
+    const fa = await store.lookup('发')
+    const xh = fa.links.find(l => l.target === '發')
+    expect(xh?.sources).toContain('xinhua12')
+    expect(xh?.simplified).toBe(true)
+    expect(xh?.widens).toBe(false)
+  })
+
   test('derives structural 異寫字 IDS variants from components.tsv and layouts.tsv', () => {
     const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
     const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))

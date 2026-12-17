@@ -190,7 +190,7 @@ export const SOURCES: Record<string, SourceMeta> = {
     id: 'moedict-variants',
     name: '中華民國教育部《異體字字典》(kcwu/moedict-variants)',
     url: 'https://github.com/kcwu/moedict-variants',
-    license: 'CC-BY-ND-3.0-TW / factual-mapping',
+    license: 'factual-mapping',
     attribution: '中華民國教育部《異體字字典》; index compiled by kcwu/moedict-variants',
   },
   iwds: {
@@ -199,6 +199,20 @@ export const SOURCES: Record<string, SourceMeta> = {
     url: 'https://github.com/yi-bai/iwds',
     license: 'factual-mapping',
     attribution: 'ISO/IEC JTC1/SC2/WG2/IRG IWDS; structured by yi-bai/iwds',
+  },
+  chd: {
+    id: 'chd',
+    name: 'Computer Hanzi Dictionary (疑難字考釋與研究・漢語俗字叢考・大正大藏經・龍龕手鏡研究・可洪音義研究等)',
+    url: 'https://github.com/mkpoli/han-variants',
+    license: 'factual-mapping',
+    attribution: 'Computer Hanzi Dictionary compilation (楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海等)',
+  },
+  xinhua12: {
+    id: 'xinhua12',
+    name: '《新華字典》第12版 繁簡與異體字對照表',
+    url: 'https://github.com/mkpoli/han-variants',
+    license: 'factual-mapping',
+    attribution: '中國社會科學院語言研究所《新華字典》第12版（商務印書館）',
   },
 }
 

@@ -57,7 +57,8 @@
 𮘻	應	W	<:variant	wikidata
 𮘼	諸	W	<:variant	wikidata
 𮘽	變	W	<:variant	wikidata
-𮘾	讞	W	>:reduction,<:variant	mj-shrink-map,wikidata
+𮘾	讞	W	>:reduction,<:shinjitai,>:shinjitai,<:variant	chd,mj-shrink-map,wikidata
+𮘾	谳	ws	<:simplified,>:simplified	chd
 𮘿	詅	W	<:variant	wikidata
 𮙀	藹	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𮙀	諼	w	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -69,8 +70,8 @@
 𮙈	讓	W	<:variant	wikidata
 𮙉	⿰討化	Wi	>:ids-variant	glyphwiki
 𮙉	吪	-	<:variant	wikidata
-𮙊	讔	ws	<:simplified,<:variant	unihan,wikidata
-𮙋	讟	ws	<:simplified,<:variant	unihan,wikidata
+𮙊	讔	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
+𮙋	讟	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata,xinhua12
 𮙍	脆	W	<:variant	wikidata
 𮙎	谹	W	<:variant	wikidata
 𮙏	蹙	W	<:variant	wikidata
@@ -149,7 +150,7 @@
 𮚑	賞	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𮚒	⿰貝⿱入米	Wi	>:ids-variant	cbeta	CB26612
 𮚒	賒	W	<:variant	wikidata
-𮚓	𲃃	ws	>:simplified	unihan
+𮚓	𲃃	ws	<:simplified,>:simplified	chd,unihan
 𮚔	賮	W	<:variant	wikidata
 𮚕	賢	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𮚖	贈	W	<:variant	wikidata
@@ -211,7 +212,7 @@
 𮛊	厄	W	<:variant	wikidata
 𮛋	𭢊	-	<:variant	wikidata
 𮛍	盆	W	<:variant	wikidata
-𮛎	𨆬	W	<:variant	wikidata
+𮛎	𨆬	W	<:shinjitai,>:shinjitai,<:variant	chd,wikidata
 𮛏	左	W	<:variant	wikidata
 𮛒	𢫑	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𮛒	𨃅	-	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -219,10 +220,11 @@
 𮛓	𰓕	-	>:variant	wikidata
 𮛕	𪣉	-	<:variant	wikidata
 𮛖	駑	W	<:variant	wikidata
-𮛗	𨆉	ws	<:simplified,<:variant	unihan,wikidata
+𮛗	𨆉	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
 𮛗	𭰎	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𮛘	𰸙	-	>:variant	wikidata
 𮛙	蹤	W	>:reduction,<:variant	mj-shrink-map,wikidata
+𮛙	踨	W	<:shinjitai,>:shinjitai	chd
 𮛚	䏶	W	<:variant	wikidata
 𮛛	𰠅	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𮛜	唅	W	<:variant	wikidata
@@ -230,7 +232,7 @@
 𮛟	𳃒	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𮛠	𰸘	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𮛠	𮜎	-	>:variant	wikidata
-𮛡	蹺	W	<:variant	wikidata
+𮛡	蹺	W	<:shinjitai,>:shinjitai,<:variant	chd,wikidata
 𮛢	𮋣	-	<:variant	wikidata
 𮛣	踧	W	<:variant	wikidata
 𮛤	猖	W	<:variant	wikidata
@@ -241,7 +243,7 @@
 𮛧	𨃂	-	<:variant	wikidata
 𮛨	咰	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𮛨	坤	-	<:specialized-semantic,>:specialized-semantic	wikidata
-𮛪	蹊	W	>:reduction,<:variant	mj-shrink-map,wikidata
+𮛪	蹊	W	>:reduction,<:variant,=:z	chd,mj-shrink-map,wikidata
 𮛫	蹈	W	<:variant	cbeta,wikidata	CB01113; moe:a04035-008
 𮛬	蕩	W	<:variant	wikidata
 𮛭	踕	W	<:variant	wikidata

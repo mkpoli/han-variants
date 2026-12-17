@@ -56,6 +56,8 @@ const doonPath = arg('--doon', '.cache/doon.txt')
 const moedictPath = arg('--moedict', '.cache/moedict-variants.txt')
 const iwdsPath = arg('--iwds', '../han-input/cache/iwds.xml')
 const equivalentsPath = arg('--equivalents', '../glyph-atlas/data/vocab/kanji-equivalents.tsv')
+const chdPath = arg('--chd', '../han-input/cache/variant-tables/computer-hanzi-dictionary.csv')
+const xinhua12Path = arg('--xinhua12', '../han-input/cache/variant-tables/xinhua12-with-variants.txt')
 const rccPath = arg('--rcc', '.cache/rcc-export.json')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -140,14 +142,24 @@ function addEdge(a: string, b: string, relation: VariantRelation, source: string
   sourceCounts.set(source, (sourceCounts.get(source) ?? 0) + 1)
 }
 
-// 1. Ingest kanji-variants.tsv (Unihan, UCD/Seal, CJKVI, yitizi, OpenCC, Wikidata, MJ縮退マップ, HNG)
+// 1. Ingest kanji-variants.tsv (original 8 upstream sources only, avoiding double-counting sources ingested natively below)
+const CORE_KANJI_SOURCES = new Set([
+  'unihan',
+  'unicode-ucd',
+  'wikidata',
+  'cjkvi-variants',
+  'yitizi',
+  'opencc',
+  'mj-shrink-map',
+  'hng-basic-data',
+])
 if (!existsSync(variantsPath)) {
   throw new Error(`variants table not found: ${variantsPath}`)
 }
 for (const line of readFileSync(variantsPath, 'utf8').split('\n')) {
   if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
   const [a, b, relation, source, detail = ''] = line.split('\t')
-  if (!a || !b || !relation || !source) continue
+  if (!a || !b || !relation || !source || !CORE_KANJI_SOURCES.has(source)) continue
   addEdge(a, b, relation as VariantRelation, source, detail)
 }
 
@@ -561,6 +573,123 @@ if (equivalentsPath && existsSync(equivalentsPath)) {
     if (!a || !b || a === b || [...a].length !== 1 || [...b].length !== 1) continue
     if (source === 'mj-main-table') addEdge(a, b, 'variant', 'mj-kanji', '', relation || 'itaiji')
     else if (source === 'mj-shrink-map' && relation === 'shinji-kyuji') addEdge(b, a, 'shinjitai', 'mj-shrink-map', '')
+  }
+}
+
+// 7f. Ingest Computer Hanzi Dictionary CSV (scholarly monographs: 疑難字考釋與研究, 漢語俗字叢考, 大正大藏經, 龍龕手鏡研究, 可洪音義研究, 字典考正, 中華字海, etc.)
+const CHD_VARIANT_TYPES = new Set([
+  '疑難字考釋與研究',
+  '疑難字續考',
+  '漢語俗字叢考',
+  '漢語俗字新考',
+  '大正大藏經',
+  '字典考正',
+  '龍龕手鏡研究',
+  '可洪音義研究',
+  '中華字海',
+  '康熙字典',
+  '集韻',
+  '天原發微',
+  '漢越語研究',
+  '韓國人名',
+  '俗字',
+  '5200号通達',
+  '簡易慣用字體（表外漢字字體表）',
+  '異體字（漢語大字典）',
+  '異體字（民國教育部）',
+  '民國教育部',
+  '異體字（戶籍統一文字）',
+  '戶籍統一文字',
+  '異體字（第一批異體字整理表）',
+  '異體字（原規格分離）',
+  '異體字（人名用漢字・別表１）',
+  '異體字（人名用漢字・別表２）',
+  '異體字（常用漢字表）',
+  '←異體字（常用漢字表）',
+])
+const CHD_Z_TYPES = new Set(['重複漢字', 'IVD重複', 'UCS重複', '同字形'])
+const CHD_SHINJITAI_TYPES = new Set(['擴張新舊', '擴張新字體'])
+const CHD_SIMPLIFIED_TYPES = new Set([
+  '簡化字',
+  '←簡化字',
+  '繁體字',
+  '←繁體字',
+  '繁簡關係',
+  '異體簡化字',
+  '←異體簡化字',
+  '簡體字（漢語大字典）',
+])
+const CHD_MONOGRAPH_NOTES = new Set([
+  '疑難字考釋與研究',
+  '疑難字續考',
+  '漢語俗字叢考',
+  '漢語俗字新考',
+  '大正大藏經',
+  '字典考正',
+  '龍龕手鏡研究',
+  '可洪音義研究',
+  '中華字海',
+  '康熙字典',
+  '集韻',
+  '天原發微',
+  '漢越語研究',
+  '韓國人名',
+  '5200号通達',
+])
+
+if (chdPath && existsSync(chdPath)) {
+  const seenChd = new Set<string>()
+  for (const rawLine of readFileSync(chdPath, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/)) {
+    if (!rawLine || rawLine.startsWith('Word,')) continue
+    const parts = rawLine.split(',')
+    if (parts.length < 5) continue
+    const word = parts[0].trim()
+    const varMatch = /^(.)\(U\+[0-9A-Fa-f]+\)$/u.exec(parts[3].trim())
+    if ([...word].length !== 1 || !varMatch) continue
+    const target = varMatch[1]
+    if (word === target) continue
+    const cp1 = word.codePointAt(0) ?? 0
+    const cp2 = target.codePointAt(0) ?? 0
+    if ((cp1 >= 0xE000 && cp1 <= 0xF8FF) || cp1 >= 0xF0000 || (cp2 >= 0xE000 && cp2 <= 0xF8FF) || cp2 >= 0xF0000) continue
+    const types = parts.slice(4).join(',').split('|').map(t => t.trim()).filter(Boolean)
+    if (!types.length) continue
+    if (types.includes('同型異字') || types.includes('古壯字字典')) continue
+
+    const isSimplified = types.some(t => CHD_SIMPLIFIED_TYPES.has(t) || t.startsWith('繁簡關係(二簡字'))
+    const isShinjitai = types.some(t => CHD_SHINJITAI_TYPES.has(t))
+    const isZ = types.some(t => CHD_Z_TYPES.has(t))
+    const isVariant = types.some(t => CHD_VARIANT_TYPES.has(t))
+    if (!isSimplified && !isShinjitai && !isZ && !isVariant) continue
+
+    const rel: VariantRelation = isSimplified ? 'simplified' : isShinjitai ? 'shinjitai' : isZ ? 'z' : 'variant'
+    const [a, b] = rel === 'variant' || rel === 'z'
+      ? (word < target ? [word, target] : [target, word])
+      : [word, target]
+    const key = `${a}\t${b}\t${rel}`
+    if (seenChd.has(key)) continue
+    seenChd.add(key)
+    const note = types.filter(t => CHD_MONOGRAPH_NOTES.has(t) || t.startsWith('繁簡關係(二簡字')).slice(0, 3).join('; ')
+    addEdge(a, b, rel, 'chd', '', note || undefined)
+  }
+}
+
+// 7g. Ingest 《新華字典》第12版 (head（trad/variants） -> directed simplified, kept apart from auto-widening)
+if (xinhua12Path && existsSync(xinhua12Path)) {
+  const seenXh = new Set<string>()
+  for (const rawLine of readFileSync(xinhua12Path, 'utf8').split(/\r?\n/)) {
+    const line = rawLine.trim()
+    if (!line) continue
+    const head = [...line][0]
+    if (!head || !/\p{Script=Han}/u.test(head)) continue
+    for (const m of line.slice(head.length).matchAll(/（([^）]+)）/gu)) {
+      for (const ch of [...m[1]]) {
+        if (ch === head || !/\p{Script=Han}/u.test(ch)) continue
+        const key = `${ch}\t${head}`
+        if (seenXh.has(key)) continue
+        seenXh.add(key)
+        addEdge(ch, head, 'simplified', 'xinhua12', '')
+      }
+    }
   }
 }
 

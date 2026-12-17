@@ -27,8 +27,8 @@
 𭌝	噞	W	<:variant	wikidata
 𭌞	𪡇	W	<:variant	wikidata
 𭌟	曦	W	<:variant	wikidata
+𭌡	𠼢	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,wikidata	中華字海
 𭌡	嗴	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𭌡	𠼢	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭌤	螫	W	<:variant	wikidata
 𭌧	嘆	W	<:variant	wikidata
 𭌪	嚚	W	<:variant	wikidata
@@ -36,6 +36,7 @@
 𭌬	嚆	W	<:variant	wikidata
 𭌯	嚩	W	<:variant	wikidata
 𭌰	囓	W	>:reduction,<:variant	mj-shrink-map,wikidata
+𭌲	嗘	W	<:variant	chd	中華字海
 𭌳	嘉	W	>:variant	rcc	R+1288
 𭌵	囈	W	<:variant	cbeta,wikidata	CB34604; moe:a00719-009
 𭌷	𭌛	W	<:variant	wikidata
@@ -45,10 +46,12 @@
 𭌼	啜	W	<:variant	wikidata
 𭌾	曬	W	<:variant	wikidata
 𭌿	㘑	W	<:variant	wikidata
-𭍀	𭉧	W	<:variant	wikidata
+𭍀	𭉧	ws	<:simplified,>:simplified,<:variant	chd,wikidata
 𭍉	𭌻	W	<:variant	wikidata
 𭍌	嚨	W	<:variant	cbeta,wikidata	CB03313; moe:a00711-002
+𭍌	𱔌	ws	<:simplified,>:simplified	chd
 𭍏	讀	W	<:variant	wikidata
+𭍑	𭈄	ws	<:simplified,>:simplified	chd
 𭍒	囉	W	<:variant	wikidata
 𭍔	嚬	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭍔	顰	w	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -84,7 +87,7 @@
 𭍱	⿴囗𬍼	Wi	>:ids-variant	glyphwiki
 𭍱	⿵門𮴡	Wi	>:ids-variant	glyphwiki
 𭍱	𮴡	W	>:variant	wikidata
-𭍲	攫	W	<:variant	wikidata
+𭍲	攫	W	<:variant	chd,wikidata	中華字海
 𭍳	𭍟	-	<:variant	wikidata
 𭍳	𭒿	-	>:variant	wikidata
 𭍳	𮤏	-	<:specialized-semantic,>:specialized-semantic	wikidata
@@ -107,7 +110,7 @@
 𭍾	岐	W	<:variant	wikidata
 𭎀	均	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𭎁	坁	W	<:variant	wikidata
-𭎂	㙡	ws	<:simplified,<:variant	unihan,wikidata
+𭎂	㙡	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
 𭎄	砌	W	<:variant	wikidata
 𭎅	⿰土厲	Wi	>:ids-variant	glyphwiki
 𭎅	⿰土𭙿	Wi	>:ids-variant	glyphwiki
@@ -119,11 +122,14 @@
 𭎇	沙	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭎈	周	W	<:variant	wikidata
 𭎋	圻	W	<:variant	cbeta,wikidata	CB01437; moe:b00501-002
+𭎋	坼	W	<:variant	chd	大正大藏經
 𭎌	坵	W	<:variant	wikidata
 𭎍	𰈞	-	>:variant	wikidata
 𭎎	幸	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𭎏	拒	W	<:variant	wikidata
 𭎐	坭	W	<:variant	wikidata
+𭎐	泥	W	<:variant	chd	中華字海
+𭎐	泥	W	>:variant	chd	中華字海
 𭎑	⿰土灰	Wi	>:ids-variant	cbeta	CB23494
 𭎑	灰	W	<:variant	wikidata
 𭎒	峙	W	<:variant	wikidata
@@ -131,12 +137,12 @@
 𭎕	袁	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𭎖	珮	W	<:variant	wikidata
 𭎗	貌	W	<:variant	cbeta,wikidata	CB04720
+𭎘	缶	W	<:variant	chd,wikidata	中華字海
 𭎘	⿰土⿱𠂉止	Wi	>:ids-variant	glyphwiki
-𭎘	缶	W	<:variant	wikidata
 𭎙	堇	W	<:variant	wikidata
 𭎚	岸	W	<:variant	wikidata
 𭎛	挧	W	>:reduction,<:variant	mj-shrink-map,wikidata
-𭎜	壔	ws	>:reduction,<:simplified,<:variant	mj-shrink-map,unihan,wikidata
+𭎜	壔	ws	>:reduction,<:simplified,>:simplified,<:variant	chd,mj-shrink-map,unihan,wikidata
 𭎝	𰆛	-	>:variant	wikidata
 𭎞	𰶠	-	>:variant	wikidata
 𭎟	桮	W	<:variant	wikidata
@@ -167,7 +173,7 @@
 𭏅	褫	W	<:variant	wikidata
 𭏆	坑	W	<:variant	wikidata
 𭏉	埮	-	<:variant	wikidata
-𭏊	墀	W	<:variant	cbeta,wikidata	CB13610; moe:a00811-002
+𭏊	墀	W	<:variant	cbeta,chd,wikidata	CB13610; moe:a00811-002; 中華字海
 𭏋	揉	W	<:variant	wikidata
 𭏍	場	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𭏎	堶	W	<:variant	wikidata
@@ -184,15 +190,17 @@
 𭏛	鹽	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𭏝	墅	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭏝	野	w	<:specialized-semantic,>:specialized-semantic	wikidata
-𭏟	墟	W	<:variant	cbeta,wikidata	CB11237; moe:a00812-005
+𭏟	墟	W	<:variant	cbeta,chd,wikidata	CB11237; moe:a00812-005; 大正大藏經
 𭏢	𫭩	W	<:variant	wikidata
 𭏢	𭍽	-	<:specialized-semantic,>:specialized-semantic	wikidata
 𭏢	𭤵	-	>:variant	wikidata
 𭏣	㙈	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭏣	𢲽	w	<:specialized-semantic,>:specialized-semantic	wikidata
+𭏤	𪣝	W	<:variant	chd	中華字海
 𭏤	造	W	<:variant	wikidata
 𭏦	𱖕	W	<:variant	rcc	R+1119
-𭏦	壒	ws	<:simplified,<:variant	unihan,wikidata
+𭏦	堨	W	<:variant	chd	中華字海
+𭏦	壒	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
 𭏨	阜	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭏨	鹽	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𭏩	瘠	W	<:variant	wikidata
@@ -209,7 +217,7 @@
 𭏵	⿱羽向	Wi	>:ids-variant	glyphwiki
 𭏵	塌	W	<:variant	wikidata
 𭏷	欚	W	<:variant	wikidata
-𭏸	壝	ws	<:simplified,<:variant	unihan,wikidata
+𭏸	壝	ws	<:simplified,>:simplified,<:variant	chd,unihan,wikidata
 𭏹	⿳𠂉吅⿵几土	Wi	>:ids-variant	glyphwiki
 𭏹	坑	W	<:variant	wikidata
 𭏺	塑	W	<:variant	wikidata
