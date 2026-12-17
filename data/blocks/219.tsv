@@ -5,7 +5,7 @@
 𡤁	⿱完𥄧	Wi	>:ids-variant	glyphwiki
 𡤃	𡤄	W	>:variant	cjkvi-variants
 𡤄	𡤃	W	<:variant	cjkvi-variants
-𡤅	媇	ws	<:simplified,>:simplified	chd,cjkvi-variants
+𡤅	媇	ws	>:simplified	chd,cjkvi-variants
 𡤈	嬿	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B00724-002
 𡤉	顰	W	<:variant	chd,cjkvi-variants,wikidata
 𡤎	㜶	W	<:variant	chd,cjkvi-variants,iwds,wikidata	疑難字考釋與研究
@@ -29,7 +29,7 @@
 𡤟	⿱好𥐧	Wi	>:ids-variant	glyphwiki
 𡤟	⿱好𰦫	Wi	>:ids-variant	glyphwiki
 𡤟	⿳好石从	Wi	>:ids-variant	glyphwiki
-𡤠	𫰣	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
+𡤠	𫰣	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
 𡤡	婘	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B00652-003
 𡤡	𭑹	ws	>:simplified	unihan
 𡤢	𮱊	ws	>:simplified,>:variant	unihan,wikidata
@@ -43,7 +43,7 @@
 𡤩	豔	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A03911-004
 𡤩	𮱑	W	>:variant	wikidata
 𡤩	𡤸	W	>:variant	cjkvi-variants
-𡤫	𫱿	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
+𡤫	𫱿	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
 𡤬	嬳	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C02389-001; 字典考正
 𡤬	㜹	W	<:variant	chd	字典考正
 𡤮	嫸	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C02328-002
@@ -146,7 +146,7 @@
 𡥦	孴	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C02455-002
 𡥦	進	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A04156-005
 𡥧	𡦌	W	>:variant	cjkvi-variants
-𡥧	孻	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,opencc,unihan,wikidata
+𡥧	孻	ws	<:simplified,<:variant	chd,cjkvi-variants,opencc,unihan,wikidata
 𡥧	𫯓	-	>:variant	cjkvi-variants
 𡥨	晉	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01795-005
 𡥨	孴	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C02455-001
@@ -243,7 +243,7 @@
 𡦾	突	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map
 𡦾	家	-	>:reduction	mj-shrink-map
 𡦿	終	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03113-003
-𡧁	𱚏	ws	<:simplified,>:simplified,>:variant	chd,wikidata
+𡧁	𱚏	ws	>:simplified,>:variant	chd,wikidata
 𡧂	𡧍	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C02465-001
 𡧃	宇	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,wikidata	5200号通達; CB16572; moe:a01006-013
 𡧃	⿱宀𬼽	Wi	>:ids-variant	glyphwiki
@@ -255,7 +255,7 @@
 𡧈	㝢	-	>:reduction	mj-shrink-map
 𡧉	髡	W	<:variant	chd,cjkvi-variants,wikidata
 𡧊	𡧍	W	>:variant	chd,cjkvi-variants,wikidata
-𡧊	𫴆	ws	<:simplified,>:simplified	chd
+𡧊	𫴆	ws	>:simplified	chd
 𡧋	貧	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03937-001
 𡧋	𾈟	W	>:small-seal	unicode-ucd
 𡧌	宄	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B00738-002
@@ -345,8 +345,8 @@
 𡧰	窑	W	<:variant	chd	疑難字考釋與研究
 𡧱	害	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01025-002; CB10329; moe:a01025-002
 𡧱	⿳卝冖𢀛	Wi	>:ids-variant	glyphwiki
-𡧳	賽	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,wikidata
-𡧳	赛	ws	<:simplified,>:simplified,>:variant	chd,rcc	R+0C6D; 繁簡關係(二簡字)
+𡧳	賽	ws	<:simplified,<:variant	chd,cjkvi-variants,wikidata
+𡧳	赛	ws	<:simplified,>:variant	chd,rcc	R+0C6D; 繁簡關係(二簡字)
 𡧴	寂	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A01035-002
 𡧶	容	W	<:variant	chd,wikidata
 𡧶	𠕺	W	<:variant	chd

@@ -36,7 +36,7 @@
 𧌢	𧑎	W	>:variant	chd	疑難字續考
 𧌤	蜭	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04302-002
 𧌥	蜥	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,wikidata
-𧌥	𧎈	ws	<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic	chd,cjkvi-variants,opencc,wikidata
+𧌥	𧎈	ws	<:simplified,<:specialized-semantic,>:specialized-semantic	chd,cjkvi-variants,opencc,wikidata
 𧌦	虻	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04213-003
 𧌦	䖟	W	<:variant	chd,cjkvi-variants
 𧌦	蝱	W	>:reduction	mj-shrink-map
@@ -45,7 +45,7 @@
 𧌩	蠶	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03695-008
 𧌩	⿰旡旡	Wi	>:ids-variant	glyphwiki	u27329
 𧌩	蚕	W	>:reduction	mj-shrink-map
-𧌩	𧕽	ws	<:simplified,>:simplified	chd,cjkvi-variants
+𧌩	𧕽	ws	<:simplified	chd,cjkvi-variants
 𧌩	𧑯	-	=:non-cognate	cjkvi-variants
 𧌪	蛬	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04263-003
 𧌪	蛩	W	<:variant	chd,cjkvi-variants
@@ -139,7 +139,7 @@
 𧍳	𧋑	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12359-004
 𧍴	蝀	W	=:non-cognate,>:reduction,<:variant	cjkvi-variants,iwds,mj-kanji,mj-shrink-map	itaiji
 𧍴	𧐖	W	>:variant	chd,cjkvi-variants
-𧍴	𬟾	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,wikidata
+𧍴	𬟾	ws	>:simplified,>:variant	chd,cjkvi-variants,wikidata
 𧍶	𧊐	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12379-001
 𧍷	蠚	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C12520-003
 𧍸	螽	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04385-001
@@ -168,7 +168,7 @@
 𧎆	蠹	W	<:variant	wikidata
 𧎇	⿰虫蚤	Wi	>:ids-variant	cbeta	CB00810
 𧎇	蚤	W	<:variant	wikidata
-𧎈	𧌥	ws	<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic	chd,cjkvi-variants,opencc,wikidata
+𧎈	𧌥	ws	>:simplified,<:specialized-semantic,>:specialized-semantic	chd,cjkvi-variants,opencc,wikidata
 𧎉	蜣	W	<:variant	wikidata
 𧎌	蠢	W	<:variant	wikidata
 𧎍	𧌧	W	<:variant	wikidata
@@ -220,7 +220,7 @@
 𧎵	䀈	W	>:variant	chd	疑難字續考
 𧎵	𧉁	W	<:variant	chd	疑難字續考
 𧎵	𧐆	W	>:variant	chd	疑難字續考
-𧎵	𫊨	ws	<:simplified,>:simplified	chd,cjkvi-variants,unihan
+𧎵	𫊨	ws	>:simplified	chd,cjkvi-variants,unihan
 𧎶	蟣	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04403-001
 𧎶	⿹戈虫	Wi	>:ids-variant	glyphwiki
 𧎸	蟜	W	<:variant	chd	漢語俗字叢考
@@ -282,8 +282,8 @@
 𧏔	蚳	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04244-001
 𧏕	螔	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04360-001
 𧏕	𧌭	W	<:variant	chd,cjkvi-variants
-𧏖	蠙	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,opencc,unihan,wikidata
-𧏗	蠀	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,opencc,unihan,wikidata
+𧏖	蠙	ws	<:simplified,<:variant	chd,cjkvi-variants,opencc,unihan,wikidata
+𧏗	蠀	ws	<:simplified,<:variant	chd,cjkvi-variants,opencc,unihan,wikidata
 𧏘	螌	W	<:variant	wikidata
 𧏙	蜣	W	<:variant	cbeta,wikidata	CB04762; moe:b04284-004
 𧏚	螜	W	<:reduction,<:variant,>:variant	cbeta,cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	CB12506; moe:b04361-002; table4_2
@@ -310,7 +310,7 @@
 𧏩	螝	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04358-001
 𧏪	螣	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04354-001
 𧏪	蟘	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04402-011
-𧏫	𫊷	ws	<:simplified,>:simplified	chd,cjkvi-variants
+𧏫	𫊷	ws	>:simplified	chd,cjkvi-variants
 𧏬	嗤	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A00654-010
 𧏬	⿰虫⿱山虫	Wi	>:ids-variant	glyphwiki	irg2021-03571
 𧏭	⿱𪺍山	Wi	>:ids-variant	glyphwiki
@@ -319,8 +319,8 @@
 𧏸	螪	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04364-001
 𧏹	蝝	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B04335-003
 𧏺	蚼	W	<:variant	chd,cjkvi-variants
-𧏺	𮓹	ws	<:simplified,>:simplified,>:variant	chd,wikidata
-𧏻	𬠃	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
+𧏺	𮓹	ws	>:simplified,>:variant	chd,wikidata
+𧏻	𬠃	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
 𧏼	蛀	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A03625-002
 𧏽	蠮	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	B04443-001
 𧏾	𧈟	W	<:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	C12197-002

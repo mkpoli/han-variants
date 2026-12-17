@@ -90,10 +90,10 @@
 𡑋	埏	W	<:variant	chd,cjkvi-variants,wikidata
 𡑌	埴	W	<:variant	chd,cjkvi-variants,wikidata
 𡑌	埴	W	>:variant	chd
-𡑌	𱖕	ws	<:simplified,>:simplified	chd
-𡑍	𫭼	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12
+𡑌	𱖕	ws	>:simplified	chd
+𡑍	𫭼	ws	>:simplified,<:variant,>:variant	chd,cjkvi-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12
 𡑎	𡏷	W	<:variant	chd,cjkvi-variants,wikidata
-𡑎	𫭯	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
+𡑎	𫭯	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
 𡑏	壔	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,opencc,wikidata	C01845-002
 𡑏	𿢻	W	>:small-seal	unicode-ucd
 𡑐	墋	W	<:variant	cbeta,chd,cjkvi-variants,wikidata	CB33853; moe:b00580-003
@@ -123,12 +123,12 @@
 𡑦	㬅	W	<:variant	chd,cjkvi-variants
 𡑦	曼	W	>:reduction	mj-shrink-map
 𡑧	𧷎	W	>:variant	chd,cjkvi-variants,wikidata	中華字海
-𡑩	𱗥	ws	<:simplified,>:simplified	chd
-𡑭	𡋗	ws	<:reduction,<:simplified,>:simplified,<:variant	chd,cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
+𡑩	𱗥	ws	>:simplified	chd
+𡑭	𡋗	ws	<:reduction,>:simplified,<:variant	chd,cjkvi-variants,mj-shrink-map,opencc,unihan,wikidata,yitizi
 𡑮	噻	W	>:variant	nyukanseiji	table4_2
 𡑮	㩟	W	>:variant	nyukanseiji	table4_2
 𡑯	𫭾	W	>:variant	cjkvi-variants,wikidata
-𡑯	𰉱	ws	<:simplified,>:simplified,>:variant	chd,unihan,wikidata
+𡑯	𰉱	ws	>:simplified,>:variant	chd,unihan,wikidata
 𡑯	剑	-	<:variant	cjkvi-variants
 𡑯	劍	-	<:variant	cjkvi-variants
 𡑯	𣢟	-	>:variant	cjkvi-variants
@@ -221,8 +221,8 @@
 𡒳	塠	W	<:variant	chd,cjkvi-variants
 𡒴	地	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A00742-023
 𡒴	𡒿	W	>:variant	cjkvi-variants
-𡒶	𡏆	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
-𡒸	𱖷	ws	<:simplified,>:simplified	chd
+𡒶	𡏆	ws	>:simplified,<:variant	chd,cjkvi-variants,unihan,wikidata
+𡒸	𱖷	ws	>:simplified	chd
 𡒸	𣴥	-	>:variant	cjkvi-variants
 𡒹	⿱䒧虫	Wi	>:ids-variant	glyphwiki
 𡒼	墼	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C01839-001
@@ -234,7 +234,7 @@
 𡒿	地	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,wikidata
 𡒿	⿰𨸏豕	Wi	>:ids-variant	glyphwiki
 𡒿	𡒴	W	<:variant	cjkvi-variants
-𡓁	𪤄	ws	<:simplified,>:simplified	chd,cjkvi-variants,opencc,unihan
+𡓁	𪤄	ws	>:simplified	chd,cjkvi-variants,opencc,unihan
 𡓂	𬪐	W	>:variant	wikidata
 𡓃	⿰土⿱石⿰㇉㇉	Wi	>:ids-variant	glyphwiki
 𡓄	埄	W	<:variant	wikidata
@@ -252,7 +252,7 @@
 𡓓	寅	W	<:variant	chd,cjkvi-variants
 𡓔	壈	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B00591-001
 𡓔	⿰土廪	Wi	>:ids-variant	glyphwiki
-𡓗	𫝡	ws	<:simplified,>:simplified	chd,unihan
+𡓗	𫝡	ws	>:simplified	chd,unihan
 𡓙	墣	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B00587-003
 𡓙	圤	W	<:variant	chd,cjkvi-variants
 𡓚	墾	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A00818-007
@@ -266,7 +266,7 @@
 𡓤	墤	W	<:variant	chd,cjkvi-variants
 𡓤	塊	W	>:reduction	mj-shrink-map
 𡓤	𡓤	W	<:compatibility	unicode-ucd
-𡓦	𰊅	ws	<:simplified,>:simplified,>:variant	chd,unihan,wikidata
+𡓦	𰊅	ws	>:simplified,>:variant	chd,unihan,wikidata
 𡓧	⿱⿰火万土	Wi	>:ids-variant	glyphwiki
 𡓨	⿱土坐	Wi	>:ids-variant	glyphwiki
 𡓩	⿱龻土	Wi	>:ids-variant	glyphwiki
@@ -286,7 +286,7 @@
 𡓲	塌	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A00800-001
 𡓲	⿰土阘	Wi	>:ids-variant	glyphwiki
 𡓳	𤮱	W	<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C07706-001
-𡓳	𱗝	ws	<:simplified,>:simplified	chd
+𡓳	𱗝	ws	>:simplified	chd
 𡓴	𡊄	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C01639-008
 𡓴	𡊅	W	<:variant	chd,cjkvi-variants
 𡓵	寅	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01033-001
@@ -296,6 +296,6 @@
 𡓼	壑	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A00823-002
 𡓼	⿰⿱止谷谷	Wi	>:ids-variant	glyphwiki
 𡓼	⿱止谷	Wi	>:ids-variant	glyphwiki
-𡓾	𡋀	ws	<:simplified,>:simplified	chd,cjkvi-variants,opencc,unihan,yitizi
+𡓾	𡋀	ws	>:simplified	chd,cjkvi-variants,opencc,unihan,yitizi
 𡓿	嚚	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B00459-018
 𡓿	⿰吕㗊	Wi	>:ids-variant	glyphwiki

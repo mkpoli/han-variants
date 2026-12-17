@@ -98,7 +98,7 @@
 𤍕	𬄇	W	>:variant	cjkvi-variants
 𤍕	炒	-	>:reduction	mj-shrink-map
 𤍖	熸	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B02433-001
-𤍖	𬊗	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
+𤍖	𬊗	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
 𤍗	㶿	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C06714-006
 𤍘	賓	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A03958-003
 𤍘	賓	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map
@@ -111,12 +111,12 @@
 𤍛	𤎬	W	>:variant	chd,cjkvi-variants
 𤍛	𽢓	W	>:small-seal	unicode-ucd
 𤍜	燥	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A02456-001; CB02411; moe:a02456-001
-𤍜	𰞷	ws	<:simplified,>:simplified,>:variant	chd,unihan,wikidata
+𤍜	𰞷	ws	>:simplified,>:variant	chd,unihan,wikidata
 𤍞	⿰火𦾓	Wi	>:ids-variant	rcc	R+15CE
 𤍞	燁	W	<:variant	wikidata
 𤍟	熛	W	<:variant	wikidata
 𤍠	熱	W	=:overlap,=:semantic,<:variant	cbeta,unihan,wikidata,yitizi	CB30039; moe:a02438-013
-𤍠	热	ws	<:simplified,>:simplified	chd,cjkvi-variants
+𤍠	热	ws	>:simplified	chd,cjkvi-variants
 𤍡	燠	W	<:variant	wikidata
 𤍢	赤	W	<:variant	wikidata
 𤍧	𤌌	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C06814-001
@@ -179,7 +179,7 @@
 𤎡	䐄	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C10970-001
 𤎢	燅	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	B02430-002
 𤎢	燖	W	<:variant	chd,cjkvi-variants
-𤎤	𬝃	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
+𤎤	𬝃	ws	>:simplified,>:variant	chd,cjkvi-variants,unihan,wikidata
 𤎥	𦃖	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	C10325-001
 𤎥	袩	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,moedict-variants,wikidata	N00312-001
 𤎦	烄	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C06690-002
@@ -225,16 +225,16 @@
 𤎵	𤎴	W	<:variant	cjkvi-variants,iwds
 𤎵	𾴋	W	>:small-seal	unicode-ucd
 𤎶	𤏜	W	>:variant	chd,cjkvi-variants
-𤎶	𱪯	ws	<:simplified,>:simplified	chd
+𤎶	𱪯	ws	>:simplified	chd
 𤎷	熾	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A02440-002
 𤎸	業	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01974-002
 𤎸	⿰𡵖𡵖	Wi	>:ids-variant	glyphwiki	irg2015-02250
 𤎹	熙	W	<:variant	wikidata
-𤎺	㸇	ws	<:simplified,>:simplified,<:variant	chd,cjkvi-variants,opencc,wikidata
+𤎺	㸇	ws	<:simplified,<:variant	chd,cjkvi-variants,opencc,wikidata
 𤎺	𤓎	ws	<:simplified	opencc,unihan
-𤎻	𤑳	ws	<:simplified,>:simplified,>:variant	chd,cjkvi-variants,opencc,unihan,wikidata
+𤎻	𤑳	ws	<:simplified,>:variant	chd,cjkvi-variants,opencc,unihan,wikidata
 𤎼	𤏅	W	>:variant	cjkvi-variants,iwds
-𤎽	𱫜	ws	<:simplified,>:simplified	chd
+𤎽	𱫜	ws	>:simplified	chd
 𤎽	𬊼	-	>:variant	cjkvi-variants
 𤎾	烈	W	<:variant	chd,cjkvi-variants,moedict-variants,wikidata	A02406-004
 𤎾	烈	W	>:variant	chd
@@ -251,7 +251,7 @@
 𤏐	燗	W	>:reduction,<:variant	chd,cjkvi-variants,iwds,mj-kanji,mj-shrink-map	itaiji; 大正大藏經
 𤏐	爛	W	<:variant	cbeta,wikidata	CB10565; moe:a02464-006
 𤏐	𱬅	W	>:variant	chd	大正大藏經
-𤏐	𭴳	ws	<:simplified,>:simplified,>:variant	chd,unihan,wikidata
+𤏐	𭴳	ws	>:simplified,>:variant	chd,unihan,wikidata
 𤏖	熸	W	<:variant	cbeta,chd,cjkvi-variants,wikidata	CB11870; moe:b02433-002
 𤏘	惑	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
 𤏙	暖	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,moedict-variants,wikidata	A01816-005; CB00193; moe:b02413-004,a01816-005
@@ -283,7 +283,7 @@
 𤏡	僰	W	<:variant	cbeta,chd,cjkvi-variants,wikidata	CB05805; moe:b00169-009
 𤏤	⿰火何	Wi	>:ids-variant	glyphwiki
 𤏩	𮳯	ws	>:simplified,>:variant	unihan,wikidata
-𤏪	𱫊	ws	<:simplified,>:simplified	chd
+𤏪	𱫊	ws	>:simplified	chd
 𤏭	⿰炎⿱刀臼	Wi	>:ids-variant	cbeta	CB12706; moe:c06859
 𤏮	㶿	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,moedict-variants,wikidata	C06714-007
 𤏯	煙	W	>:reduction,<:shuowen,<:variant	chd,cjkvi-variants,mj-shrink-map,moedict-variants,opencc,wikidata	A02420-009

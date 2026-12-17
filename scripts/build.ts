@@ -609,16 +609,9 @@ const CHD_VARIANT_TYPES = new Set([
 ])
 const CHD_Z_TYPES = new Set(['重複漢字', 'IVD重複', 'UCS重複', '同字形'])
 const CHD_SHINJITAI_TYPES = new Set(['擴張新舊', '擴張新字體'])
-const CHD_SIMPLIFIED_TYPES = new Set([
-  '簡化字',
-  '←簡化字',
-  '繁體字',
-  '←繁體字',
-  '繁簡關係',
-  '異體簡化字',
-  '←異體簡化字',
-  '簡體字（漢語大字典）',
-])
+const CHD_SIMP_FWD = new Set(['簡化字', '←繁體字', '異體簡化字'])
+const CHD_SIMP_REV = new Set(['←簡化字', '繁體字', '←異體簡化字'])
+const CHD_SIMP_UNDIR = new Set(['繁簡關係', '簡體字（漢語大字典）'])
 const CHD_MONOGRAPH_NOTES = new Set([
   '疑難字考釋與研究',
   '疑難字續考',
@@ -655,16 +648,27 @@ if (chdPath && existsSync(chdPath)) {
     if (!types.length) continue
     if (types.includes('同型異字') || types.includes('古壯字字典')) continue
 
-    const isSimplified = types.some(t => CHD_SIMPLIFIED_TYPES.has(t) || t.startsWith('繁簡關係(二簡字'))
+    const isSimpFwd = types.some(t => CHD_SIMP_FWD.has(t))
+    const isSimpRev = types.some(t => CHD_SIMP_REV.has(t))
+    const isSimpUndir = types.some(t => CHD_SIMP_UNDIR.has(t) || t.startsWith('繁簡關係(二簡字'))
+    const isSimplified = isSimpFwd || isSimpRev || isSimpUndir
     const isShinjitai = types.some(t => CHD_SHINJITAI_TYPES.has(t))
     const isZ = types.some(t => CHD_Z_TYPES.has(t))
     const isVariant = types.some(t => CHD_VARIANT_TYPES.has(t))
     if (!isSimplified && !isShinjitai && !isZ && !isVariant) continue
 
     const rel: VariantRelation = isSimplified ? 'simplified' : isShinjitai ? 'shinjitai' : isZ ? 'z' : 'variant'
-    const [a, b] = rel === 'variant' || rel === 'z'
-      ? (word < target ? [word, target] : [target, word])
-      : [word, target]
+    let a = word
+    let b = target
+    if (rel === 'simplified') {
+      if (isSimpFwd && !isSimpRev) { a = word; b = target }
+      else if (isSimpRev && !isSimpFwd) { a = target; b = word }
+      else if (word < target) { a = word; b = target }
+      else continue
+    } else if (rel === 'variant' || rel === 'z' || rel === 'shinjitai') {
+      if (rel === 'shinjitai' && word >= target) continue
+      if (rel !== 'shinjitai') [a, b] = word < target ? [word, target] : [target, word]
+    }
     const key = `${a}\t${b}\t${rel}`
     if (seenChd.has(key)) continue
     seenChd.add(key)
