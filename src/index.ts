@@ -123,6 +123,13 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'MIT',
     attribution: 'mkpoli, cursive-glyphs',
   },
+  'glyph-atlas': {
+    id: 'glyph-atlas',
+    name: 'Glyph Atlas (curated grapheme families)',
+    url: 'https://glyphatlas.org/',
+    license: 'CC-BY-SA-4.0',
+    attribution: 'Glyph Atlas (https://glyphatlas.org)',
+  },
   rcc: {
     id: 'rcc',
     name: 'Rare Character Compendium (珍字集覽, RCC)',

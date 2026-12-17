@@ -62,7 +62,7 @@
 夈	齋	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A04795-003; table4_1
 夈	斎	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_1
 夈	粂	W	>:reduction	mj-shrink-map
-変	變	W	=:overlap,<:reduction,=:semantic,<:shinjitai,>:shinjitai,<:variant,>:variant	cbeta,chd,cjkvi-variants,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A03897-002; CB18776
+変	變	W	=:equivalent,=:overlap,<:reduction,=:semantic,<:shinjitai,>:shinjitai,<:variant,>:variant	cbeta,chd,cjkvi-variants,glyph-atlas,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A03897-002; CB18776; U+5909
 変	变	W	=:overlap,>:variant	nyukanseiji,yitizi	table4_1
 変	㣐	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
 変	⿱亦化	Wi	>:ids-variant	glyphwiki
@@ -1075,7 +1075,7 @@
 奥	墺	W	<:variant	cjkvi-variants
 奥	𪥌	W	>:variant	cjkvi-variants
 奥	㠗	W	<:reduction	mj-shrink-map
-奥	奧	ws	<:reduction,<:shinjitai,>:shinjitai,<:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A00873-001; CB18945; moe:a00873-001
+奥	奧	ws	=:equivalent,<:reduction,<:shinjitai,>:shinjitai,<:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,glyph-atlas,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A00873-001; CB18945; moe:a00873-001; U+5965
 奥	擙	-	>:variant	cjkvi-variants
 奥	歐	-	>:variant	cjkvi-variants
 奥	隩	-	=:borrowed	cjkvi-variants
@@ -1094,13 +1094,13 @@
 奧	㠗	W	<:reduction	mj-shrink-map
 奧	𥨩	W	>:variant	wikidata
 奧	𮤦	W	>:variant	wikidata
-奧	奥	ws	>:reduction,<:shinjitai,>:shinjitai,>:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A00873-001; CB18945; moe:a00873-001
+奧	奥	ws	=:equivalent,>:reduction,<:shinjitai,>:shinjitai,>:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,glyph-atlas,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A00873-001; CB18945; moe:a00873-001; U+5965
 奨	獎	W	<:reduction,<:shinjitai,>:shinjitai,<:variant,>:variant,=:z	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata	A02539-001
 奨	奖	W	<:variant,>:variant	mcpdict,nyukanseiji	table4_1
 奨	㢡	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
 奨	𤟌	W	<:reduction	mj-shrink-map
 奨	𤟒	W	<:reduction	mj-shrink-map
-奨	奬	ws	=:equivalent,<:reduction,<:shinjitai,>:shinjitai,<:simplified,>:variant,=:z	chd,cjkvi-variants,joyokanjihyo,mcpdict,mj-shrink-map,opencc,unihan,yitizi
+奨	奬	ws	=:equivalent,<:reduction,<:shinjitai,>:shinjitai,<:simplified,>:variant,=:z	chd,cjkvi-variants,glyph-atlas,joyokanjihyo,mcpdict,mj-shrink-map,opencc,unihan,yitizi	U+5968
 奩	匳	W	=:overlap,=:semantic,<:variant,>:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,tongyong-guifan,unihan,wikidata,yitizi	A00875-002; CB00633; moe:a00875-002
 奩	匲	W	<:reduction,<:variant,>:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,tongyong-guifan,wikidata	A00875-001; CB02324; moe:a00875-001
 奩	籢	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A00875-005; table4_1
@@ -1151,7 +1151,7 @@
 奬	𤟒	W	<:reduction	mj-shrink-map
 奬	𦢙	W	>:variant	hdic	新修玉篇:或作
 奬	奖	ws	=:equivalent,>:simplified,<:variant,>:variant	chd,cjkvi-variants,mcpdict,nyukanseiji,opencc,tongyong-guifan,unihan,xinhua12,yitizi	table4_1
-奬	奨	ws	=:equivalent,>:reduction,<:shinjitai,>:shinjitai,>:simplified,<:variant,=:z	chd,cjkvi-variants,joyokanjihyo,mcpdict,mj-shrink-map,opencc,unihan,yitizi
+奬	奨	ws	=:equivalent,>:reduction,<:shinjitai,>:shinjitai,>:simplified,<:variant,=:z	chd,cjkvi-variants,glyph-atlas,joyokanjihyo,mcpdict,mj-shrink-map,opencc,unihan,yitizi	U+5968
 奬	蔣	-	=:borrowed	cjkvi-variants
 奭	𠁗	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B00616-001; CB15265
 奭	𡚐	W	<:reduction,>:variant	chd,cjkvi-variants,mj-shrink-map,wikidata
