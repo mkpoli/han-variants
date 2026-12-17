@@ -4,7 +4,7 @@
 𦜃	𦝳	W	>:variant	chd	疑難字考釋與研究
 𦜅	膀	W	<:variant	chd,cjkvi-variants,wikidata
 𦜆	顄	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B05683-001; CB10512; CB10512; moe:b05683-001
-𦜆	函	W	<:variant	chd,cjkvi-variants
+𦜆	函	W	<:variant	chd,cjkvi-variants,classical-dicts	洪武正韻:亦作
 𦜇	胐	W	<:variant	cbeta,cjkvi-variants	CB05173; CB05173; moe:b03631-003,c10956
 𦜈	䐑	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C10989-001
 𦜉	脾	W	=:non-cognate,>:reduction,<:variant	cjkvi-variants,iwds,mj-shrink-map,wikidata
@@ -33,7 +33,7 @@
 𦜖	𰖐	W	>:variant	chd,wikidata	大正大藏經
 𦜖	𬁺	ws	>:simplified,>:variant	chd,cjkvi-variants,mcpdict,unihan,wikidata
 𦜗	𨡘	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14751-004
-𦜗	𨡐	W	>:variant	chd,cjkvi-variants,hdic	新修玉篇:亦作
+𦜗	𨡐	W	>:variant	chd,cjkvi-variants,classical-dicts,hdic	廣韻:亦作; 新修玉篇:亦作
 𦜗	𦜋	W	<:variant	chd,cjkvi-variants
 𦜘	乳	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00043-002
 𦜙	飪	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A04584-006
@@ -115,6 +115,8 @@
 𦝠	𣎆	W	=:spoofing,<:variant	cjkvi-variants,unihan,wikidata
 𦝠	騾	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
 𦝠	驘	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
+𦝠	⿰月卂	Wi	>:ids-variant	glyphwiki
+𦝠	⿱亡罒	Wi	>:ids-variant	glyphwiki	u26760-itaiji-003
 𦝠	𮌩	W	>:variant	wikidata
 𦝡	腤	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B03677-001
 𦝣	髂	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,hdic,mcpdict,moedict-variants,wikidata	B05874-001; 新修玉篇:正作
@@ -132,7 +134,7 @@
 𦝩	胃	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03311-009; CB00787; CB00787; moe:a03311-009
 𦝪	咽	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
 𦝪	咽	W	>:variant	chd
-𦝫	腰	W	=:overlap,>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata,yitizi	A03346-001; CB01594; CB01594; moe:a03346-001
+𦝫	腰	W	=:overlap,>:reduction,<:variant	cbeta,chd,cjkvi-variants,classical-dicts,mcpdict,mj-shrink-map,moedict-variants,wikidata,yitizi	A03346-001; CB01594; CB01594; moe:a03346-001; 廣韻:亦作
 𦝫	𧟩	W	>:variant	chd	可洪音義研究
 𦝫	𧷋	W	>:variant	chd	疑難字續考
 𦝬	腯	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B03689-001
@@ -156,7 +158,8 @@
 𦝵	肣	W	<:variant	chd,cjkvi-variants
 𦝶	腦	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03354-007
 𦝶	脳	W	>:reduction	mj-shrink-map
-𦝸	肰	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C10857-004
+𦝸	肰	W	<:variant	chd,cjkvi-variants,classical-dicts,mcpdict,moedict-variants,wikidata	C10857-004; 說文解字:古文
+𦝸	⿻十彡	Wi	>:ids-variant	glyphwiki	u26778-g
 𦝼	膢	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,mcpdict,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi
 𦞁	睵	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C08404-002
 𦞃	膝	W	<:variant	cbeta,chd,cjkvi-variants,wikidata	CB31341
@@ -266,7 +269,7 @@
 𦟕	吻	W	<:variant	chd	漢語俗字叢考
 𦟕	𦝮	W	<:variant	chd	漢語俗字叢考; 疑難字考釋與研究
 𦟗	𦣎	ws	<:simplified,>:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,yitizi
-𦟘	夤	W	<:variant	chd,cjkvi-variants
+𦟘	夤	W	<:variant	chd,cjkvi-variants,classical-dicts	洪武正韻:亦作
 𦟘	𭩋	W	>:variant	wikidata
 𦟙	𦜯	W	<:variant	chd	漢語俗字叢考
 𦟚	皻	W	<:variant	wikidata

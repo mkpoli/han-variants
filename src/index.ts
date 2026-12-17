@@ -242,6 +242,20 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'CC-BY-ND-3.0-TW',
     attribution: '中華民國教育部《臺灣台語常用詞辭典》異用字表',
   },
+  'classical-dicts': {
+    id: 'classical-dicts',
+    name: '古典字書・韻書釋義（康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻）',
+    url: 'https://github.com/mkpoli/han-variants',
+    license: 'PD',
+    attribution: '古典字書・韻書釋義（康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻）',
+  },
+  'ids-input': {
+    id: 'ids-input',
+    name: 'IDS Input（IRG撤回字・手寫／規範構字式對應）',
+    url: 'https://github.com/mkpoli/ids-input',
+    license: 'GPL-2.0-or-later',
+    attribution: 'mkpoli/ids-input, IRG withdrawn glyph written/canonical IDS correspondences',
+  },
 }
 
 /** Relations under which one form may be written for another. */

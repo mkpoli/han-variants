@@ -66,6 +66,8 @@ const mcpdictOpenccDir = arg('--mcpdict-opencc', '../han-input/cache/mcpdict/x/a
 const cbetaIdsXlsxPath = arg('--cbeta-ids-xlsx', '../han-input/cache/cbeta-workbooks/CBETA難字庫IDS版_1.2.xlsx')
 const dictQDir = arg('--dict-q', '../han-input/cache/dictionary-q')
 const kipSutianPath = arg('--kip-sutian', '../han-input/cache/kun-KipSutianData-20261019-0109.json')
+const idsGlyphsPath = arg('--ids-glyphs', '../ids-input/data/glyph-ids.tsv')
+const idsOverwritesPath = arg('--ids-overwrites', '../ids-input/data/ids-overwrites.tsv')
 const rccPath = arg('--rcc', '.cache/rcc-export.json')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -202,13 +204,59 @@ if (existsSync(familiesPath)) {
   }
 }
 
-// 3. Ingest GlyphWiki dump_newest_only.txt (unencoded IDS-to-char + encoded-to-encoded variants)
+const IS_IDS_LEAF = /^[\p{Script=Han}\u2E80-\u2FDF\u31C0-\u31EE]$/u
+
+function isCompleteIds(s: string): boolean {
+  const chars = [...s]
+  if (chars.length < 3) return false
+  const first = chars[0].codePointAt(0) ?? 0
+  if (first < 0x2FF0 || first > 0x2FFF) return false
+  let need = 1
+  for (const ch of chars) {
+    const cp = ch.codePointAt(0) ?? 0
+    if (cp === 0x2FF2 || cp === 0x2FF3) need += 2
+    else if (cp >= 0x2FF0 && cp <= 0x2FFD) need += 1
+    else if (cp === 0x2FFE || cp === 0x2FFF) { /* unary */ }
+    else {
+      if (!IS_IDS_LEAF.test(ch) || isPuaCode(cp)) return false
+      need -= 1
+    }
+    if (need < 0) return false
+  }
+  return need === 0
+}
+
+function extractLeadingIds(s: string): string | null {
+  const chars = [...s]
+  if (chars.length < 3) return null
+  const first = chars[0].codePointAt(0) ?? 0
+  if (first < 0x2FF0 || first > 0x2FFF) return null
+  let need = 1
+  const out: string[] = []
+  for (const ch of chars) {
+    const cp = ch.codePointAt(0) ?? 0
+    if (cp === 0x2FF2 || cp === 0x2FF3) need += 2
+    else if (cp >= 0x2FF0 && cp <= 0x2FFD) need += 1
+    else if (cp === 0x2FFE || cp === 0x2FFF) { /* unary */ }
+    else {
+      if (!IS_IDS_LEAF.test(ch) || isPuaCode(cp)) return null
+      need -= 1
+    }
+    out.push(ch)
+    if (need === 0) return out.length >= 3 ? out.join('') : null
+    if (need < 0) return null
+  }
+  return null
+}
+
+// 3. Ingest GlyphWiki dump_newest_only.txt (unencoded IDS-to-char + encoded-to-encoded variants, incl. suffixed IDS names & related targets)
 if (existsSync(glyphwikiPath)) {
   const proc = Bun.spawnSync(['tar', '-xOf', glyphwikiPath, 'dump_newest_only.txt'], { maxBuffer: 512 * 1024 * 1024 })
   if (proc.exitCode === 0) {
     const text = new TextDecoder().decode(proc.stdout)
     const uHex = /^u([0-9a-f]{4,6})$/
-    const isIdsName = (n: string) => /^u2ff[0-9a-f](?:-u[0-9a-f]{4,6})+$/i.test(n)
+    const uPrefix = /^u([0-9a-f]{4,6})(?:-[a-z0-9]+)*$/
+    const idsPrefix = /^(u2ff[0-9a-f](?:-u[0-9a-f]{4,6})+)(?:-[a-z0-9]+)*$/i
     const decodeIdsName = (n: string) => n.split('-').map(p => String.fromCodePoint(parseInt(p.slice(1), 16))).join('')
     const seenGw = new Set<string>()
 
@@ -218,13 +266,17 @@ if (existsSync(glyphwikiPath)) {
       const name = parts[0].trim()
       const related = parts[1].trim()
       const data = parts[2].trim()
-      const relM = uHex.exec(related)
-      if (!relM || related === 'u3013') continue
-      const baseChar = String.fromCodePoint(parseInt(relM[1], 16))
+      if (related === 'u3013' || related.startsWith('u2ff')) continue
+      const relExact = uHex.exec(related)
+      const relPref = relExact ?? uPrefix.exec(related)
+      if (!relPref) continue
+      const baseCp = parseInt(relPref[1], 16)
+      if (baseCp < 0x3400 || isPuaCode(baseCp)) continue
+      const baseChar = String.fromCodePoint(baseCp)
       if (!/\p{Script=Han}/u.test(baseChar)) continue
 
       const nameM = uHex.exec(name)
-      if (nameM && name !== related) {
+      if (relExact && nameM && name !== related) {
         const ch = String.fromCodePoint(parseInt(nameM[1], 16))
         if (/\p{Script=Han}/u.test(ch)) {
           const key = `${baseChar}\t${ch}`
@@ -233,24 +285,21 @@ if (existsSync(glyphwikiPath)) {
             addEdge(baseChar, ch, 'variant', 'glyphwiki', '')
           }
         }
-      } else if (isIdsName(name)) {
-        const ids = decodeIdsName(name)
-        if (isCleanIds(ids)) {
-          const key = `${baseChar}\t${ids}`
-          if (!seenGw.has(key)) {
-            seenGw.add(key)
-            addEdge(baseChar, ids, 'ids-variant', 'glyphwiki', '')
-          }
+      } else {
+        let idsM = idsPrefix.exec(name)
+        let noteName = ''
+        if (!idsM && data.startsWith('99:0:0:0:0:200:200:')) {
+          const ref = data.split('$')[0].split(':')[7]?.split('@')[0] ?? ''
+          idsM = idsPrefix.exec(ref)
+          if (idsM) noteName = name
         }
-      } else if (data.startsWith('99:0:0:0:0:200:200:')) {
-        const ref = data.split('$')[0].split(':')[7]?.split('@')[0] ?? ''
-        if (isIdsName(ref)) {
-          const ids = decodeIdsName(ref)
-          if (isCleanIds(ids)) {
+        if (idsM) {
+          const ids = decodeIdsName(idsM[1])
+          if (isCompleteIds(ids) && isCleanIds(ids)) {
             const key = `${baseChar}\t${ids}`
             if (!seenGw.has(key)) {
               seenGw.add(key)
-              addEdge(baseChar, ids, 'ids-variant', 'glyphwiki', '', name)
+              addEdge(baseChar, ids, 'ids-variant', 'glyphwiki', '', noteName || undefined)
             }
           }
         }
@@ -771,9 +820,10 @@ if (mcpdictDbPath && existsSync(mcpdictDbPath)) {
   }
 }
 
-// 7i. Ingest CBETA難字庫IDS版_1.2.xlsx (additional encoded & unencoded IDS variants)
-const VALID_CBETA_IDS = /^[\u2FF0-\u2FFF][\u2FF0-\u2FFF\u2E80-\u2FDF\u31C0-\u31EF\p{Script=Han}]+$/u
+// 7i. Ingest CBETA難字庫IDS版_1.2.xlsx (cross-joined with cbeta_gaiji-857156a.json by CB code + multi-IDS split)
 if (cbetaIdsXlsxPath && existsSync(cbetaIdsXlsxPath)) {
+  const cbetaLookup: Record<string, { uni_char?: string; norm_uni_char?: string; norm_big5_char?: string }> =
+    existsSync(cbetaPath) ? JSON.parse(readFileSync(cbetaPath, 'utf8')) : {}
   const unzipXml = (entry: string): string => {
     const res = spawnSync('unzip', ['-p', cbetaIdsXlsxPath, entry], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
     return res.status === 0 ? res.stdout : ''
@@ -810,73 +860,194 @@ if (cbetaIdsXlsxPath && existsSync(cbetaIdsXlsxPath)) {
       const normM = /【Big5通用字:\s*([^】]+)】/u.exec(info)
       const est = (cells.F ?? '').trim()
       const mach = (cells.E ?? '').trim()
-      const uni = uniM ? uniM[1] : ([...est].length === 1 && /\p{Script=Han}/u.test(est) && !isPuaCode(est.codePointAt(0) ?? 0) ? est : '')
-      const norms = normM ? [...normM[1]].filter(ch => /\p{Script=Han}/u.test(ch) && !isPuaCode(ch.codePointAt(0) ?? 0)) : []
-      const pickIds = (s: string) => (VALID_CBETA_IDS.test(s) && [...s].length >= 3 ? s : '')
-      const ids = pickIds(est) || pickIds(mach)
-      for (const norm of norms) {
+      const j = cbetaLookup[cbCode] ?? {}
+      const validHan = (s: string | undefined) => (s && [...s].length === 1 && /\p{Script=Han}/u.test(s) && !isPuaCode(s.codePointAt(0) ?? 0) ? s : '')
+      const uni = validHan(uniM?.[1]) || validHan(j.uni_char) || validHan(est)
+      const normSet = new Set<string>()
+      for (const ch of [validHan(j.norm_uni_char), validHan(j.norm_big5_char)]) if (ch) normSet.add(ch)
+      if (normM) {
+        for (const ch of [...normM[1]]) if (validHan(ch)) normSet.add(ch)
+      }
+      const idsSet = new Set<string>()
+      for (const raw of [est, mach]) {
+        for (const part of raw.split(/[;；\s]+/)) {
+          if (isCompleteIds(part) && isCleanIds(part)) idsSet.add(part)
+        }
+      }
+      for (const norm of normSet) {
         if (uni && uni !== norm) {
           const key = `e\t${norm}\t${uni}`
           if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(norm, uni, 'variant', 'cbeta', '', cbCode || undefined) }
         }
-        if (ids) {
+        for (const ids of idsSet) {
           const key = `i\t${norm}\t${ids}`
           if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(norm, ids, 'ids-variant', 'cbeta', '', cbCode || undefined) }
         }
       }
-      if (uni && ids) {
-        const key = `i\t${uni}\t${ids}`
-        if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(uni, ids, 'ids-variant', 'cbeta', '', cbCode || undefined) }
+      if (uni) {
+        for (const ids of idsSet) {
+          const key = `i\t${uni}\t${ids}`
+          if (!seenCbetaX.has(key)) { seenCbetaX.add(key); addEdge(uni, ids, 'ids-variant', 'cbeta', '', cbCode || undefined) }
+        }
       }
     }
   }
 }
 
-// 7j. Ingest HDIC / Classical dictionary explicit variant glosses (宋本玉篇 syp, 新撰字鏡 tsj, 新修玉篇 xinxiu-yupian)
+// 7j. Ingest HDIC & Classical dictionary explicit variant glosses (encoded + arity-parsed unencoded IDS)
 if (dictQDir && existsSync(dictQDir)) {
   const META_STOP = new Set([...'正俗通今古或二三四五六七八九十百千萬上下前後左右非並同又亦見音反切字文書本作從从省聲義與如之也者云曰謂即乃為無不一別增誤訛譌異重複出詳註注解釋訓讀名姓'])
   const PAT_ZUO = /(?:^|[。，、：\s])(古|俗|正|今|或|亦)作([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{33FFF}])(?:[。，、；\s]|$)/gu
   const PAT_TSJ_SAME = /(?:^|[。：:\s])([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{33FFF}])字同[。\s$]/gu
-  const DICT_LABELS: Record<string, string> = {
+  const PAT_CL_ZUO = /(或作|俗作|古作|亦作|正作|古文)([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{33FFF}])(?=[。，、；\s又亦或俗古正同音切反]|$)/gu
+  const PAT_IDS_ZUO = /(古|俗|正|今|或|亦)作([\u2FF0-\u2FFF][^\s。，、；「」『』（）〈〉]{2,20})/gu
+  const PAT_KRM_IDS = /([\u2FF0-\u2FFF][^\s。，、；〈〉]{2,20})〈(正|俗|今|古|通)〉/gu
+  const PAT_SW_IDS = /篆文作「〖([\u2FF0-\u2FFF][^〗]{2,20})〗」/gu
+  const HDIC_LABELS: Record<string, string> = {
     syp: '宋本玉篇',
     tsj: '新撰字鏡',
     'xinxiu-yupian': '新修玉篇',
+    krm: '類聚名義抄',
   }
-  const seenHdic = new Set<string>()
+  const CL_LABELS: Record<string, string> = {
+    kangxi: '康熙字典',
+    'hongwu-zhengyun': '洪武正韻',
+    'wuyin-jixun': '五音集韻',
+    jiyun: '集韻',
+    guangyun: '廣韻',
+    shuowen: '說文解字',
+    leipian: '類篇',
+    wang3: '王仁昫切韻',
+  }
+  const seenDict = new Set<string>()
   for (const fn of readdirSync(dictQDir).sort()) {
     if (!fn.endsWith('.gz')) continue
     const data = JSON.parse(new TextDecoder().decode(Bun.gunzipSync(readFileSync(join(dictQDir, fn))))) as Record<string, Record<string, unknown>>
     for (const [ch, dd] of Object.entries(data)) {
       if ([...ch].length !== 1 || isPuaCode(ch.codePointAt(0) ?? 0)) continue
-      for (const dictKey of ['syp', 'tsj', 'xinxiu-yupian'] as const) {
+      for (const dictKey of ['syp', 'tsj', 'xinxiu-yupian', 'krm'] as const) {
         const entries = dd[dictKey]
         if (!Array.isArray(entries)) continue
-        const label = DICT_LABELS[dictKey]
+        const label = HDIC_LABELS[dictKey]
         for (const item of entries) {
           if (!Array.isArray(item) || typeof item[1] !== 'string') continue
           const txt = item[1]
-          for (const m of txt.matchAll(PAT_ZUO)) {
-            const t = m[2]
-            if (t === ch || META_STOP.has(t)) continue
-            const [a, b] = ch < t ? [ch, t] : [t, ch]
-            const key = `${a}\t${b}\t${dictKey}`
-            if (seenHdic.has(key)) continue
-            seenHdic.add(key)
-            addEdge(a, b, 'variant', 'hdic', '', `${label}:${m[1]}作`)
+          if (dictKey !== 'krm') {
+            for (const m of txt.matchAll(PAT_ZUO)) {
+              const t = m[2]
+              if (t === ch || META_STOP.has(t)) continue
+              const [a, b] = ch < t ? [ch, t] : [t, ch]
+              const key = `h\t${a}\t${b}\t${dictKey}`
+              if (seenDict.has(key)) continue
+              seenDict.add(key)
+              addEdge(a, b, 'variant', 'hdic', '', `${label}:${m[1]}作`)
+            }
           }
           if (dictKey === 'tsj') {
             for (const m of txt.matchAll(PAT_TSJ_SAME)) {
               const t = m[1]
               if (t === ch || META_STOP.has(t)) continue
               const [a, b] = ch < t ? [ch, t] : [t, ch]
-              const key = `${a}\t${b}\t${dictKey}`
-              if (seenHdic.has(key)) continue
-              seenHdic.add(key)
+              const key = `h\t${a}\t${b}\t${dictKey}`
+              if (seenDict.has(key)) continue
+              seenDict.add(key)
               addEdge(a, b, 'variant', 'hdic', '', `${label}:字同`)
+            }
+          }
+          for (const m of txt.matchAll(PAT_IDS_ZUO)) {
+            const ids = extractLeadingIds(m[2])
+            if (!ids || !isCleanIds(ids)) continue
+            const key = `hi\t${ch}\t${ids}\t${dictKey}`
+            if (seenDict.has(key)) continue
+            seenDict.add(key)
+            addEdge(ch, ids, 'ids-variant', 'hdic', '', `${label}:${m[1]}作`)
+          }
+          if (dictKey === 'krm') {
+            for (const m of txt.matchAll(PAT_KRM_IDS)) {
+              const ids = extractLeadingIds(m[1])
+              if (!ids || !isCleanIds(ids)) continue
+              const key = `hi\t${ch}\t${ids}\tkrm`
+              if (seenDict.has(key)) continue
+              seenDict.add(key)
+              addEdge(ch, ids, 'ids-variant', 'hdic', '', `${label}:${m[2]}`)
             }
           }
         }
       }
+      for (const dictKey of ['kangxi', 'hongwu-zhengyun', 'wuyin-jixun', 'jiyun', 'guangyun', 'shuowen', 'leipian', 'wang3'] as const) {
+        const entries = dd[dictKey]
+        if (!Array.isArray(entries)) continue
+        const label = CL_LABELS[dictKey]
+        for (const item of entries) {
+          if (!Array.isArray(item) || typeof item[1] !== 'string') continue
+          const txt = item[1]
+          if (dictKey !== 'wang3') {
+            for (const m of txt.matchAll(PAT_CL_ZUO)) {
+              const t = m[2]
+              if (t === ch || META_STOP.has(t)) continue
+              const [a, b] = ch < t ? [ch, t] : [t, ch]
+              const key = `c\t${a}\t${b}\t${dictKey}`
+              if (seenDict.has(key)) continue
+              seenDict.add(key)
+              addEdge(a, b, 'variant', 'classical-dicts', '', `${label}:${m[1]}`)
+            }
+          }
+          for (const m of txt.matchAll(PAT_IDS_ZUO)) {
+            const ids = extractLeadingIds(m[2])
+            if (!ids || !isCleanIds(ids)) continue
+            const key = `ci\t${ch}\t${ids}\t${dictKey}`
+            if (seenDict.has(key)) continue
+            seenDict.add(key)
+            addEdge(ch, ids, 'ids-variant', 'classical-dicts', '', `${label}:${m[1]}作`)
+          }
+          if (dictKey === 'shuowen') {
+            for (const m of txt.matchAll(PAT_SW_IDS)) {
+              const ids = extractLeadingIds(m[1])
+              if (!ids || !isCleanIds(ids)) continue
+              const key = `ci\t${ch}\t${ids}\tshuowen`
+              if (seenDict.has(key)) continue
+              seenDict.add(key)
+              addEdge(ch, ids, 'ids-variant', 'classical-dicts', '', '說文解字:小徐本篆文')
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// 7l. Ingest ids-input written <-> canonical IDS pairs (IRG withdrawn glyphs & curated IDS overwrites)
+if (idsGlyphsPath && existsSync(idsGlyphsPath)) {
+  const seenGi = new Set<string>()
+  for (const line of readFileSync(idsGlyphsPath, 'utf8').split(/\r?\n/)) {
+    if (!line || line.startsWith('#')) continue
+    const parts = line.split('\t')
+    if (parts.length < 5) continue
+    const id = parts[0].trim()
+    const written = parts[1].trim()
+    const canonical = parts[4].trim()
+    if (!written || !canonical || written === canonical) continue
+    if (!isCompleteIds(written) || !isCleanIds(written)) continue
+    const canonOk = (isCompleteIds(canonical) && isCleanIds(canonical)) || ([...canonical].length === 1 && /\p{Script=Han}/u.test(canonical) && !isPuaCode(canonical.codePointAt(0) ?? 0))
+    if (!canonOk) continue
+    const [a, b] = written < canonical ? [written, canonical] : [canonical, written]
+    const key = `${a}\t${b}`
+    if (seenGi.has(key)) continue
+    seenGi.add(key)
+    addEdge(a, b, 'ids-variant', 'ids-input', '', id || undefined)
+  }
+}
+if (idsOverwritesPath && existsSync(idsOverwritesPath)) {
+  for (const line of readFileSync(idsOverwritesPath, 'utf8').split(/\r?\n/)) {
+    if (!line || line.startsWith('#')) continue
+    const parts = line.split('\t')
+    if (parts.length < 2) continue
+    const ids = parts[0].trim()
+    const target = parts[1].trim()
+    const note = (parts[2] ?? '').trim()
+    if (!isCompleteIds(ids) || !isCleanIds(ids)) continue
+    if ([...target].length === 1 && /\p{Script=Han}/u.test(target) && !isPuaCode(target.codePointAt(0) ?? 0)) {
+      addEdge(target, ids, 'ids-variant', 'ids-input', '', note || undefined)
     }
   }
 }

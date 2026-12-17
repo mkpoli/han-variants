@@ -28,6 +28,8 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **漢字音典 (`mcpdict`)** (`osfans/MCPDict`) — 異體字與開放漢字統一字表，涵蓋Unicode擴展區A–J
 - **古辭書異體關係 (`hdic`)** (`shikeda/HDIC`) — 宋本玉篇・新撰字鏡・新修玉篇古辭書釋義（古作・俗作・正作・今作・或作・亦作・字同）
 - **臺灣台語常用詞辭典 (`kip-sutian`)** (`sutian.moe.edu.tw`) — 教育部單字異用字對照表（非自動擴展層）
+- **古典字書・韻書釋義 (`classical-dicts`)** — 康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻（含已編碼異體與未編碼構字式）
+- **IDS Input (`ids-input`)** (`mkpoli/ids-input`) — IRG撤回字手寫／規範構字式對應與審訂構字式覆寫
 - **Structural Derivation (`han-variants/derive`)** — Editorial tier generating 1-step component-substituted and layout-alternated 異寫字 IDS from `data/components.tsv` and `data/layouts.tsv`
 
 ## Usage

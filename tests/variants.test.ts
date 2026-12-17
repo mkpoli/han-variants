@@ -212,6 +212,26 @@ describe('han-variants', () => {
     expect(kip?.widens).toBe(false)
   })
 
+  test('includes recovered GlyphWiki suffixed IDS, classical-dicts, and ids-input IDS pairs (v0.7.0)', async () => {
+    // GlyphWiki suffixed IDS name recovered (袁 <-> ⿱土𧘇)
+    const yuan = await store.lookup('袁')
+    const gw = yuan.links.find(l => l.target === '⿱土𧘇')
+    expect(gw?.sources).toContain('glyphwiki')
+    expect(gw?.kind).toBe('ids')
+
+    // Classical dictionaries encoded + arity-parsed IDS (王仁昫切韻: 穽 <-> ⿰穽攴)
+    const jing = await store.lookup('穽')
+    const cl = jing.links.find(l => l.target === '⿰穽攴')
+    expect(cl?.sources).toContain('classical-dicts')
+    expect(cl?.note).toContain('王仁昫切韻')
+
+    // ids-input IRG withdrawn written <-> canonical IDS (⿰桐亍 <-> ⿲木同亍)
+    const tong = await store.lookup('⿰桐亍')
+    const ii = tong.links.find(l => l.target === '⿲木同亍')
+    expect(ii?.sources).toContain('ids-input')
+    expect(ii?.kind).toBe('ids')
+  })
+
   test('derives structural 異寫字 IDS variants from components.tsv and layouts.tsv', () => {
     const comps = parseComponentVariants(readFileSync(join(import.meta.dir, '../data/components.tsv'), 'utf8'))
     const layouts = parseLayoutVariants(readFileSync(join(import.meta.dir, '../data/layouts.tsv'), 'utf8'))
