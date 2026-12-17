@@ -49,6 +49,7 @@ function allArgs(name: string): string[] {
 
 const variantsPath = arg('--variants', '../glyph-atlas/data/vocab/kanji-variants.tsv')
 const familiesPath = arg('--families', '../glyph-atlas/data/vocab/grapheme-families.tsv')
+const graphemesPath = arg('--graphemes', '../glyph-atlas/data/vocab/graphemes.yaml')
 const glyphwikiPath = arg('--glyphwiki', '../han-input/cache/glyphwiki-dump.tar.gz')
 const cbetaPath = arg('--cbeta', '../han-input/cache/cbeta_gaiji-857156a.json')
 const tghbPath = arg('--tghb', '.cache/tghb_variants.txt')
@@ -168,6 +169,25 @@ for (const line of readFileSync(variantsPath, 'utf8').split('\n')) {
   const [a, b, relation, source, detail = ''] = line.split('\t')
   if (!a || !b || !relation || !source || !CORE_KANJI_SOURCES.has(source)) continue
   addEdge(a, b, relation as VariantRelation, source, detail)
+}
+
+// 1b. Ingest curated grapheme families from glyph-atlas/data/vocab/graphemes.yaml
+if (existsSync(graphemesPath)) {
+  const yaml = readFileSync(graphemesPath, 'utf8')
+  let inFamilies = false
+  for (const line of yaml.split('\n')) {
+    if (/^families:\s*$/.test(line)) { inFamilies = true; continue }
+    if (inFamilies && /^\S/.test(line) && !line.startsWith('#')) { inFamilies = false; continue }
+    if (!inFamilies) continue
+    const m = /^\s+(U\+[0-9A-Fa-f]+):\s*\{members:\s*\[([^\]]+)\],\s*relation:\s*([^,}]+)/.exec(line)
+    if (!m) continue
+    const members = m[2].split(',').map(s => s.trim()).filter(s => [...s].length === 1)
+    if (members.length < 2) continue
+    const head = members[0]
+    for (const member of members.slice(1)) {
+      addEdge(head, member, 'equivalent', 'glyph-atlas', '', m[1])
+    }
+  }
 }
 
 // 2. Ingest additional sources from grapheme-families.tsv (tongyong-guifan, mj-kanji)
