@@ -187,7 +187,7 @@ if (existsSync(graphemesPath)) {
     if (members.length < 2) continue
     const head = members[0]
     for (const member of members.slice(1)) {
-      addEdge(head, member, 'equivalent', 'glyph-atlas', '', m[1])
+      addEdge(head, member, 'equivalent', 'glyph-atlas', '')
     }
   }
 }
