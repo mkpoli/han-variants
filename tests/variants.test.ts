@@ -281,5 +281,10 @@ describe('han-variants', () => {
     const cn1977 = bi.links.find(l => l.target === '𢍂' && l.sources.includes('han-simplified'))
     expect(cn1977).toBeDefined()
     expect(cn1977?.simplified).toBe(true)
+
+    const fa = await store.lookup('發')
+    const cn1934 = fa.links.find(l => l.target === '癹' && l.sources.includes('han-simplified'))
+    expect(cn1934).toBeDefined()
+    expect(cn1934?.simplified).toBe(true)
   })
 })

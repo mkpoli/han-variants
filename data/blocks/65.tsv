@@ -1273,8 +1273,8 @@
 文	𫩖	-	>:variant	cjkvi-variants
 文	穩	w	<:specialized-semantic,>:specialized-semantic	unihan
 文	紊	-	=:borrowed	cjkvi-variants
-斈	學	W	=:overlap,>:reduction,=:semantic,<:variant	cbeta,chd,cjkvi-variants,hng-basic-data,mcpdict,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	A01001-002; CB28964; moe:a01001-002; 漢越語研究
 斈	斅	W	<:variant	cjkvi-variants
+斈	學	ws	=:overlap,>:reduction,=:semantic,<:simplified,<:variant	cbeta,chd,cjkvi-variants,han-simplified,hng-basic-data,mcpdict,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	A01001-002; CB28964; moe:a01001-002; cn-1934; 漢越語研究
 斈	学	ws	>:reduction,<:shinjitai,>:simplified,<:variant	cjkvi-variants,mj-shrink-map,xinhua12
 斈	壳	-	<:variant	cjkvi-variants
 斈	𡕕	-	<:reduction	mj-shrink-map
@@ -1828,7 +1828,7 @@
 於	乌	W	>:variant	nyukanseiji	table4_1
 於	㫆	W	>:variant	nyukanseiji	table4_2
 於	𥝨	W	>:variant	chd	疑難字續考
-於	于	ws	=:overlap,=:semantic,>:simplified,<:variant	cjkvi-variants,mcpdict,opencc,unihan,yitizi
+於	于	ws	=:overlap,=:semantic,>:simplified,<:variant	cjkvi-variants,han-simplified,mcpdict,opencc,unihan,yitizi	cn-1934
 施	𩒂	W	<:reduction,>:variant	chd,cjkvi-variants,classical-dicts,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A01761-010; table4_1; 洪武正韻:亦作
 施	𠆹	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01761-001
 施	𠤒	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01761-005
