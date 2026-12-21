@@ -1106,7 +1106,7 @@ if (hanSimplifiedDir && existsSync(join(hanSimplifiedDir, 'entries.tsv'))) {
   const seenHs = new Set<string>()
   for (const b of parseTsv(join(hanSimplifiedDir, 'entry_bases.tsv'))) {
     const entry = entriesById.get(b.entry)
-    if (!entry || entry.kind !== 'character') continue
+    if (!entry || (entry.kind !== 'character' && entry.kind !== 'component')) continue
     const simplifiedForm = resolveForm(formsById.get(entry.form))
     const baseForm = resolveForm(formsById.get(b.form))
     if (!simplifiedForm || !baseForm || simplifiedForm === baseForm) continue

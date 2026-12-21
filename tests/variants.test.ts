@@ -274,4 +274,12 @@ describe('han-variants', () => {
     expect(SOURCES.yitizi.license).toBe('CC0-1.0')
     expect(SOURCES['cjkvi-variants'].license).toBe('PD')
   })
+
+  test('includes han-simplified character and component entries', async () => {
+    const store = createFileStore(join(import.meta.dir, '../data/blocks'))
+    const bi = await store.lookup('鼻')
+    const cn1977 = bi.links.find(l => l.target === '𢍂' && l.sources.includes('han-simplified'))
+    expect(cn1977).toBeDefined()
+    expect(cn1977?.simplified).toBe(true)
+  })
 })

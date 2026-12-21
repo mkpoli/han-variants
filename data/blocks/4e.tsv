@@ -16,6 +16,7 @@
 一	麙	W	>:variant	classical-dicts	康熙字典:亦作
 一	𽀀	W	>:small-seal	unicode-ucd
 一	亦	-	>:variant	cjkvi-variants
+一	灬	ws	<:simplified	han-simplified	cn-1977
 一	蜀	-	>:substitute	kip-sutian	台語異用字
 丁	𠆤	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00002-001
 丁	釘	W	<:substitute,>:variant	chd,cjkvi-variants,doon
@@ -368,7 +369,7 @@
 丠	丘	W	=:equivalent,>:reduction,<:shuowen,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,opencc,wikidata,yitizi	A00015-003; CB20138; moe:a00015-003; table4_1
 丠	坵	W	>:reduction,>:variant	mcpdict,mj-shrink-map
 丠	𾞚	W	>:small-seal	unicode-ucd
-丠	冀	ws	>:simplified	chd	繁簡關係(二簡字)
+丠	冀	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
 丠	邱	-	>:reduction	mj-shrink-map
 両	兩	W	=:equivalent,=:overlap,<:reduction,=:semantic,<:shinjitai,>:shinjitai,<:variant,>:variant	cbeta,chd,cjkvi-variants,glyph-atlas,han-simplified,hng-basic-data,joyokanjihyo,mcpdict,mj-shrink-map,moedict-variants,opencc,unihan,wikidata,yitizi	A00284-001; CB18322; moe:a00284-001; jp-1949
 両	㒳	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_1
@@ -454,11 +455,11 @@
 丫	𣏎	-	>:variant	cjkvi-variants
 丫	梜	-	>:variant	cjkvi-variants
 丫	𬂲	-	>:variant	cjkvi-variants
-丬	爿	W	=:equivalent,>:variant	cjkvi-variants,iwds,mcpdict,wikidata,yitizi
 丬	⺦	W	<:variant,>:variant	glyphwiki,mcpdict
 丬	⿰冫丨	Wi	>:ids-variant	glyphwiki
 丬	⿹丩㇀	Wi	>:ids-variant	glyphwiki
 丬	⿹丩丿	Wi	>:ids-variant	glyphwiki
+丬	爿	ws	=:equivalent,<:simplified,>:variant	cjkvi-variants,han-simplified,iwds,mcpdict,wikidata,yitizi	cn-1977
 中	𠁧	W	<:reduction,>:variant	chd,cjkvi-variants,classical-dicts,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00020-002; 說文解字:古文
 中	𠁩	W	<:reduction,>:variant	chd,cjkvi-variants,classical-dicts,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00020-003; 說文解字:古文
 中	𠁦	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00020-001
@@ -1176,6 +1177,7 @@
 了	潦	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
 了	諒	-	<:substitute	cjkvi-variants,doon
 了	𠄐	-	=:spoofing	unihan
+了	尞	ws	<:simplified	han-simplified	cn-1977
 了	廖	-	>:variant	cjkvi-variants
 了	𢬢	-	>:variant	cjkvi-variants
 了	𥃥	-	>:variant	cjkvi-variants
