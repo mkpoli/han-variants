@@ -230,6 +230,21 @@ describe('han-variants', () => {
     const ii = tong.links.find(l => l.target === '⿲木同亍')
     expect(ii?.sources).toContain('ids-input')
     expect(ii?.kind).toBe('ids')
+
+    // han-simplified scan-checked schemes (1935 鹽->𥂁, 1964 鹽->盐, 1949 國->国, 1977 雕->⿰刁鸟)
+    const yan = await store.lookup('鹽')
+    const yan1935 = yan.links.find(l => l.target === '𥂁')
+    expect(yan1935?.sources).toContain('han-simplified')
+    expect(yan1935?.simplified).toBe(true)
+    expect(yan1935?.widens).toBe(false)
+    expect(yan1935?.note).toContain('cn-1935')
+
+    const diao = await store.lookup('雕')
+    const diao1977 = diao.links.find(l => l.target === '⿰刁鸟')
+    expect(diao1977?.sources).toContain('han-simplified')
+    expect(diao1977?.kind).toBe('ids')
+    expect(diao1977?.note).toContain('cn-1977')
+    expect(SOURCES['han-simplified'].url).toBe('https://hans.glyphatlas.org/')
   })
 
   test('derives structural 異寫字 IDS variants from components.tsv and layouts.tsv', () => {

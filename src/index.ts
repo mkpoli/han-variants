@@ -256,6 +256,13 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'GPL-2.0-or-later',
     attribution: 'mkpoli/ids-input, IRG withdrawn glyph written/canonical IDS correspondences',
   },
+  'han-simplified': {
+    id: 'han-simplified',
+    name: '簡化字源 / Simplified Han Compared（1935・1964・1977・1949）',
+    url: 'https://hans.glyphatlas.org/',
+    license: 'MIT',
+    attribution: 'Glyph Atlas / 簡化字源 (mkpoli/han-simplified), scan-checked simplification schemes',
+  },
 }
 
 /** Relations under which one form may be written for another. */

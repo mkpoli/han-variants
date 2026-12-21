@@ -206,14 +206,15 @@
 㝈	孿	W	>:reduction,<:variant,>:variant	cbeta,chd,cjkvi-variants,classical-dicts,hdic,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A01004-001; CB05865; moe:a01004-001; table4_1; 五音集韻:亦作
 㝈	嬲	-	>:reduction	mj-shrink-map
 㝉	宁	ws	<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,nyukanseiji,wikidata	table4_1
-㝉	宣	ws	>:simplified	chd	繁簡關係(二簡字)
+㝉	宣	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
+㝉	渲	ws	<:simplified	han-simplified	cn-1977
 㝊	守	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A01007-002; table4_1
 㝊	𡧕	W	>:variant	chd	疑難字考釋與研究
 㝊	爻	W	>:variant	chd	疑難字考釋與研究
 㝊	垨	-	>:reduction	mj-shrink-map
 㝋	宁	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
-㝋	寥	ws	>:simplified	chd	繁簡關係(二簡字)
-㝋	寮	ws	>:simplified	chd	繁簡關係(二簡字)
+㝋	寥	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
+㝋	寮	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
 㝌	疚	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 㝌	⿱山乆	Wi	>:ids-variant	glyphwiki
 㝌	𾓭	W	>:small-seal	unicode-ucd
@@ -234,9 +235,9 @@
 㝐	䆟	W	>:variant	chd
 㝐	𰶐	W	>:variant	chd
 㝐	𾓐	W	>:small-seal	unicode-ucd
-㝑	旁	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A01762-005; table4_1
 㝑	房	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A01488-002
 㝑	⿱冖方	Wi	>:ids-variant	glyphwiki
+㝑	旁	ws	>:reduction,<:simplified,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A01762-005; cn-1977; table4_1
 㝒	居	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A01084-002; table4_1
 㝒	𡧣	-	=:non-cognate	cjkvi-variants
 㝓	䆟	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C09302-001

@@ -68,6 +68,7 @@ const dictQDir = arg('--dict-q', '../han-input/cache/dictionary-q')
 const kipSutianPath = arg('--kip-sutian', '../han-input/cache/kun-KipSutianData-20261019-0109.json')
 const idsGlyphsPath = arg('--ids-glyphs', '../ids-input/data/glyph-ids.tsv')
 const idsOverwritesPath = arg('--ids-overwrites', '../ids-input/data/ids-overwrites.tsv')
+const hanSimplifiedDir = arg('--han-simplified', '../han-simplified/data')
 const rccPath = arg('--rcc', '.cache/rcc-export.json')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -1070,6 +1071,51 @@ if (kipSutianPath && existsSync(kipSutianPath)) {
       seenKip.add(key)
       addEdge(a, b, 'substitute', 'kip-sutian', '', '台語異用字')
     }
+  }
+}
+
+// 7m. Ingest han-simplified scan-checked simplification schemes (cn-1935, cn-1964, cn-1977, jp-1949)
+if (hanSimplifiedDir && existsSync(join(hanSimplifiedDir, 'entries.tsv'))) {
+  const parseTsv = (file: string): Record<string, string>[] => {
+    const lines = readFileSync(file, 'utf8').split(/\r?\n/).filter(Boolean)
+    if (lines.length < 2) return []
+    const headers = lines[0].split('\t')
+    return lines.slice(1).map(line => {
+      const cols = line.split('\t')
+      const row: Record<string, string> = {}
+      for (let i = 0; i < headers.length; i++) row[headers[i]] = (cols[i] ?? '').trim()
+      return row
+    })
+  }
+  const resolveForm = (row: Record<string, string> | undefined): string | null => {
+    if (!row) return null
+    if (row.codepoint) {
+      const parts = row.codepoint.split(/\s+/).filter(Boolean)
+      if (parts.length !== 1) return null
+      const m = /^U\+([0-9A-Fa-f]{4,6})$/.exec(parts[0])
+      if (!m) return null
+      const cp = parseInt(m[1], 16)
+      if (isPuaCode(cp)) return null
+      return String.fromCodePoint(cp)
+    }
+    if (row.ids && isCompleteIds(row.ids) && isCleanIds(row.ids)) return row.ids
+    return null
+  }
+  const formsById = new Map(parseTsv(join(hanSimplifiedDir, 'forms.tsv')).map(r => [r.id, r]))
+  const entriesById = new Map(parseTsv(join(hanSimplifiedDir, 'entries.tsv')).map(r => [r.id, r]))
+  const seenHs = new Set<string>()
+  for (const b of parseTsv(join(hanSimplifiedDir, 'entry_bases.tsv'))) {
+    const entry = entriesById.get(b.entry)
+    if (!entry || entry.kind !== 'character') continue
+    const simplifiedForm = resolveForm(formsById.get(entry.form))
+    const baseForm = resolveForm(formsById.get(b.form))
+    if (!simplifiedForm || !baseForm || simplifiedForm === baseForm) continue
+    const scheme = entry.scheme
+    const rel: VariantRelation = scheme.startsWith('jp-') ? 'shinjitai' : 'simplified'
+    const key = `${baseForm}\t${simplifiedForm}\t${scheme}`
+    if (seenHs.has(key)) continue
+    seenHs.add(key)
+    addEdge(baseForm, simplifiedForm, rel, 'han-simplified', '', scheme)
   }
 }
 

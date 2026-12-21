@@ -332,7 +332,7 @@
 㱫	爛	W	>:variant	chd
 㱬	碨	W	<:variant	nyukanseiji	table4_2
 㱭	毈	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	B01968-001; table4_1
-㱮	殨	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,mcpdict,nyukanseiji,opencc,unihan,wikidata,yitizi	table4_1
+㱮	殨	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,nyukanseiji,opencc,unihan,wikidata,yitizi	cn-1964; table4_1
 㱯	磑	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 㱯	⿰歹岂	Wi	>:ids-variant	glyphwiki
 㱯	𧯺	W	>:variant	chd	漢語俗字叢考
@@ -594,8 +594,10 @@
 㲹	氿	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02009-001
 㲹	⿰氵幾	Wi	>:ids-variant	glyphwiki
 㲹	汎	W	>:variant	chd	5200号通達
+㲹	激	ws	<:simplified	han-simplified	cn-1977
 㲺	沱	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
-㲺	漆	ws	>:simplified,>:variant	chd,rcc	R+1A2A; 繁簡關係(二簡字)
+㲺	漆	ws	<:simplified,>:simplified,>:variant	chd,han-simplified,rcc	R+1A2A; cn-1977; 繁簡關係(二簡字)
+㲺	柒	ws	<:simplified	han-simplified	cn-1977
 㲻	溺	W	>:reduction,<:variant,>:variant	cbeta,chd,cjkvi-variants,classical-dicts,hdic,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A02289-003; CB03876; moe:a02289-003; table4_1; 宋本玉篇:今作
 㲻	氼	W	>:variant	chd,cjkvi-variants
 㲻	溺	W	>:variant	chd
@@ -678,9 +680,9 @@
 㳔	濧	ws	<:simplified,>:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,wikidata,yitizi
 㳕	灡	ws	<:simplified,>:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,wikidata,yitizi
 㳕	瀾	ws	<:simplified,<:variant	chd,cjkvi-variants,nyukanseiji	table4_1
+㳕	滥	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
+㳕	澜	ws	<:simplified,>:simplified	chd,han-simplified	cn-1977; 繁簡關係(二簡字)
 㳕	淋	-	>:variant	cjkvi-variants
-㳕	滥	ws	>:simplified	chd	繁簡關係(二簡字)
-㳕	澜	ws	>:simplified	chd	繁簡關係(二簡字)
 㳖	依	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 㳗	汊	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,nyukanseiji,wikidata	table4_1
 㳘	流	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
@@ -698,7 +700,7 @@
 㳟	恭	W	>:reduction,<:variant,>:variant	cbeta,chd,cjkvi-variants,mj-shrink-map,nyukanseiji,wikidata	5200号通達; CB03003; table4_1
 㳟	⿱共水	Wi	>:ids-variant	glyphwiki
 㳟	⿳𠀎八氺	Wi	>:ids-variant	glyphwiki
-㳠	澾	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,mcpdict,nyukanseiji,opencc,unihan,wikidata,yitizi	table4_1
+㳠	澾	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,nyukanseiji,opencc,unihan,wikidata,yitizi	cn-1964; table4_1
 㳡	渦	W	<:variant	nyukanseiji	table4_1
 㳡	濄	ws	<:simplified,>:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,wikidata,yitizi
 㳢	添	W	<:variant	nyukanseiji	table4_2
