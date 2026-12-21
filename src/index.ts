@@ -258,10 +258,10 @@ export const SOURCES: Record<string, SourceMeta> = {
   },
   'han-simplified': {
     id: 'han-simplified',
-    name: '簡化字源 / Simplified Han Compared（1935・1964・1977・1949）',
+    name: '簡化字譜 / Simplified Han Compared（1935・1964・1977・1949）',
     url: 'https://hans.glyphatlas.org/',
     license: 'MIT',
-    attribution: 'Glyph Atlas / 簡化字源 (mkpoli/han-simplified), scan-checked simplification schemes',
+    attribution: 'Glyph Atlas / 簡化字譜 (mkpoli/han-simplified), scan-checked simplification schemes',
   },
 }
 
