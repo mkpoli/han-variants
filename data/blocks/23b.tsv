@@ -113,7 +113,7 @@
 𣭜	毣	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B01981-001; CB03433; CB03433; moe:b01981-001
 𣭜	𣭠	W	>:variant	chd,cjkvi-variants
 𣭜	䓵	-	<:variant	cjkvi-variants
-𣭞	毦	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B01978-001; CB05423; CB05423; moe:b01978-001
+𣭞	毦	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,wikidata	#2912 K-1498; B01978-001; CB05423; CB05423; moe:b01978-001
 𣭟	毨	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B01980-001
 𣭠	毠	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C05956-004
 𣭠	𣭄	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C05973-001
@@ -187,12 +187,12 @@
 𣮒	睫	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02779-007
 𣮒	⿰庚毛	Wi	>:ids-variant	cbeta	CB22402
 𣮒	䀹	W	>:reduction	mj-shrink-map
-𣮓	毱	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C05994-002
+𣮓	毱	W	<:variant	chd,cjkvi-variants,koryo-tripitaka,mcpdict,moedict-variants,wikidata	#2916 K-1257; C05994-002
 𣮓	鞠	W	<:variant	chd,cjkvi-variants
-𣮔	氍	W	<:variant	chd,cjkvi-variants
+𣮔	氍	W	<:variant	chd,cjkvi-variants,koryo-tripitaka	#2930 K-1498
 𣮕	毱	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C05994-001
 𣮕	鞠	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
-𣮖	氂	W	<:variant	wikidata
+𣮖	氂	W	<:variant	koryo-tripitaka,wikidata	#2924 K-0952
 𣮗	氈	W	<:variant	chd,wikidata	漢語俗字叢考
 𣮗	𣮻	W	>:variant	cjkvi-variants
 𣮗	𣮿	W	>:variant	chd	漢語俗字叢考
@@ -224,7 +224,7 @@
 𣮪	毧	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C05968-001
 𣮪	㲨	W	<:variant	chd,cjkvi-variants
 𣮫	毠	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C05956-001
-𣮫	袈	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
+𣮫	袈	W	>:reduction,<:variant	chd,cjkvi-variants,koryo-tripitaka,mj-shrink-map	#5599 K-1063
 𣮫	𣮱	W	>:variant	chd,cjkvi-variants
 𣮫	⿱⿰己殳毛	Wi	>:ids-variant	glyphwiki
 𣮬	𣯜	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C06013-002
@@ -248,7 +248,7 @@
 𣮴	毱	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C05994-004
 𣮴	鞠	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A04518-009
 𣮵	毹	W	<:variant	chd,cjkvi-variants,wikidata
-𣮷	毼	W	<:variant	cbeta,wikidata	CB13461; CB13461; moe:b01987-004_1
+𣮷	毼	W	<:variant	cbeta,koryo-tripitaka,wikidata	#2919 K-0951; CB13461; CB13461; moe:b01987-004_1
 𣮸	𣮬	W	<:variant	chd,cjkvi-variants
 𣮸	𣮯	W	<:variant	cjkvi-variants,iwds
 𣮸	𣯜	W	>:variant	wikidata
@@ -313,6 +313,7 @@
 𣯛	𱚮	W	>:variant	mcpdict
 𣯜	𣮬	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C06013-002
 𣯜	𣮯	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C06013-001
+𣯜	毹	W	<:variant	koryo-tripitaka	#2920
 𣯜	㲣	W	<:variant	wikidata
 𣯜	𣮸	W	<:variant	wikidata
 𣯝	毳	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B01985-001
@@ -368,4 +369,4 @@
 𣯼	𰚤	W	>:variant	chd,wikidata	中華字海
 𣯼	𰚯	W	>:variant	chd,wikidata	大正大藏經
 𣯽	氆	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C06025-001; CB32840; CB32840; moe:c06025-001
-𣯾	毾	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B01989-002; CB02489; CB02489; moe:b01989-002
+𣯾	毾	W	<:variant	cbeta,chd,cjkvi-variants,koryo-tripitaka,mcpdict,moedict-variants,wikidata	#2923 K-0375; B01989-002; CB02489; CB02489; moe:b01989-002

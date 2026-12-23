@@ -287,4 +287,18 @@ describe('han-variants', () => {
     expect(cn1934).toBeDefined()
     expect(cn1934?.simplified).toBe(true)
   })
+
+  test('includes Koryo Tripitaka Variants (koryo-tripitaka) encoded and unencoded IDS entries', async () => {
+    const zhang = await store.lookup('丈')
+    const zhangVar = zhang.links.find(l => l.target === '𠀋' && l.sources.includes('koryo-tripitaka'))
+    expect(zhangVar).toBeDefined()
+    expect(zhangVar?.note).toContain('K-1259')
+    expect(zhangVar?.widens).toBe(true)
+
+    const gai = await store.lookup('丐')
+    const gaiIds = gai.links.find(l => l.target === '⿰正乚' && l.sources.includes('koryo-tripitaka'))
+    expect(gaiIds).toBeDefined()
+    expect(gaiIds?.kind).toBe('ids')
+    expect(SOURCES['koryo-tripitaka'].name).toContain('高麗大藏經異體字典')
+  })
 })

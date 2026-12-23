@@ -263,6 +263,13 @@ export const SOURCES: Record<string, SourceMeta> = {
     license: 'MIT',
     attribution: 'Glyph Atlas / 簡化字譜 (mkpoli/han-simplified), scan-checked simplification schemes',
   },
+  'koryo-tripitaka': {
+    id: 'koryo-tripitaka',
+    name: '《高麗大藏經異體字典》（李圭甲，2000）',
+    url: 'https://kabc.dongguk.edu/',
+    license: 'Reference',
+    attribution: '李圭甲編《高麗大藏經異體字典》（韓國高麗大藏經研究所，2000，ISBN 89-88482-11-5）',
+  },
 }
 
 /** Relations under which one form may be written for another. */
