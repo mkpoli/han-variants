@@ -161,10 +161,11 @@
 𪍍	𱋠	ws	>:simplified,>:variant	chd,mcpdict,unihan,wikidata
 𪍎	𩜭	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C16482-001
 𪍐	𪍛	W	<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C17957-003
-𪍑	麨	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C17920-004
-𪍑	𩚙	W	<:variant	chd,cjkvi-variants
+𪍑	麨	W	>:reduction,<:variant,>:variant	chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,wikidata	#7361 K-1498; C17920-004
+𪍑	𩚙	W	<:variant,>:variant	chd,cjkvi-variants,koryo-tripitaka	#7361 K-1367
 𪍑	𪌕	W	<:variant	chd,cjkvi-variants
 𪍑	⿰麥酋	Wi	>:ids-variant	cbeta	CB04549
+𪍑	𪎊	W	>:variant	koryo-tripitaka	#7361 K-1498
 𪍑	𱋢	ws	>:simplified,>:variant	chd,mcpdict,unihan,wikidata
 𪍑	糗	-	>:reduction	mj-shrink-map
 𪍒	糊	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03068-009
@@ -249,6 +250,10 @@
 𪍾	䵅	W	<:variant	chd,cjkvi-variants,iwds
 𪍾	𾴍	W	>:small-seal	unicode-ucd
 𪍿	䵃	W	=:overlap,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata,yitizi	C17973-001
+𪍿	⿰夌黄	Wi	>:ids-variant	koryo-tripitaka	#7362
+𪍿	⿺夌廣	Wi	>:ids-variant	koryo-tripitaka	#7362 K-1513
+𪍿	⿺麦廣	Wi	>:ids-variant	koryo-tripitaka	#7362
+𪍿	⿺麦黄	Wi	>:ids-variant	koryo-tripitaka	#7362
 𪍿	𮛀	W	>:variant	wikidata
 𪍿	𱋈	ws	>:simplified,>:variant	chd,mcpdict,unihan,wikidata
 𪍿	獷	-	>:reduction	mj-shrink-map
@@ -271,6 +276,7 @@
 𪎈	䴬	ws	<:simplified,<:variant	chd,cjkvi-variants,koryo-tripitaka,mcpdict,opencc,unihan,wikidata,yitizi	#7351 K-1063
 𪎉	麲	ws	<:simplified,<:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,wikidata,yitizi
 𪎊	䴺	W	<:variant	koryo-tripitaka	#7360 K-1257
+𪎊	𪍑	W	<:variant	koryo-tripitaka	#7361 K-1498
 𪎊	麨	ws	<:simplified,<:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,wikidata,yitizi
 𪎋	䴴	ws	<:simplified,<:variant	chd,cjkvi-variants,mcpdict,opencc,unihan,wikidata,yitizi
 𪎌	麳	ws	<:reduction,<:simplified,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,opencc,unihan,wikidata
@@ -413,16 +419,16 @@
 𪏺	秘	W	<:variant	chd	集韻
 𪏺	𥡁	W	<:variant	chd	疑難字考釋與研究
 𪏺	䭱	W	<:variant	chd	集韻
+𪏻	䊀	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,koryo-tripitaka,mcpdict,moedict-variants,wikidata	#7373 K-1498; C18033-001
 𪏻	糊	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03068-003
-𪏻	䊀	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C18033-001
 𪏻	𪍒	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C18033-004
 𪏻	𪏳	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C18033-006
 𪏻	𪏹	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C18033-003
 𪏻	𪐉	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C18033-002
 𪏻	䉿	W	<:variant	chd,cjkvi-variants
 𪏻	𩰯	W	<:variant	chd,cjkvi-variants
+𪏻	𱋟	W	>:variant	koryo-tripitaka,wikidata	#7373 K-0287
 𪏻	⿰⿱禾氺古	Wi	>:ids-variant	glyphwiki
-𪏻	𱋟	W	>:variant	wikidata
 𪏻	黏	W	<:variant	koryo-tripitaka	#7374 K-1501
 𪏻	𾐿	W	>:small-seal	unicode-ucd
 𪏼	𪏾	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C18034-001
