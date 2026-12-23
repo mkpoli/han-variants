@@ -69,6 +69,7 @@ const kipSutianPath = arg('--kip-sutian', '../han-input/cache/kun-KipSutianData-
 const idsGlyphsPath = arg('--ids-glyphs', '../ids-input/data/glyph-ids.tsv')
 const idsOverwritesPath = arg('--ids-overwrites', '../ids-input/data/ids-overwrites.tsv')
 const hanSimplifiedDir = arg('--han-simplified', '../han-simplified/data')
+const koryoTripitakaPath = arg('--koryo-tripitaka', 'data/koryo-tripitaka-variants.tsv')
 const rccPath = arg('--rcc', '.cache/rcc-export.json')
 const cursivePath = arg('--cursive', '../cursive-glyphs/catalogue.yaml')
 const moePuaPath = arg('--moe-pua', '../han-input/data/moe-pua.json')
@@ -1116,6 +1117,24 @@ if (hanSimplifiedDir && existsSync(join(hanSimplifiedDir, 'entries.tsv'))) {
     if (seenHs.has(key)) continue
     seenHs.add(key)
     addEdge(baseForm, simplifiedForm, rel, 'han-simplified', '', scheme)
+  }
+}
+
+// 7n. Ingest Koryo Tripitaka Variants (《高麗大藏經異體字典》, 李圭甲 2000)
+if (koryoTripitakaPath && existsSync(koryoTripitakaPath)) {
+  const seenKt = new Set<string>()
+  const lines = readFileSync(koryoTripitakaPath, 'utf8').split(/\r?\n/)
+  for (let i = 1; i < lines.length; i++) {
+    const line = lines[i]
+    if (!line || line.startsWith('#')) continue
+    const [orthodox, variant, kind, hwNum, citation] = line.split('\t')
+    if (!orthodox || !variant || orthodox === variant) continue
+    const rel: VariantRelation = kind === 'char' ? 'variant' : 'ids-variant'
+    const key = `${orthodox}\t${variant}`
+    if (seenKt.has(key)) continue
+    seenKt.add(key)
+    const note = [hwNum ? `#${hwNum}` : '', citation || ''].filter(Boolean).join(' ')
+    addEdge(orthodox, variant, rel, 'koryo-tripitaka', '', note || undefined)
   }
 }
 

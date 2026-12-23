@@ -31,6 +31,7 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **古典字書・韻書釋義 (`classical-dicts`)** — 康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻（含已編碼異體與未編碼構字式）
 - **IDS Input (`ids-input`)** (`mkpoli/ids-input`) — IRG撤回字手寫／規範構字式對應與審訂構字式覆寫
 - **簡化字譜 (`han-simplified`)** (`hans.glyphatlas.org`, `mkpoli/han-simplified`) — 原書校對漢字簡化方案（1934 手頭字第一期字彙、1935 第一批簡體字表、1964 簡化字總表、1977 第二次漢字簡化方案草案、1949 日本當用漢字字體表，含未編碼構字式）（MIT）
+- **高麗大藏經異體字典 (`koryo-tripitaka`)** — 李圭甲編《高麗大藏經異體字典》（高麗大藏經研究所，2000），收錄高麗大藏經刻板異體字與未編碼構字式及經號典據
 - **Structural Derivation (`han-variants/derive`)** — Editorial tier generating 1-step component-substituted and layout-alternated 異寫字 IDS from `data/components.tsv` and `data/layouts.tsv`
 
 ## Usage
