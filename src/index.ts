@@ -211,8 +211,8 @@ export const SOURCES: Record<string, SourceMeta> = {
     id: 'chd',
     name: 'Computer Hanzi Dictionary (疑難字考釋與研究・漢語俗字叢考・大正大藏經・龍龕手鏡研究・可洪音義研究等)',
     url: 'https://github.com/mkpoli/han-variants',
-    license: 'factual-mapping',
-    attribution: 'Computer Hanzi Dictionary compilation (楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海等)',
+    license: 'unknown',
+    attribution: 'Computer Hanzi Dictionary (电脑汉字字典.csv), compiler, origin and terms unknown; its tags name 楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海等',
   },
   xinhua12: {
     id: 'xinhua12',

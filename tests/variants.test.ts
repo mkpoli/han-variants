@@ -273,6 +273,7 @@ describe('han-variants', () => {
     expect(layouts.length).toBeGreaterThan(50)
     expect(SOURCES.yitizi.license).toBe('CC0-1.0')
     expect(SOURCES['cjkvi-variants'].license).toBe('PD')
+    expect(SOURCES.chd.license).toBe('unknown')
   })
 
   test('includes han-simplified character and component entries', async () => {

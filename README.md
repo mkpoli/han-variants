@@ -23,7 +23,7 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **MOE PUA** (`happyhakka.moe.edu.tw/crechar`) — Ministry of Education PUA-to-Unicode character mappings
 - **MOE 異體字字典** (`kcwu/moedict-variants`) — Taiwan Ministry of Education *Dictionary of Chinese Character Variants* A/B/C tables (incl. Extension B–G code points)
 - **IRG IWDS** (`yi-bai/iwds`) — ISO/IEC JTC1/SC2/WG2/IRG disunified character pairs
-- **Computer Hanzi Dictionary (`chd`)** — Scholarly monograph compilation (楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海、康熙字典、集韻、韓國人名、二簡字等)
+- **Computer Hanzi Dictionary (`chd`)** — compiler, origin and terms unknown; its tags name 楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海、康熙字典、集韻、韓國人名、二簡字等
 - **《新華字典》第12版 (`xinhua12`)** — 繁簡與異體字對照表（非自動擴展層）
 - **漢字音典 (`mcpdict`)** (`osfans/MCPDict`) — 異體字與開放漢字統一字表，涵蓋Unicode擴展區A–J
 - **古辭書異體關係 (`hdic`)** (`shikeda/HDIC`) — 宋本玉篇・新撰字鏡・新修玉篇古辭書釋義（古作・俗作・正作・今作・或作・亦作・字同）
