@@ -708,6 +708,10 @@ const CHD_MONOGRAPH_NOTES = new Set([
   '5200号通達',
 ])
 
+// What `chd` itself says of each pair. A block row holds a pair's relations and sources together and does not say
+// which source gave which relation, so `data/claims/chd.tsv` keeps these apart.
+const chdClaims = new Map<string, { a: string; b: string; relation: VariantRelation; dirs: Set<string>; notes: Set<string> }>()
+
 if (chdPath && existsSync(chdPath)) {
   const seenChd = new Set<string>()
   for (const rawLine of readFileSync(chdPath, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/)) {
@@ -736,6 +740,15 @@ if (chdPath && existsSync(chdPath)) {
     if (!isSimplified && !isShinjitai && !isZ && !isVariant) continue
 
     const rel: VariantRelation = isSimplified ? 'simplified' : isShinjitai ? 'shinjitai' : isZ ? 'z' : 'variant'
+    const note = types.filter(t => CHD_MONOGRAPH_NOTES.has(t) || t.startsWith('繁簡關係(二簡字')).slice(0, 3).join('; ')
+    const [first, second] = word < target ? [word, target] : [target, word]
+    const claimKey = `${first}\t${second}\t${rel}`
+    let claim = chdClaims.get(claimKey)
+    if (!claim) chdClaims.set(claimKey, claim = { a: first, b: second, relation: rel, dirs: new Set(), notes: new Set() })
+    const older = rel !== 'simplified' || isSimpFwd === isSimpRev ? '' : isSimpFwd ? word : target
+    claim.dirs.add(older === '' ? '=' : older === first ? '>' : '<')
+    if (note) claim.notes.add(note)
+
     let a = word
     let b = target
     if (rel === 'simplified') {
@@ -750,7 +763,6 @@ if (chdPath && existsSync(chdPath)) {
     const key = `${a}\t${b}\t${rel}`
     if (seenChd.has(key)) continue
     seenChd.add(key)
-    const note = types.filter(t => CHD_MONOGRAPH_NOTES.has(t) || t.startsWith('繁簡關係(二簡字')).slice(0, 3).join('; ')
     addEdge(a, b, rel, 'chd', '', note || undefined)
   }
 }
@@ -1203,6 +1215,19 @@ for (const [form, targets] of graph) {
 
 for (const [block, rows] of charBlocks) writeFileSync(join(blocksDir, `${block}.tsv`), formatVariantBlock(rows))
 for (const [bucket, rows] of idsBlocks) writeFileSync(join(idsDir, `${bucket}.tsv`), formatVariantBlock(rows))
+
+if (chdClaims.size) {
+  const claimsDir = join(ROOT, 'data', 'claims')
+  mkdirSync(claimsDir, { recursive: true })
+  const chdClaimRows = [...chdClaims.values()]
+    .map(({ a, b, relation, dirs, notes }) => {
+      // One row of `chd` may give the direction and the row of the other character none; two that disagree give none.
+      const dir = dirs.has('>') === dirs.has('<') ? '=' : dirs.has('>') ? '>' : '<'
+      return [...(dir === '<' ? [b, a, '>'] : [a, b, dir]), relation, [...new Set([...notes].flatMap(n => n.split('; ')))].sort().join('; ')].join('\t')
+    })
+    .sort()
+  writeFileSync(join(claimsDir, 'chd.tsv'), ['a\tb\tdir\trelation\tnote', ...chdClaimRows].join('\n') + '\n')
+}
 
 writeFileSync(join(ROOT, 'data', 'cursive.tsv'), cursiveRows.join('\n') + '\n')
 if (existsSync(componentsPath)) copyFileSync(componentsPath, join(ROOT, 'data', 'components.tsv'))
