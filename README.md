@@ -23,12 +23,12 @@ Attributed CJK variant character (異體字 / 異寫字) graph, component/layout
 - **MOE PUA** (`happyhakka.moe.edu.tw/crechar`) — Ministry of Education PUA-to-Unicode character mappings
 - **MOE 異體字字典** (`kcwu/moedict-variants`) — Taiwan Ministry of Education *Dictionary of Chinese Character Variants* A/B/C tables (incl. Extension B–G code points)
 - **IRG IWDS** (`yi-bai/iwds`) — ISO/IEC JTC1/SC2/WG2/IRG disunified character pairs
-- **Computer Hanzi Dictionary (`chd`)** — Scholarly monograph compilation (楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海、康熙字典、集韻、韓國人名、二簡字等)
+- **Computer Hanzi Dictionary (`chd`)** — compiler, origin and terms unknown; its tags name 楊寶忠《疑難字考釋與研究》《疑難字續考》、張涌泉《漢語俗字叢考》、韓小荊《可洪音義研究》、大正大藏經、龍龕手鏡研究、字典考正、中華字海、康熙字典、集韻、韓國人名、二簡字等
 - **《新華字典》第12版 (`xinhua12`)** — 繁簡與異體字對照表（非自動擴展層）
-- **漢字音典 (`mcpdict`)** (`osfans/MCPDict`) — 異體字與開放漢字統一字表，涵蓋Unicode擴展區A–J
+- **漢字音典 (`mcpdict`)** (`osfans/MCPDict`) — 異體字與開放漢字統一字表，涵蓋Unicode擴展區A–J（倉庫為MIT許可；部分異體關係出自韻典網）
 - **古辭書異體關係 (`hdic`)** (`shikeda/HDIC`) — 宋本玉篇・新撰字鏡・新修玉篇古辭書釋義（古作・俗作・正作・今作・或作・亦作・字同）
 - **臺灣台語常用詞辭典 (`kip-sutian`)** (`sutian.moe.edu.tw`) — 教育部單字異用字對照表（非自動擴展層）
-- **古典字書・韻書釋義 (`classical-dicts`)** — 康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻（含已編碼異體與未編碼構字式）
+- **古典字書・韻書釋義 (`classical-dicts`)** — 康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻（含已編碼異體與未編碼構字式）。文本出自漢籍リポジトリ（CC BY-SA 4.0）、青雀古籍（CC BY-SA 4.0）、nk2028 tshet-uinh-data（CC0）
 - **IDS Input (`ids-input`)** (`mkpoli/ids-input`) — IRG撤回字手寫／規範構字式對應與審訂構字式覆寫
 - **簡化字譜 (`han-simplified`)** (`hans.glyphatlas.org`, `mkpoli/han-simplified`) — 原書校對漢字簡化方案（1934 手頭字第一期字彙、1935 第一批簡體字表、1964 簡化字總表、1977 第二次漢字簡化方案草案、1949 日本當用漢字字體表，含未編碼構字式）（MIT）
 - **高麗大藏經異體字典 (`koryo-tripitaka`)** — 李圭甲編《高麗大藏經異體字典》（高麗大藏經研究所，2000），收錄高麗大藏經刻板異體字與未編碼構字式及經號典據
@@ -59,3 +59,7 @@ bun run build:data
 bun test
 bun run check
 ```
+
+## Licence
+
+The code is under the MIT License. The tables in `data` keep the terms of the source each row names: rows from `classical-dicts`, `hdic`, `cbeta`, `rcc`, `hng-basic-data` and `glyph-atlas`, for example, are under CC BY-SA 4.0 and need its credit. [`LICENSE-DATA.md`](LICENSE-DATA.md) lists the terms and credit of every source.
