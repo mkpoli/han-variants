@@ -649,8 +649,9 @@ if (equivalentsPath && existsSync(equivalentsPath)) {
     if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
     const [a, b, relation, source] = line.split('\t')
     if (!a || !b || a === b || [...a].length !== 1 || [...b].length !== 1) continue
+    // An equivalents row runs from the 旧字 to the 親字・正字, as an edge runs from the older form to the 新字体.
     if (source === 'mj-main-table') addEdge(a, b, 'variant', 'mj-kanji', '', relation || 'itaiji')
-    else if (source === 'mj-shrink-map' && relation === 'shinji-kyuji') addEdge(b, a, 'shinjitai', 'mj-shrink-map', '')
+    else if (source === 'mj-shrink-map' && relation === 'shinji-kyuji') addEdge(a, b, 'shinjitai', 'mj-shrink-map', '')
   }
 }
 
