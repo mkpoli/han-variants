@@ -52,6 +52,12 @@ const webStore = createVariantStore(async block => {
 })
 ```
 
+## Which source says what
+
+A block row holds the relations and the sources of a pair together. `data/claims/<source>.tsv` holds what one source
+itself says, as `a`, `b`, `dir`, `relation` and `note`. `dir` is `>` where the source gives `a` as the older or fuller
+form, and `=` where it gives no direction. It exists for `chd`.
+
 ## Build & test
 
 ```sh

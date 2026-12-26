@@ -45,6 +45,18 @@ describe('han-variants', () => {
     expect(res.widened).not.toContain('菽')
   })
 
+  test('keeps what chd itself says of a pair apart from what the other sources say', async () => {
+    const [head, ...rows] = (await Bun.file(new URL('../data/claims/chd.tsv', import.meta.url)).text()).trimEnd().split('\n')
+    expect(head).toBe('a\tb\tdir\trelation\tnote')
+    expect(rows).toContain('詰\t誥\t=\tvariant\t5200号通達')
+    expect(rows).toContain('國\t国\t>\tsimplified\t韓國人名')
+    expect(rows).toContain('㐮\t襄\t=\tshinjitai\t')
+    for (const row of rows.filter((_, i) => i % 500 === 0)) {
+      const [from, to] = row.split('\t')
+      expect((await store.lookup(from)).links.find(l => l.target === to)?.sources).toContain('chd')
+    }
+  })
+
   test('bidirectional lookup and 2-hop expansion from 𠦑 reaches 叔 and sibling variants', async () => {
     const direct = await store.lookup('𠦑')
     expect(direct.widened).toContain('叔')
