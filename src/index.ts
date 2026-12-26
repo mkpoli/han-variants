@@ -225,8 +225,8 @@ export const SOURCES: Record<string, SourceMeta> = {
     id: 'mcpdict',
     name: '漢字音典 (MCPDict) 異體字與統一字表',
     url: 'https://github.com/osfans/MCPDict',
-    license: 'factual-mapping',
-    attribution: '漢字音典 (MCPDict, osfans/MCPDict), 異體字與開放漢字統一字表',
+    license: 'MIT',
+    attribution: '漢字音典 (MCPDict, osfans/MCPDict; Yun Wang (Maigo)), 異體字與開放漢字統一字表; 部分異體關係出自韻典網 (BYVoid/ytenx)',
   },
   hdic: {
     id: 'hdic',
@@ -245,9 +245,9 @@ export const SOURCES: Record<string, SourceMeta> = {
   'classical-dicts': {
     id: 'classical-dicts',
     name: '古典字書・韻書釋義（康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻）',
-    url: 'https://github.com/mkpoli/han-variants',
-    license: 'PD',
-    attribution: '古典字書・韻書釋義（康熙字典・洪武正韻・五音集韻・集韻・廣韻・說文解字・類篇・王仁昫切韻）',
+    url: 'https://github.com/kanripo',
+    license: 'CC-BY-SA-4.0',
+    attribution: '漢籍リポジトリ Kanseki Repository (Christian Wittern) 《集韻》《類篇》《五音集韻》《洪武正韻》《御定康熙字典》文淵閣四庫全書本, CC BY-SA 4.0; 青雀古籍 (YingdaZhao) 《說文解字》, CC BY-SA 4.0; nk2028 tshet-uinh-data 《廣韻》《王仁昫切韻》, CC0 1.0',
   },
   'ids-input': {
     id: 'ids-input',
