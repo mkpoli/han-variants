@@ -59,3 +59,7 @@ bun run build:data
 bun test
 bun run check
 ```
+
+## Licence
+
+The code is under the MIT License. The tables in `data` keep the terms of the source each row names: rows from `classical-dicts`, `hdic`, `cbeta`, `rcc`, `hng-basic-data` and `glyph-atlas`, for example, are under CC BY-SA 4.0 and need its credit. [`LICENSE-DATA.md`](LICENSE-DATA.md) lists the terms and credit of every source.

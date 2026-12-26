@@ -276,6 +276,8 @@ describe('han-variants', () => {
     expect(SOURCES.chd.license).toBe('unknown')
     expect(SOURCES['classical-dicts'].license).toBe('CC-BY-SA-4.0')
     expect(SOURCES.mcpdict.license).toBe('MIT')
+    const terms = readFileSync(new URL('../LICENSE-DATA.md', import.meta.url), 'utf8')
+    for (const s of Object.values(SOURCES)) expect(terms).toContain(`| \`${s.id}\` | ${s.license} | ${s.attribution}`)
   })
 
   test('includes han-simplified character and component entries', async () => {
