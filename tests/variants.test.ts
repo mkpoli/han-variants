@@ -273,6 +273,11 @@ describe('han-variants', () => {
     expect(layouts.length).toBeGreaterThan(50)
     expect(SOURCES.yitizi.license).toBe('CC0-1.0')
     expect(SOURCES['cjkvi-variants'].license).toBe('PD')
+    expect(SOURCES.chd.license).toBe('unknown')
+    expect(SOURCES['classical-dicts'].license).toBe('CC-BY-SA-4.0')
+    expect(SOURCES.mcpdict.license).toBe('MIT')
+    const terms = readFileSync(new URL('../LICENSE-DATA.md', import.meta.url), 'utf8')
+    for (const s of Object.values(SOURCES)) expect(terms).toContain(`| \`${s.id}\` | ${s.license} | ${s.attribution}`)
   })
 
   test('includes han-simplified character and component entries', async () => {
