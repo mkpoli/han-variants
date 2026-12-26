@@ -1216,15 +1216,18 @@ for (const [form, targets] of graph) {
 for (const [block, rows] of charBlocks) writeFileSync(join(blocksDir, `${block}.tsv`), formatVariantBlock(rows))
 for (const [bucket, rows] of idsBlocks) writeFileSync(join(idsDir, `${bucket}.tsv`), formatVariantBlock(rows))
 
-const claimsDir = join(ROOT, 'data', 'claims')
-mkdirSync(claimsDir, { recursive: true })
-const chdClaimRows = [...chdClaims.values()]
-  .map(({ a, b, relation, dirs, notes }) => {
-    const dir = dirs.size === 1 ? [...dirs][0] : '='
-    return [...(dir === '<' ? [b, a, '>'] : [a, b, dir]), relation, [...new Set([...notes].flatMap(n => n.split('; ')))].sort().join('; ')].join('\t')
-  })
-  .sort()
-writeFileSync(join(claimsDir, 'chd.tsv'), ['a\tb\tdir\trelation\tnote', ...chdClaimRows].join('\n') + '\n')
+if (chdClaims.size) {
+  const claimsDir = join(ROOT, 'data', 'claims')
+  mkdirSync(claimsDir, { recursive: true })
+  const chdClaimRows = [...chdClaims.values()]
+    .map(({ a, b, relation, dirs, notes }) => {
+      // One row of `chd` may give the direction and the row of the other character none; two that disagree give none.
+      const dir = dirs.has('>') === dirs.has('<') ? '=' : dirs.has('>') ? '>' : '<'
+      return [...(dir === '<' ? [b, a, '>'] : [a, b, dir]), relation, [...new Set([...notes].flatMap(n => n.split('; ')))].sort().join('; ')].join('\t')
+    })
+    .sort()
+  writeFileSync(join(claimsDir, 'chd.tsv'), ['a\tb\tdir\trelation\tnote', ...chdClaimRows].join('\n') + '\n')
+}
 
 writeFileSync(join(ROOT, 'data', 'cursive.tsv'), cursiveRows.join('\n') + '\n')
 if (existsSync(componentsPath)) copyFileSync(componentsPath, join(ROOT, 'data', 'components.tsv'))

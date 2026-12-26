@@ -52,8 +52,12 @@ describe('han-variants', () => {
     expect(rows).toContain('國\t国\t>\tsimplified\t韓國人名')
     expect(rows).toContain('㐮\t襄\t=\tshinjitai\t')
     for (const row of rows.filter((_, i) => i % 500 === 0)) {
-      const [from, to] = row.split('\t')
-      expect((await store.lookup(from)).links.find(l => l.target === to)?.sources).toContain('chd')
+      const [from, to, dir, relation] = row.split('\t')
+      const link = (await store.lookup(from)).links.find(l => l.target === to)!
+      expect(link.sources).toContain('chd')
+      const stated = link.relations.filter(r => r.relation === relation)
+      expect(stated.length).toBeGreaterThan(0)
+      if (dir === '>') expect(stated.map(r => r.dir)).toContain('>')
     }
   })
 
