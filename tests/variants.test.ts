@@ -45,6 +45,15 @@ describe('han-variants', () => {
     expect(res.widened).not.toContain('菽')
   })
 
+  test('runs 新字体 links from the older form to the 新字体, as the registers and the 常用漢字表 give them', async () => {
+    const dirs = async (from: string, to: string) =>
+      (await store.lookup(from)).links.find(l => l.target === to)!.relations.filter(r => r.relation === 'shinjitai').map(r => r.dir)
+    for (const [older, newer] of [...'誥詰 嶋島 逑述 抂狂 碚培 皀香 乘乗 亂乱 亞亜 乕虎'.split(' ')]) {
+      expect([older + newer, await dirs(older, newer)]).toEqual([older + newer, ['>']])
+      expect([newer + older, await dirs(newer, older)]).toEqual([newer + older, ['<']])
+    }
+  })
+
   test('bidirectional lookup and 2-hop expansion from 𠦑 reaches 叔 and sibling variants', async () => {
     const direct = await store.lookup('𠦑')
     expect(direct.widened).toContain('叔')
