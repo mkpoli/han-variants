@@ -74,6 +74,14 @@ describe('han-variants', () => {
     }
   })
 
+  test('keeps the source of a disputed pair and widens only where no dictionary is quoted against it', async () => {
+    for (const [pair, widens] of [['做作', true], ['桌卓', true], ['昜易', false], ['剌刺', false], ['鉃鉄', false]] as const) {
+      const [a, b] = [...pair]
+      const link = await relationsOf(a, b)
+      expect([pair, link.widens, link.relations.some(r => r.relation === 'variant')]).toEqual([pair, widens, true])
+    }
+  })
+
   test('bidirectional lookup and 2-hop expansion from 𠦑 reaches 叔 and sibling variants', async () => {
     const direct = await store.lookup('𠦑')
     expect(direct.widened).toContain('叔')

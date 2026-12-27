@@ -60,6 +60,7 @@ const moedictPath = arg('--moedict', '.cache/moedict-variants.txt')
 const iwdsPath = arg('--iwds', '../han-input/cache/iwds.xml')
 const equivalentsPath = arg('--equivalents', '../glyph-atlas/data/vocab/kanji-equivalents.tsv')
 const yixiePath = arg('--yixie', '../glyph-atlas/data/vocab/kanji-yixie.tsv')
+const disputedPath = arg('--disputed', '../glyph-atlas/data/vocab/register-disputed.tsv')
 const chdPath = arg('--chd', '../han-input/cache/variant-tables/computer-hanzi-dictionary.csv')
 const xinhua12Path = arg('--xinhua12', '../han-input/cache/variant-tables/xinhua12-with-variants.txt')
 const mcpdictDbPath = arg('--mcpdict-db', '../han-input/cache/mcpdict/x/assets/databases/mcpdict.db')
@@ -1150,6 +1151,17 @@ if (yixiePath && existsSync(yixiePath)) {
     const [a, b] = line.split('\t')
     if (!graph.get(a)?.has(b)) throw new Error(`異寫字 pair no source states: ${a} ${b}`)
     addEdge(a, b, 'yixie', 'glyph-atlas', '')
+  }
+}
+
+// 7p. Ingest glyph-atlas register-disputed.tsv: a dictionary tells the pair apart (昜 易), so nothing widens across it
+if (disputedPath && existsSync(disputedPath)) {
+  for (const line of readFileSync(disputedPath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
+    const [a, b, against] = line.split('\t')
+    if (!against) continue
+    addEdge(a, b, 'non-cognate', 'glyph-atlas', '', against)
+    for (const [from, to] of [[a, b], [b, a]]) graph.get(from)!.get(to)!.apart = true
   }
 }
 
