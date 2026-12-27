@@ -4,7 +4,11 @@
 export type VariantRelation =
   | 'equivalent'
   | 'variant'
+  /** 異寫字: one character with the same components in other places or drawn otherwise (嶋 島); inferred from their IDS. */
+  | 'yixie'
   | 'reduction'
+  /** Filed together only by the 戸籍統一文字 親字・正字 (誥 詰): no source calls them variants, so neither is written for the other. */
+  | 'register'
   | 'z'
   | 'compatibility'
   | 'shinjitai'
@@ -37,9 +41,9 @@ export type VariantLink = {
   target: string
   /** Whether the target is a standard encoded character, an IDS sequence, or a PUA/cursive code point. */
   kind: VariantKind
-  /** Whether one form may be written for the other (excludes borrowed/substitute/non-cognate/spoofing and fallback MJ reductions). */
+  /** Whether one form may be written for the other (excludes register/borrowed/substitute/non-cognate/spoofing and fallback MJ reductions). */
   written: boolean
-  /** Whether search/gallery should auto-widen across this pair (written, not simplified/specialized-semantic, and not kept apart by simplified). */
+  /** Whether search/gallery should auto-widen across this pair (written, not simplified/specialized-semantic, and not kept apart by a simplified or register relation). */
   widens: boolean
   /** Whether any source marks this pair as simplified (kept apart from auto-widening by default). */
   simplified: boolean
@@ -299,13 +303,14 @@ export const NOT_WIDENED: ReadonlySet<VariantRelation> = new Set([
 ])
 
 /** Relations that keep a pair apart from auto-widening even when another source calls it a plain variant. */
-export const KEPT_APART: ReadonlySet<VariantRelation> = new Set(['simplified'])
+export const KEPT_APART: ReadonlySet<VariantRelation> = new Set(['simplified', 'register'])
 
 /** MJ縮退マップ claim kinds that represent actual 正字 / JIS包摂 variant relations (excluding fallback 類推). */
 export const REDUCTION_KINDS = ['親字・正字', '誤字俗字・正字', '正字・俗字等', 'JIS包摂規準・UCS統合規則'] as const
 
 const SYMMETRIC_RELATIONS: ReadonlySet<VariantRelation> = new Set([
   'equivalent',
+  'yixie',
   'overlap',
   'semantic',
   'z',
@@ -322,6 +327,7 @@ export function isSymmetricRelation(relation: VariantRelation): boolean {
 export const RELATION_RANK: Record<VariantRelation, number> = {
   equivalent: 0,
   variant: 1,
+  yixie: 1,
   z: 2,
   compatibility: 3,
   reduction: 4,
@@ -338,8 +344,9 @@ export const RELATION_RANK: Record<VariantRelation, number> = {
   'specialized-semantic': 14,
   borrowed: 15,
   substitute: 16,
-  spoofing: 17,
-  'non-cognate': 18,
+  register: 17,
+  spoofing: 18,
+  'non-cognate': 19,
 }
 
 export function isPuaChar(text: string): boolean {

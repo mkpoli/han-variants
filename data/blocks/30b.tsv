@@ -80,7 +80,7 @@
 𰭅	⿰缶康	Wi	>:ids-variant	glyphwiki
 𰭅	𮉳	-	<:variant	wikidata
 𰭆	罐	W	<:variant	wikidata
-𰭇	罍	W	<:variant	wikidata
+𰭇	罍	W	<:variant,=:yixie	glyph-atlas,wikidata
 𰭈	𥄎	W	<:variant	wikidata
 𰭉	冕	W	<:variant	wikidata
 𰭊	𦋺	W	<:variant	chd	大正大藏經
@@ -151,18 +151,18 @@
 𰭾	肊	W	<:variant	chd	大正大藏經
 𰭾	臆	W	<:variant	wikidata
 𰭿	有	W	<:variant	chd,wikidata
-𰮀	䏌	W	<:variant	chd,wikidata	大正大藏經
+𰮀	䏌	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
 𰮀	⿱八⿴囗仌	Wi	>:ids-variant	glyphwiki
-𰮂	肋	W	<:variant	chd,mcpdict,wikidata	大正大藏經
+𰮂	肋	W	<:variant,=:yixie	chd,glyph-atlas,mcpdict,wikidata	大正大藏經
 𰮂	肋	W	>:variant	chd	大正大藏經
+𰮄	肙	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
 𰮄	𠱮	W	<:variant	wikidata
-𰮄	肙	W	<:variant	chd	大正大藏經
 𰮅	膷	ws	<:simplified,<:variant	chd,mcpdict,unihan,wikidata
-𰮆	𦘺	W	<:variant	chd	大正大藏經
+𰮆	𦘺	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
 𰮆	肥	W	<:variant	wikidata
 𰮇	膴	ws	<:simplified,<:variant	chd,mcpdict,unihan,wikidata
-𰮈	肺	W	<:variant	chd,wikidata	大正大藏經
-𰮉	肧	W	<:variant	chd	大正大藏經
+𰮈	肺	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
+𰮉	肧	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
 𰮉	胚	W	<:variant	wikidata
 𰮋	胇	W	<:variant	wikidata
 𰮌	胸	W	<:variant	wikidata
@@ -171,24 +171,24 @@
 𰮎	胷	W	<:variant	chd	大正大藏經
 𰮎	胸	W	<:variant	wikidata
 𰮎	𦛄	W	<:variant	chd	大正大藏經
-𰮏	股	W	<:variant	cbeta,chd,wikidata	CB10677; CB10677; moe:a03302-013_1; 大正大藏經
+𰮏	股	W	<:variant,=:yixie	cbeta,chd,glyph-atlas,wikidata	CB10677; CB10677; moe:a03302-013_1; 大正大藏經
 𰮏	肢	W	<:variant	chd	大正大藏經
 𰮐	䏙	W	<:variant	wikidata
-𰮑	育	W	<:variant	chd,wikidata	大正大藏經
+𰮑	育	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
 𰮑	⿳云𭕄𠕎	Wi	>:ids-variant	glyphwiki	u30b91-itaiji-001
 𰮑	育	W	<:variant	chd	大正大藏經
 𰮒	⿰月巨	Wi	>:ids-variant	glyphwiki
 𰮒	昧	W	<:variant	wikidata
 𰮒	𬂍	w	<:specialized-semantic,>:specialized-semantic	wikidata
 𰮓	膩	W	<:variant	wikidata
-𰮔	背	W	<:variant	cbeta,chd,wikidata	CB08251; CB08251; moe:a03313-005; 大正大藏經
+𰮔	背	W	<:variant,=:yixie	cbeta,chd,glyph-atlas,wikidata	CB08251; CB08251; moe:a03313-005; 大正大藏經
 𰮗	怨	W	<:variant	wikidata
-𰮘	䏣	W	<:variant	chd	大正大藏經
+𰮘	䏣	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
 𰮘	蛆	W	<:variant	wikidata
 𰮙	䐢	ws	<:simplified,<:variant	chd,mcpdict,unihan,wikidata
 𰮚	𬲚	W	<:variant	mcpdict,wikidata
-𰮛	胜	W	<:variant	chd,wikidata	大正大藏經
-𰮜	胎	W	<:variant	chd,wikidata	大正大藏經
+𰮛	胜	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
+𰮜	胎	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
 𰮝	膮	ws	<:simplified,<:variant	chd,mcpdict,unihan,wikidata
 𰮞	胯	W	<:variant	chd,wikidata	大正大藏經
 𰮟	胯	W	<:variant	cbeta,chd,wikidata	CB09559; CB09559; moe:b03646-002; 大正大藏經
@@ -199,9 +199,9 @@
 𰮠	𦛱	W	<:variant	chd	大正大藏經
 𰮠	𧮫	W	<:variant	chd	大正大藏經
 𰮡	肧	-	<:variant	wikidata
-𰮢	胷	W	<:variant	chd	大正大藏經
-𰮢	胸	W	<:variant	wikidata
-𰮣	脃	W	<:variant	chd	大正大藏經
+𰮢	胷	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
+𰮢	胸	W	<:variant,=:yixie	glyph-atlas,wikidata
+𰮣	脃	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
 𰮣	脃	W	<:variant	chd	大正大藏經
 𰮣	脆	W	<:variant	wikidata
 𰮤	朕	W	<:variant	cbeta,wikidata	CB12142; CB12142; moe:a01846-010
@@ -229,7 +229,7 @@
 𰮸	𣎚	-	<:variant	wikidata
 𰮹	𦝤	-	<:variant	wikidata
 𰮺	𦠾	W	<:variant	wikidata
-𰮻	腴	W	<:variant	chd,wikidata	大正大藏經
+𰮻	腴	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
 𰮼	膍	W	<:variant	wikidata
 𰮽	𬂭	-	<:variant	wikidata
 𰮾	瘦	W	<:variant	wikidata
@@ -274,11 +274,11 @@
 𰯡	膊	W	<:variant	wikidata
 𰯢	⿱脱吝	Wi	>:ids-variant	glyphwiki
 𰯢	𬾂	-	<:variant	wikidata
-𰯣	臏	W	<:variant	chd,wikidata	大正大藏經
+𰯣	臏	W	<:variant,=:yixie	chd,glyph-atlas,wikidata	大正大藏經
 𰯣	𬛜	W	<:variant	chd	大正大藏經
 𰯤	𦢨	W	<:shinjitai,<:variant	chd,wikidata
 𰯥	膁	-	<:variant	wikidata
-𰯦	臗	W	<:variant	chd	大正大藏經
+𰯦	臗	W	<:variant,=:yixie	chd,glyph-atlas	大正大藏經
 𰯦	髖	W	<:variant	wikidata
 𰯧	臁	W	<:variant	wikidata
 𰯨	懷	W	<:variant	wikidata

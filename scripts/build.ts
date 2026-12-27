@@ -59,6 +59,8 @@ const doonPath = arg('--doon', '.cache/doon.txt')
 const moedictPath = arg('--moedict', '.cache/moedict-variants.txt')
 const iwdsPath = arg('--iwds', '../han-input/cache/iwds.xml')
 const equivalentsPath = arg('--equivalents', '../glyph-atlas/data/vocab/kanji-equivalents.tsv')
+const yixiePath = arg('--yixie', '../glyph-atlas/data/vocab/kanji-yixie.tsv')
+const disputedPath = arg('--disputed', '../glyph-atlas/data/vocab/register-disputed.tsv')
 const chdPath = arg('--chd', '../han-input/cache/variant-tables/computer-hanzi-dictionary.csv')
 const xinhua12Path = arg('--xinhua12', '../han-input/cache/variant-tables/xinhua12-with-variants.txt')
 const mcpdictDbPath = arg('--mcpdict-db', '../han-input/cache/mcpdict/x/assets/databases/mcpdict.db')
@@ -105,6 +107,7 @@ type PairAgg = {
   written: boolean
   rawWidens: boolean
   simplified: boolean
+  apart: boolean
   relations: Map<string, DirectedRelation>
   sources: Set<string>
   notes: Set<string>
@@ -133,12 +136,13 @@ function addDirected(
   if (!targets) graph.set(from, targets = new Map())
   let agg = targets.get(to)
   if (!agg) {
-    agg = { written: false, rawWidens: false, simplified: false, relations: new Map(), sources: new Set(), notes: new Set() }
+    agg = { written: false, rawWidens: false, simplified: false, apart: false, relations: new Map(), sources: new Set(), notes: new Set() }
     targets.set(to, agg)
   }
   if (written) agg.written = true
   if (widens) agg.rawWidens = true
-  if (KEPT_APART.has(relation)) agg.simplified = true
+  if (KEPT_APART.has(relation)) agg.apart = true
+  if (relation === 'simplified') agg.simplified = true
   agg.relations.set(`${dir}:${relation}`, { dir, relation })
   agg.sources.add(source)
   if (note && agg.notes.size < 4) agg.notes.add(note)
@@ -649,7 +653,8 @@ if (equivalentsPath && existsSync(equivalentsPath)) {
     if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
     const [a, b, relation, source] = line.split('\t')
     if (!a || !b || a === b || [...a].length !== 1 || [...b].length !== 1) continue
-    // An equivalents row runs from the 旧字 to the 親字・正字, as an edge runs from the older form to the 新字体.
+    // A register row runs from a character to its 親字・正字, the head it is filed under. Only `shinji-kyuji` rows
+    // are 旧字体 and 新字体; the others keep the relation step 1 reads, `reduction` (嶋 島) or `register` (誥 詰).
     if (source === 'mj-main-table') addEdge(a, b, 'variant', 'mj-kanji', '', relation || 'itaiji')
     else if (source === 'mj-shrink-map' && relation === 'shinji-kyuji') addEdge(a, b, 'shinjitai', 'mj-shrink-map', '')
   }
@@ -1139,6 +1144,27 @@ if (koryoTripitakaPath && existsSync(koryoTripitakaPath)) {
   }
 }
 
+// 7o. Ingest glyph-atlas kanji-yixie.tsv: the kind of pairs other sources state, so a pair they lack is an error
+if (yixiePath && existsSync(yixiePath)) {
+  for (const line of readFileSync(yixiePath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
+    const [a, b] = line.split('\t')
+    if (!graph.get(a)?.has(b)) throw new Error(`異寫字 pair no source states: ${a} ${b}`)
+    addEdge(a, b, 'yixie', 'glyph-atlas', '')
+  }
+}
+
+// 7p. Ingest glyph-atlas register-disputed.tsv: a dictionary tells the pair apart (昜 易), so nothing widens across it
+if (disputedPath && existsSync(disputedPath)) {
+  for (const line of readFileSync(disputedPath, 'utf8').split('\n')) {
+    if (!line || line.startsWith('#') || line.startsWith('a\t')) continue
+    const [a, b, against] = line.split('\t')
+    if (!against) continue
+    addEdge(a, b, 'non-cognate', 'glyph-atlas', '', against)
+    for (const [from, to] of [[a, b], [b, a]]) graph.get(from)!.get(to)!.apart = true
+  }
+}
+
 // 8. Optional extra IDS / curated variant TSVs (a \t b \t relation \t source \t note)
 for (const extra of extraPaths) {
   if (!existsSync(extra)) continue
@@ -1168,7 +1194,7 @@ let widenedPairs = 0
 for (const [form, targets] of graph) {
   const links: VariantLink[] = []
   for (const [target, agg] of targets) {
-    const widens = agg.rawWidens && !agg.simplified
+    const widens = agg.rawWidens && !agg.apart
     if (widens) widenedPairs++
     totalPairs++
     const note = agg.notes.size ? [...agg.notes].sort().join('; ') : undefined

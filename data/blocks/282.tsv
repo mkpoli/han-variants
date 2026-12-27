@@ -39,7 +39,7 @@
 𨈕	邪	W	<:variant	cbeta,chd	CB30691; 疑難字續考
 𨈕	耶	W	<:variant	chd	字典考正; 疑難字續考
 𨈙	肢	W	<:variant	chd,cjkvi-variants,koryo-tripitaka	#4792
-𨈙	𨈡	W	>:variant	cjkvi-variants,iwds
+𨈙	𨈡	W	>:variant,=:yixie	cjkvi-variants,glyph-atlas,iwds
 𨈚	𨉉	W	=:overlap,=:semantic,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,unihan,wikidata,yitizi	C14136-001
 𨈚	𨉊	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14136-002
 𨈚	𨉮	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14136-003
@@ -59,7 +59,7 @@
 𨈠	躭	W	<:variant	chd,cjkvi-variants
 𨈠	胆	W	>:reduction	mj-shrink-map
 𨈡	射	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01060-003; CB10999; CB10999; moe:a01060-003
-𨈡	𨈙	W	<:variant	cjkvi-variants,iwds
+𨈡	𨈙	W	<:variant,=:yixie	cjkvi-variants,glyph-atlas,iwds
 𨈡	䠶	W	<:variant	chd,cjkvi-variants
 𨈡	⿰身殳	Wi	>:ids-variant	glyphwiki
 𨈢	躿	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14160-001
@@ -147,8 +147,8 @@
 𨉦	体	W	>:reduction	mj-shrink-map
 𨉦	躰	-	>:reduction	mj-shrink-map
 𨉦	軆	-	>:reduction	mj-shrink-map
+𨉫	匔	W	<:variant,=:yixie	glyph-atlas,mcpdict
 𨉫	匑	W	<:variant	wikidata
-𨉫	匔	W	<:variant	mcpdict
 𨉬	聤	W	<:variant	chd,wikidata	漢語俗字叢考
 𨉭	眉	W	<:variant	chd	漢語俗字叢考
 𨉮	𨈚	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14136-003
@@ -246,7 +246,7 @@
 𨊲	⿰車巳	Wi	>:ids-variant	cbeta	CB24402
 𨊴	陳	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A04423-001
 𨊴	敷	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A01738-012
-𨊴	軙	W	<:variant	cjkvi-variants,iwds
+𨊴	軙	W	<:variant,=:yixie	cjkvi-variants,glyph-atlas,iwds
 𨊴	⿰车攵	Wi	>:ids-variant	glyphwiki
 𨊵	軥	W	<:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B05000-001; CB34449; CB34449; moe:b05000-001
 𨊵	𲅁	ws	>:simplified,>:variant	chd,mcpdict,unihan
@@ -273,7 +273,7 @@
 𨊿	較	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A04072-002
 𨋀	⿰车丑	Wi	>:ids-variant	glyphwiki
 𨋀	輮	W	<:variant	chd	漢語俗字叢考
-𨋁	𨋚	W	>:variant	cjkvi-variants,iwds
+𨋁	𨋚	W	>:variant,=:yixie	cjkvi-variants,glyph-atlas,iwds
 𨋁	輾	W	<:variant	cbeta,wikidata	CB08818; CB08818; moe:a04091-007
 𨋁	𬨃	ws	>:simplified,>:variant	chd,cjkvi-variants,mcpdict,unihan,wikidata
 𨋁	濡	-	>:reduction	mj-shrink-map
@@ -291,7 +291,7 @@
 𨋏	軫	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B05005-002; CB07276; CB07276; moe:b05005-002
 𨋑	䡗	W	<:variant	chd,cjkvi-variants
 𨋒	軬	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B05007-001
-𨋓	硨	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C08750-001
+𨋓	硨	W	>:reduction,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,wikidata	C08750-001
 𨋔	䡰	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14292-001
 𨋔	軖	W	<:variant	chd	疑難字續考
 𨋕	𨌞	W	>:variant	chd,cjkvi-variants,mcpdict
@@ -308,8 +308,8 @@
 𨋙	軸	W	<:variant	koryo-tripitaka	#6125 K-1498
 𨋙	𨌿	W	>:variant	chd	疑難字考釋與研究
 𨋚	輾	W	<:variant,>:variant	chd,cjkvi-variants,koryo-tripitaka,mcpdict,moedict-variants,wikidata	#6129 K-1498; A04091-001
+𨋚	𨋁	W	<:variant,=:yixie	cjkvi-variants,glyph-atlas,iwds
 𨋚	軟	W	<:variant	chd,cjkvi-variants
-𨋚	𨋁	W	<:variant	cjkvi-variants,iwds
 𨋚	⿰車⿸皮叉	Wi	>:ids-variant	glyphwiki
 𨋚	⿰車𡰫	Wi	>:ids-variant	glyphwiki
 𨋚	碾	W	<:variant	classical-dicts	廣韻:或作
@@ -343,7 +343,7 @@
 𨋪	𥫓	W	<:variant	wikidata
 𨋪	𥫕	W	<:variant	wikidata
 𨋫	佻	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00144-002
-𨋬	䡕	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C14213-001
+𨋬	䡕	W	<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,moedict-variants,wikidata	C14213-001
 𨋬	𨌤	W	>:variant	chd,cjkvi-variants
 𨋬	𨌱	W	>:variant	chd,cjkvi-variants
 𨋬	𿫊	W	>:small-seal	unicode-ucd
@@ -377,7 +377,7 @@
 𨋼	𨌝	W	>:variant	chd	疑難字續考
 𨋽	羊	W	<:variant	chd	漢語俗字叢考
 𨋽	𮊪	W	>:variant	wikidata
-𨋾	𫅨	W	>:variant	chd	疑難字續考
+𨋾	𫅨	W	>:variant,=:yixie	chd,glyph-atlas	疑難字續考
 𨋾	翬	W	<:variant	chd	疑難字續考
 𨋾	輣	W	<:variant	chd	疑難字續考
 𨋿	𨌅	W	>:variant	chd,cjkvi-variants,wikidata
