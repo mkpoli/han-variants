@@ -102,10 +102,10 @@
 塚	塜	W	<:variant	chd
 塚	冢	ws	>:simplified	chd	韓國人名
 塚	𠣥	-	<:reduction	mj-shrink-map
-﨑	崎	W	>:reduction,=:semantic,<:variant	cbeta,chd,cjkvi-variants,iwds,mcpdict,mj-shrink-map,unihan	CB32358; moe:a01124-001
+﨑	崎	W	>:reduction,=:semantic,<:variant,=:yixie	cbeta,chd,cjkvi-variants,glyph-atlas,iwds,mcpdict,mj-shrink-map,unihan	CB32358; moe:a01124-001
+﨑	㟢	W	=:semantic,<:variant,=:yixie	cjkvi-variants,glyph-atlas,mcpdict,unihan
+﨑	嵜	W	=:semantic,<:variant,=:yixie	cjkvi-variants,glyph-atlas,mcpdict,unihan
 﨑	埼	W	=:semantic,<:variant	cjkvi-variants,mcpdict,unihan
-﨑	㟢	W	=:semantic,<:variant	cjkvi-variants,mcpdict,unihan
-﨑	嵜	W	=:semantic,<:variant	cjkvi-variants,mcpdict,unihan
 﨑	碕	W	=:semantic,<:variant	cjkvi-variants,mcpdict,unihan
 﨑	𥔎	W	=:semantic,<:variant,>:variant	cjkvi-variants,mcpdict,unihan
 﨑	陭	W	=:semantic,<:variant	mcpdict,unihan
@@ -193,7 +193,7 @@
 羽	𦏲	W	<:variant,>:variant	chd,cjkvi-variants
 羽	𡱐	W	<:variant	chd
 羽	䨒	W	<:variant	chd
-﨟	臈	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
+﨟	臈	W	>:reduction,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mj-shrink-map
 﨟	臘	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
 﨟	䔽	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 﨟	䔾	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
@@ -213,7 +213,7 @@
 諸	諸	W	>:variant	chd
 諸	诸	ws	>:simplified,>:variant	chd,nyukanseiji	table4_1
 﨣	赳	W	>:reduction,<:variant	cbeta,chd,mj-shrink-map,nyukanseiji	5200号通達; CB33981; moe:a03991-003; table4_1
-﨣	𧺯	W	=:z	chd,cjkvi-variants
+﨣	𧺯	W	=:yixie,=:z	chd,cjkvi-variants,glyph-atlas
 﨤	返	W	>:reduction,<:variant	cjkvi-variants,mj-shrink-map
 﨤	𬩔	W	>:variant	wikidata
 逸	逸	W	>:compatibility,<:variant	glyphwiki,mcpdict,unicode-ucd
@@ -463,8 +463,8 @@
 祝	𩚶	W	<:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map
 祝	拀	W	<:variant	chd
 祝	祩	W	<:variant	chd
-祝	祱	W	<:reduction	mj-shrink-map
 祝	𥞏	W	<:variant	chd
+祝	祱	-	<:register	mj-shrink-map
 禍	禍	W	>:compatibility,<:reduction,>:shinjitai,<:variant	chd,cjkvi-variants,joyokanjihyo,mcpdict,mj-shrink-map,unicode-ucd,unihan
 禍	旤	W	<:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 禍	𣨱	W	<:reduction,<:variant,>:variant	chd,cjkvi-variants,mj-shrink-map

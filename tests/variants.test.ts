@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import {
   formatVariantBlock,
   parseVariantBlock,
+  RELATION_RANK,
   SOURCES,
   variantBlock,
   variantKindOf,
@@ -57,28 +58,41 @@ describe('han-variants', () => {
   const relationsOf = async (from: string, to: string) =>
     (await store.lookup(from)).links.find(l => l.target === to)!
 
-  test('calls one character with its components in other places 異寫字, never 新字体', async () => {
-    for (const [a, b] of [...'嶋島 嶌島 峯峰 羣群 畧略 曻昇'.split(' ')]) {
-      for (const link of [await relationsOf(a, b), await relationsOf(b, a)]) {
+  test('calls one character with its components in other places 異寫字', async () => {
+    const both = async (pair: string) => {
+      const [a, b] = [...pair]
+      return [await relationsOf(a, b), await relationsOf(b, a)]
+    }
+    for (const pair of '嶋島 嶌島 曻昇'.split(' ')) {
+      for (const link of await both(pair)) {
         const relations = link.relations.map(r => r.relation)
-        expect([a + b, relations.includes('yixie'), relations.includes('shinjitai')]).toEqual([a + b, true, false])
-        expect(link.widens).toBe(true)
+        expect([pair, relations.includes('yixie'), relations.includes('shinjitai'), link.widens]).toEqual([pair, true, false, true])
       }
     }
+    // OpenCC, CJKVI and the mainland tables call these 新字体 or simplified themselves; 異寫字 ranks first, and nothing widens.
+    for (const pair of '峯峰 羣群 畧略'.split(' ')) {
+      for (const link of await both(pair)) {
+        const relations = link.relations.map(r => r.relation)
+        expect([pair, relations.includes('yixie'), link.widens]).toEqual([pair, true, false])
+      }
+    }
+    expect(RELATION_RANK.yixie).toBeLessThan(RELATION_RANK.shinjitai)
   })
 
   test('joins no pair that only the family register files together', async () => {
-    for (const [a, b] of [...'誥詰 逑述 抂狂 碚培 皀香'.split(' ')]) {
+    for (const [a, b] of [...'誥詰 逑述 抂狂 碚培'.split(' ')]) {
       const link = await relationsOf(a, b)
       expect([a + b, link.relations.some(r => r.relation === 'register'), link.widens]).toEqual([a + b, true, false])
     }
   })
 
-  test('keeps the source of a disputed pair and widens only where no dictionary is quoted against it', async () => {
-    for (const [pair, widens] of [['做作', true], ['桌卓', true], ['昜易', false], ['剌刺', false], ['鉃鉄', false]] as const) {
+  test('keeps a disputed pair related and widens only where no dictionary is quoted against it', async () => {
+    const pairs = [['做作', true], ['桌卓', true], ['昜易', false], ['剌刺', false], ['鉃鉄', false], ['甪角', false], ['槑某', false], ['皀香', false], ['赿越', false]] as const
+    for (const [pair, widens] of pairs) {
       const [a, b] = [...pair]
       const link = await relationsOf(a, b)
-      expect([pair, link.widens, link.relations.some(r => r.relation === 'variant')]).toEqual([pair, widens, true])
+      expect([pair, link.widens, link.relations.some(r => r.relation === 'non-cognate')]).toEqual([pair, widens, !widens])
+      expect([pair, link.sources.includes('mj-shrink-map')]).toEqual([pair, true])
     }
   })
 

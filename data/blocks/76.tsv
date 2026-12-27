@@ -90,7 +90,7 @@
 瘓	𤹹	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02696-003
 瘓	𤻨	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02696-004
 瘓		Wp	>:pua	nyukanseiji	table4_1:U+F570
-瘓	痪	ws	>:simplified,<:variant,>:variant	chd,cjkvi-variants,iwds,mcpdict,nyukanseiji,opencc,unihan,wikidata,yitizi	table4_1
+瘓	痪	ws	>:simplified,<:variant,>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,iwds,mcpdict,nyukanseiji,opencc,unihan,wikidata,yitizi	table4_1
 瘔	苦	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A03448-020; table4_1
 瘔	苦	W	>:variant	chd
 瘕	疨	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,classical-dicts,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	B02781-001; table4_1; 康熙字典:或作
@@ -103,8 +103,8 @@
 瘖	𾕦	W	>:small-seal	unicode-ucd
 瘖	喑	ws	=:borrowed,>:simplified,<:variant	chd,cjkvi-variants,tongyong-guifan,xinhua12
 瘖	闇	-	=:borrowed	cjkvi-variants
+瘗	𱱜	W	>:variant,=:yixie	glyph-atlas,mcpdict
 瘗	殪	W	<:variant	nyukanseiji	table4_1
-瘗	𱱜	W	>:variant	mcpdict
 瘗	瘞	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,nyukanseiji,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	cn-1964; table4_1
 瘘		Wp	>:pua	nyukanseiji	table4_1:U+F772
 瘘	瘻	ws	>:reduction,<:simplified,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,mj-shrink-map,opencc,tongyong-guifan,unihan,wikidata,xinhua12	cn-1964
@@ -129,7 +129,7 @@
 瘜	鷹	W	>:variant	classical-dicts	康熙字典:俗作
 瘜	𾕹	W	>:small-seal	unicode-ucd
 瘜	息	-	=:borrowed	cjkvi-variants
-瘝	𤸄	W	>:variant	cbeta,chd,cjkvi-variants,iwds,mcpdict,moedict-variants,wikidata	B02787-001; CB34313; CB34313; moe:b02787-001
+瘝	𤸄	W	>:variant,=:yixie	cbeta,chd,cjkvi-variants,glyph-atlas,iwds,mcpdict,moedict-variants,wikidata	B02787-001; CB34313; CB34313; moe:b02787-001
 瘝	癏	W	>:variant	cbeta,chd,cjkvi-variants,mcpdict,moedict-variants,nyukanseiji,wikidata	B02787-002; CB17427; moe:b02787-002; table4_1
 瘝	瘝	W	<:compatibility,>:variant	glyphwiki,mcpdict,unicode-ucd
 瘝	矜	W	>:variant	chd,cjkvi-variants
@@ -291,9 +291,9 @@
 瘭	𰤉	-	>:variant	wikidata
 瘮	傪	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 瘮	瘳	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
+瘮	𤹮	W	>:variant,=:yixie	cjkvi-variants,glyph-atlas
 瘮	𤺑	W	>:variant	chd,cjkvi-variants
 瘮	㾕	W	<:variant	wikidata
-瘮	𤹮	W	>:variant	cjkvi-variants
 瘮	瘆	ws	>:simplified,<:variant	chd,cjkvi-variants,han-simplified,mcpdict,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	cn-1964
 瘯	族	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map,nyukanseiji	table4_1
 瘰	𤻳	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	C08001-003
@@ -433,7 +433,7 @@
 癊	𤶊	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C07995-003
 癊	𤸌	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C07995-002
 癊	𦝴	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C07995-006
-癊	𭼭	W	>:variant	koryo-tripitaka,wikidata	#3819 K-0126
+癊	𭼭	W	>:variant,=:yixie	glyph-atlas,koryo-tripitaka,wikidata	#3819 K-0126
 癊	⿸疒阴	Wi	>:ids-variant	glyphwiki
 癊	喑	W	<:variant	classical-dicts	五音集韻:亦作
 癊	𭲪	W	>:variant	koryo-tripitaka	#3819
@@ -572,8 +572,8 @@
 癦	瀍	W	<:variant	nyukanseiji	table4_2
 癦	𬏼	W	>:variant	mcpdict
 癧	㿛	W	<:reduction,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	C08076-001; table4_1
+癧	𭼰	W	<:reduction,>:variant,=:yixie	glyph-atlas,mj-kanji,mj-shrink-map	itaiji
 癧	𤻤	W	>:variant	chd,cjkvi-variants
-癧	𭼰	W	<:reduction,>:variant	mj-kanji,mj-shrink-map	itaiji
 癧	⿸疒⿱秝心	Wi	>:ids-variant	rcc	R+14A4
 癧	⿸疒厯	Wi	>:ids-variant	glyphwiki
 癧	疬	ws	<:simplified,>:simplified,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,nyukanseiji,opencc,rcc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	R+1A70; cn-1964; table4_1
@@ -827,7 +827,6 @@
 皀	皂	W	<:reduction,>:variant	iwds,mj-kanji,mj-shrink-map,nyukanseiji	itaiji; table4_1
 皀	貌	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,wikidata
 皀	𤼿	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,wikidata
-皀	香	W	>:reduction,>:shinjitai,>:variant	chd,cjkvi-variants,mj-shrink-map
 皀	冟	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 皀	𠧢	W	>:variant	cjkvi-variants,iwds
 皀	㫐	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
@@ -836,6 +835,7 @@
 皀	𣅖	W	<:reduction	mj-shrink-map
 皀		Wp	>:pua	nyukanseiji	table4_2:U+F8E2
 皀	𽺏	W	>:small-seal	unicode-ucd
+皀	香	w	=:non-cognate,>:reduction,>:variant	chd,cjkvi-variants,glyph-atlas,mj-shrink-map	說文解字 卷5下 皀部, of 皀: 穀之馨香也…或說皀一粒也 | 正字通 午集中 白部, of 皀: 㿝字之譌
 皀	𫈇	-	<:reduction	mj-shrink-map
 皁	𣅖	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02816-002
 皁	草	W	=:borrowed,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A03469-008
@@ -864,7 +864,7 @@
 皃	𤽓	W	>:variant	chd	漢語俗字叢考
 皃	藐	W	>:variant	classical-dicts	五音集韻:古文
 皃	𾢤	W	>:small-seal	unicode-ucd
-皃	貌	ws	=:equivalent,>:reduction,=:semantic,>:shinjitai,<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,classical-dicts,glyph-atlas,han-simplified,hng-basic-data,mcpdict,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	A03925-003; cn-1977; 洪武正韻:亦作; 繁簡關係(二簡字)
+皃	貌	ws	=:equivalent,>:reduction,=:semantic,<:simplified,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,classical-dicts,glyph-atlas,han-simplified,hng-basic-data,mcpdict,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	A03925-003; cn-1977; 洪武正韻:亦作; 繁簡關係(二簡字)
 皃	㹸	-	<:reduction	mj-shrink-map
 皃	𧳒	-	<:reduction	mj-shrink-map
 皃	𧳖	-	<:reduction	mj-shrink-map
@@ -940,7 +940,7 @@
 皇	𤌗	-	<:reduction	mj-shrink-map
 皇	遑	-	=:borrowed	cjkvi-variants
 皈	歸	W	=:overlap,>:reduction,<:variant	chd,cjkvi-variants,hng-basic-data,mcpdict,mj-shrink-map,yitizi
-皈	帰	W	>:reduction,>:shinjitai,<:variant	cjkvi-variants,mcpdict,mj-shrink-map
+皈	帰	W	>:reduction,<:variant	cjkvi-variants,mcpdict,mj-shrink-map
 皈	𦤇	W	>:variant	cbeta,wikidata	CB24238; CB24238; moe:a02727-001
 皈		Wp	>:pua	nyukanseiji	table4_1:U+F6FC
 皈	𢅦	-	<:reduction	mj-shrink-map
@@ -952,7 +952,7 @@
 皈	䢜	-	<:reduction	mj-shrink-map
 皈	𨓼	-	<:reduction	mj-shrink-map
 皉	玼	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,hdic,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	B02613-002; table4_1; 宋本玉篇:或作; 新修玉篇:或作
-皉	𤽤	W	>:variant	wikidata
+皉	𤽤	W	>:variant,=:yixie	glyph-atlas,wikidata
 皊	𤾨	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02817-001
 皊	𤾻	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02817-002
 皊	𤿅	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02817-003
@@ -998,7 +998,7 @@
 皋	高	-	=:borrowed	cjkvi-variants
 皌	𤽜	W	>:variant,=:z	mcpdict,unihan,wikidata
 皍	即	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00452-002
-皍	卽	W	>:reduction,<:variant	chd,cjkvi-variants,mj-shrink-map
+皍	卽	W	>:reduction,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mj-shrink-map
 皍	即	W	>:variant	chd
 皍	卽	W	>:variant	chd
 皎	𡙎	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,rcc,wikidata	A02728-001; R+1086
@@ -1036,10 +1036,10 @@
 皓	晧	W	=:overlap,<:reduction,>:shuowen,<:variant,>:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,opencc,wikidata,yitizi	A02730-001; CB00152; moe:a02730-001
 皓	顥	W	=:overlap,=:semantic,>:variant	classical-dicts,mcpdict,unihan,yitizi	洪武正韻:或作
 皓	𡚌	W	<:specialized-semantic,>:specialized-semantic,>:variant	moedict-variants,wikidata	A02730-005
+皓	𬐊	W	>:variant,=:yixie	glyph-atlas,wikidata
 皓	皝	W	=:semantic,>:variant	mcpdict,unihan
 皓	⿰白𠮷	Wi	>:ids-variant	glyphwiki
 皓	㬶	W	>:variant	moedict-variants	A02730-004
-皓	𬐊	W	>:variant	wikidata
 皓	皜	ws	<:simplified,<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,tongyong-guifan,wikidata,xinhua12	A02730-003-1
 皓	暠	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,tongyong-guifan,xinhua12
 皓	昊	-	=:borrowed	cjkvi-variants
@@ -1101,7 +1101,7 @@
 皠	膗	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 皠	⿰日崔	Wi	>:ids-variant	glyphwiki
 皡	皞	W	=:overlap,>:reduction,=:semantic,<:variant	cbeta,chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,unihan,wikidata,yitizi	#3863; B02824-004; CB05445; moe:b02824-004
-皡	皥	W	=:overlap,<:reduction,=:semantic,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,unihan,yitizi
+皡	皥	W	=:overlap,<:reduction,=:semantic,>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,unihan,yitizi
 皡	暭	W	<:variant	cjkvi-variants
 皡	暤	-	<:reduction	mj-shrink-map
 皢	曉	W	<:variant	chd,cjkvi-variants
@@ -1123,7 +1123,7 @@
 皤	𩑻	W	>:variant	chd	漢語俗字叢考
 皤	𾙜	W	>:small-seal	unicode-ucd
 皥	皞	W	=:overlap,>:reduction,=:semantic,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,unihan,wikidata,yitizi	CB21971; moe:b02824-005
-皥	皡	W	=:overlap,>:reduction,=:semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,unihan,yitizi
+皥	皡	W	=:overlap,>:reduction,=:semantic,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,unihan,yitizi
 皥	暤	W	<:variant	cjkvi-variants
 皥	暭	W	<:variant	cjkvi-variants
 皥	曍	W	>:variant	nyukanseiji	table4_2
@@ -1139,7 +1139,7 @@
 皦	𣎣	-	<:reduction	mj-shrink-map
 皧	⿰白爱	Wi	>:ids-variant	glyphwiki
 皧	𦡝	W	>:variant	wikidata
-皨	星	W	>:reduction,>:shinjitai,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01792-007
+皨	星	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A01792-007
 皨	⿱皛十	Wi	>:ids-variant	glyphwiki	toki-01061830
 皨	𠻖	-	<:reduction	mj-shrink-map
 皨	曐	-	<:reduction	mj-shrink-map
@@ -1188,8 +1188,8 @@
 皮	𽤁	W	>:small-seal	unicode-ucd
 皮	彼	-	=:borrowed	cjkvi-variants
 皯	䵟	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,classical-dicts,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	#3868 K-1498; B02830-003; table4_1; 康熙字典:或作
+皯	𤿊	W	<:reduction,>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02830-001
 皯	𩈅	W	<:reduction,>:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02830-002; CB03059; CB03059; moe:b02830-002
-皯	𤿊	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02830-001
 皯	㓟	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 皯	㿪	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 皯	⿰靣干	Wi	>:ids-variant	koryo-tripitaka	#3868 K-0801
@@ -1202,7 +1202,7 @@
 皰	𦫥	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A02733-004
 皰	𨣙	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A02733-016
 皰	𤿔	W	>:variant	chd,cjkvi-variants,wikidata
-皰	𰤡	W	>:variant	koryo-tripitaka,wikidata	#3869 K-1498
+皰	𰤡	W	>:variant,=:yixie	glyph-atlas,koryo-tripitaka,wikidata	#3869 K-1498
 皰	胞	W	=:borrowed,>:variant	cjkvi-variants,classical-dicts	康熙字典:或作
 皰	⿰⿱丆冋包	Wi	>:ids-variant	cbeta	CB09119
 皰	⿰面𮎛	Wi	>:ids-variant	koryo-tripitaka	#3869 K-0117
@@ -1227,7 +1227,7 @@
 皲	皸	ws	<:simplified,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,nyukanseiji,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	cn-1964; table4_1
 皳	毬	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	B01982-002; table4_1
 皴	𦫝	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02734-002-1
-皴	𭽫	W	>:variant	cbeta,koryo-tripitaka,wikidata	#3871 K-1033; CB01899; CB01899; moe:a02734-001
+皴	𭽫	W	>:variant,=:yixie	cbeta,glyph-atlas,koryo-tripitaka,wikidata	#3871 K-1033; CB01899; CB01899; moe:a02734-001
 皴	㕙	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 皴	㿰	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
 皴	⿰⿱匆匆夋	Wi	>:ids-variant	glyphwiki
@@ -1239,12 +1239,12 @@
 皵	𣛵	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02831-001
 皵	𥀟	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02831-002
 皵	𦫓	W	>:variant	chd,cjkvi-variants,wikidata
+皵	𤿸	W	>:variant,=:yixie	glyph-atlas,wikidata
 皵	皶	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 皵	𠒮	W	>:variant	chd	疑難字考釋與研究
 皵	斮	W	<:variant	nyukanseiji	table4_2
 皵	棤	W	<:variant	hdic	宋本玉篇:今作; 新修玉篇:今作
 皵	𤿋	W	>:variant	chd	漢語俗字叢考
-皵	𤿸	W	>:variant	wikidata
 皵	𭽬	W	>:variant	wikidata
 皶	皻	W	<:reduction,<:variant,>:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	B02833-002; CB32774; moe:b02833-006; table4_1
 皶	齇	W	<:reduction,>:variant	chd,cjkvi-variants,mj-shrink-map
@@ -1256,7 +1256,7 @@
 皷	鼔	W	=:equivalent,=:semantic,>:variant	mcpdict,unihan,yitizi
 皷	⿰豈皮	Wi	>:ids-variant	glyphwiki
 皷	𡔷	W	>:variant	classical-dicts	廣韻:亦作; 洪武正韻:俗作
-皷	鼓	ws	=:equivalent,>:reduction,=:semantic,>:shinjitai,>:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,hng-basic-data,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	#7419 K-0395; 5200号通達; A04786-001; CB00655; moe:a04786-001
+皷	鼓	ws	=:equivalent,>:reduction,=:semantic,>:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,hng-basic-data,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	#7419 K-0395; 5200号通達; A04786-001; CB00655; moe:a04786-001
 皷	𰋋	-	>:variant	wikidata
 皷	𭽥	-	>:variant	wikidata
 皷	𭽰	-	>:variant	wikidata
@@ -1268,14 +1268,14 @@
 皷	𪔎	-	<:reduction	mj-shrink-map
 皷	鼕	-	>:variant	cjkvi-variants
 皷	𪔨	-	<:reduction	mj-shrink-map
-皸	皹	W	<:reduction,>:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02832-002; CB17826; moe:b02832-002
+皸	皹	W	<:reduction,>:variant,=:yixie	cbeta,chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02832-002; CB17826; moe:b02832-002
 皸	𤿟	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02832-001
 皸	⿰耳皮	Wi	>:ids-variant	rcc	R+1B5A
 皸	⿰軍攵	Wi	>:ids-variant	koryo-tripitaka	#3874 K-1063
 皸	𮙡	W	>:variant	wikidata
 皸	𽤅	W	>:small-seal	unicode-ucd
 皸	皲	ws	>:simplified,<:variant,>:variant	chd,cjkvi-variants,han-simplified,mcpdict,nyukanseiji,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	cn-1964; table4_1
-皹	皸	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02832-002; CB17826; moe:b02832-002
+皹	皸	W	>:reduction,<:variant,=:yixie	cbeta,chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,wikidata	B02832-002; CB17826; moe:b02832-002
 皹	皲	W	>:variant	nyukanseiji	table4_1
 皺	𤿿	W	<:reduction,>:variant	cbeta,chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,wikidata	#3875; A02735-001; CB31396
 皺	𢑫	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02735-005
@@ -1288,6 +1288,7 @@
 皺	縐	W	=:overlap,=:semantic,>:variant	mcpdict,unihan,yitizi
 皺	⿰⿱龴𫜹皮	Wi	>:ids-variant	cbeta,koryo-tripitaka	#3875 K-0584; CB34939
 皺	㥮	W	<:variant	chd,cjkvi-variants
+皺	𭽲	W	>:variant,=:yixie	glyph-atlas,wikidata
 皺	𩌄	W	>:variant	chd,cjkvi-variants
 皺	⿰⿱𠂊丑皮	Wi	>:ids-variant	koryo-tripitaka	#3875 K-1053
 皺	⿰⿱龴丑皮	Wi	>:ids-variant	koryo-tripitaka	#3875 K-0801
@@ -1305,7 +1306,6 @@
 皺	𰤦	W	>:variant	wikidata
 皺	𰤧	W	>:variant	wikidata
 皺	𰤮	W	>:variant	wikidata
-皺	𭽲	W	>:variant	wikidata
 皺	𥀙	W	>:variant	chd	漢語俗字叢考
 皺	𥋜	W	>:variant	chd	漢語俗字叢考
 皺	皱	ws	<:reduction,>:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,classical-dicts,han-simplified,koryo-tripitaka,mcpdict,mj-shrink-map,nyukanseiji,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	CB12647; moe:a02735-004; cn-1935; table4_1; 類篇:俗作
@@ -1322,7 +1322,7 @@
 皽	㿺	W	>:variant	nyukanseiji	table4_2
 皽	䩅	W	<:variant	chd	漢語俗字叢考
 皾	韇	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,hdic,mcpdict,moedict-variants,nyukanseiji,wikidata	B05645-001; table4_1; 宋本玉篇:或作; 新修玉篇:或作
-皾	𥀲	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02835-001
+皾	𥀲	W	>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,moedict-variants,wikidata	B02835-001
 皾	𰤬	ws	>:simplified,>:variant	chd,mcpdict,unihan,wikidata
 皿	四	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A00724-004
 皿	𠀜	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,wikidata
@@ -1358,7 +1358,7 @@
 盃	衃	W	>:variant	chd,cjkvi-variants
 盃	⿰丷盃	Wi	>:ids-variant	glyphwiki
 盃	桮	W	<:variant	mcpdict
-盃	杯	ws	=:overlap,>:reduction,=:semantic,>:shinjitai,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,hng-basic-data,mcpdict,mj-shrink-map,moedict-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	A01882-003; 韓國人名
+盃	杯	ws	=:overlap,>:reduction,=:semantic,>:simplified,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,hng-basic-data,mcpdict,mj-shrink-map,moedict-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	A01882-003; 韓國人名
 盃	𦈧	-	<:reduction	mj-shrink-map
 盃	𦈶	-	<:reduction	mj-shrink-map
 盄	𥁏	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B02836-003
@@ -1370,7 +1370,7 @@
 盅	沖	W	=:borrowed,<:variant	chd,cjkvi-variants
 盅	𽹞	W	>:small-seal	unicode-ucd
 盅	𡉥	-	>:variant	cjkvi-variants
-盆	瓫	W	<:reduction,<:shinjitai,<:variant,>:variant	cbeta,chd,cjkvi-variants,hdic,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02739-001; CB00140; moe:a02739-001; 新修玉篇:亦作
+盆	瓫	W	<:reduction,<:variant,>:variant	cbeta,chd,cjkvi-variants,hdic,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02739-001; CB00140; moe:a02739-001; 新修玉篇:亦作
 盆	㿽	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A02739-011; table4_2
 盆	湓	W	<:variant	chd,cjkvi-variants
 盆	葐	W	<:reduction,>:variant	mj-shrink-map,nyukanseiji	table4_2
@@ -1511,7 +1511,7 @@
 盖	㦈	W	>:variant	nyukanseiji	table4_2
 盖	𥁆	W	>:variant	hdic	新撰字鏡:字同
 盖	𲲑	W	>:variant	mcpdict
-盖	蓋	ws	=:overlap,>:reduction,=:semantic,>:shinjitai,<:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,classical-dicts,han-simplified,hdic,hng-basic-data,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	A03541-003; CB02649; moe:a03541-003; 新修玉篇:俗作; 韓國人名
+盖	蓋	ws	=:overlap,>:reduction,=:semantic,<:simplified,<:variant,>:variant	cbeta,chd,cjkvi-variants,classical-dicts,han-simplified,hdic,hng-basic-data,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,opencc,tongyong-guifan,unihan,wikidata,xinhua12,yitizi	A03541-003; CB02649; moe:a03541-003; 新修玉篇:俗作; 韓國人名
 盖	介	-	<:variant	cjkvi-variants
 盖	圿	-	<:variant	cjkvi-variants
 盖	䲸	-	<:variant	cjkvi-variants
@@ -1619,7 +1619,7 @@
 盠	𥂻	W	>:variant	chd,cjkvi-variants,wikidata
 盠	䀃	W	<:variant,>:variant	chd,nyukanseiji	table4_2; 疑難字續考; 龍龕手鏡研究
 盠	蠡	W	>:variant	chd,cjkvi-variants	疑難字續考
-盡	䀆	W	<:reduction,>:shuowen,<:variant,>:variant	chd,cjkvi-variants,iwds,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,opencc,wikidata	A02750-003; table4_1
+盡	䀆	W	<:reduction,>:shuowen,<:variant,>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,iwds,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,opencc,wikidata	A02750-003; table4_1
 盡	𥁞	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	cbeta,chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,wikidata	#3893 K-1351; A02750-002; CB33059
 盡	𧗁	W	>:variant	chd,cjkvi-variants
 盡	進	W	=:borrowed,>:variant	cjkvi-variants,classical-dicts	集韻:或作
@@ -1875,8 +1875,8 @@
 盱	旴	-	=:non-cognate	cjkvi-variants
 盱	盰	-	=:non-cognate	cjkvi-variants
 盲	朚	W	<:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	#3903 K-1257; A02758-005; table4_1; 大正大藏經
+盲	盳	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A02758-004; table4_1
 盲	𥇋	W	<:reduction,>:variant	cbeta,chd,cjkvi-variants,koryo-tripitaka,mcpdict,mj-shrink-map,moedict-variants,wikidata	#3903 K-0402; A02758-001; CB11279; CB11900; moe:a02758-001
-盲	盳	W	<:reduction,<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A02758-004; table4_1
 盲	𤷐	W	<:reduction,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A02758-002
 盲	⿱亾目	Wi	>:ids-variant	cbeta,glyphwiki,koryo-tripitaka	#3903 K-1272; CB07587
 盲	⿱立目	Wi	>:ids-variant	cbeta,koryo-tripitaka	#3903 K-1406; CB29863
@@ -1898,7 +1898,7 @@
 盲	茫	W	>:variant	chd	大正大藏經
 盲	𽧯	W	>:small-seal	unicode-ucd
 盲	妄	-	<:substitute	cjkvi-variants,doon
-盳	盲	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A02758-004; table4_1
+盳	盲	W	>:reduction,<:specialized-semantic,>:specialized-semantic,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A02758-004; table4_1
 盳	望	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A01848-055
 盳	望	W	>:variant	chd
 盳	望	W	>:variant	chd
@@ -1969,12 +1969,12 @@
 相	𢪷	W	<:specialized-semantic,>:specialized-semantic,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A02762-001
 相	枂	W	<:reduction,>:variant	koryo-tripitaka,mj-shrink-map,nyukanseiji	#3905 K-1504; table4_2
 相	⿱木罒	Wi	>:ids-variant	glyphwiki,rcc	R+15E6
+相	𥄢	W	>:variant,=:yixie	glyph-atlas,wikidata
 相	𰥚	W	>:variant	cbeta,wikidata	CB05059; CB05059; moe:a02762-002
 相	𰧳	W	>:variant	chd,wikidata	大正大藏經
 相	𨉽	W	>:variant	chd,wikidata	疑難字續考; 疑難字考釋與研究
 相	⿰示自	Wi	>:ids-variant	koryo-tripitaka	#3905 K-0891
 相	𣐬	W	>:variant	koryo-tripitaka	#3905 K-0131
-相	𥄢	W	>:variant	wikidata
 相	𽧊	W	>:small-seal	unicode-ucd
 相	禳	-	=:borrowed	cjkvi-variants
 相	象	-	>:variant	cjkvi-variants
@@ -2025,7 +2025,7 @@
 盾	允	W	<:variant	classical-dicts	洪武正韻:亦作
 盾	𢧕	W	>:variant	chd	可洪音義研究; 字典考正
 盾	𽨈	W	>:small-seal	unicode-ucd
-盿	𥄐	W	>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C08253-001; 疑難字續考
+盿	𥄐	W	>:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,moedict-variants,wikidata	C08253-001; 疑難字續考
 盿	䁕	W	<:specialized-semantic,>:specialized-semantic,<:variant,>:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	C08253-002
 盿	旼	W	>:reduction,<:variant	mj-shrink-map,nyukanseiji	table4_2
 盿	盷	W	<:variant	chd,cjkvi-variants

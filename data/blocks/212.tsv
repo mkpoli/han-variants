@@ -177,7 +177,7 @@
 𡉩	𡉑	W	<:variant	iwds
 𡉩	垘	-	<:variant	cjkvi-variants
 𡉪	坻	W	<:variant	chd,wikidata	漢語俗字叢考
-𡉫	坉	W	<:variant	chd,cjkvi-variants,wikidata
+𡉫	坉	W	<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,wikidata
 𡉫	壵	-	<:variant	cjkvi-variants
 𡉬	坻	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B00513-003; CB01026; CB22205; moe:b00513-003
 𡉬	⿰禾阝	Wi	>:ids-variant	hdic	新撰字鏡:或作
@@ -185,12 +185,12 @@
 𡉮	𠕀	W	<:variant	chd,cjkvi-variants
 𡉮	网	W	>:reduction,<:variant	mj-shrink-map,wikidata
 𡉮	罔	W	<:variant	chd	漢語俗字叢考
-𡉯	牡	W	<:variant	chd,cjkvi-variants,wikidata
+𡉯	牡	W	<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,wikidata
 𡉰	至	W	<:variant	chd,cjkvi-variants,wikidata
 𡉱	坍	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00750-001
 𡉱	㘱	W	<:variant	chd,cjkvi-variants
 𡉱	𣲕	W	>:variant	chd,cjkvi-variants
-𡉲	均	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A00751-001; table4_1
+𡉲	均	W	>:reduction,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,mcpdict,mj-shrink-map,moedict-variants,nyukanseiji,wikidata	A00751-001; table4_1
 𡉳	坻	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	B00513-004
 𡉳	坘	W	<:variant	chd,cjkvi-variants
 𡉴	壚	W	<:shinjitai,<:variant	chd,cjkvi-variants,wikidata
@@ -211,7 +211,7 @@
 𡉼	基	W	<:variant	chd	中華字海
 𡉽	𱎂	W	>:variant	mcpdict
 𡉽	𬧡	W	>:variant	wikidata
-𡉿	杜	W	<:variant	wikidata
+𡉿	杜	W	<:variant,=:yixie	glyph-atlas,wikidata
 𡊀	汰	W	<:specialized-semantic,>:specialized-semantic,<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	A02147-004
 𡊀	𡉑	W	<:variant	cjkvi-variants
 𡊀	𡊌	W	>:variant	chd
@@ -272,13 +272,13 @@
 𡊌	溙	W	<:variant	chd
 𡊎	坐	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00754-004
 𡊏	至	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03389-001
+𡊑	𡊒	W	>:variant,=:yixie	cjkvi-variants,glyph-atlas
 𡊑	⿰土爾	Wi	>:ids-variant	glyphwiki
 𡊑	坻	W	<:variant	koryo-tripitaka	#972 K-1498
-𡊑	𡊒	W	>:variant	cjkvi-variants
 𡊑	璽	W	<:variant	wikidata
 𡊑	壐	ws	<:simplified,<:variant	mcpdict,unihan
+𡊒	𡊑	W	<:variant,=:yixie	cjkvi-variants,glyph-atlas
 𡊒	⿰土𠇍	Wi	>:ids-variant	glyphwiki
-𡊒	𡊑	W	<:variant	cjkvi-variants
 𡊒	璽	W	<:variant	wikidata
 𡊓	坻	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B00513-007
 𡊓	𡊈	W	<:variant	cjkvi-variants,iwds
@@ -292,10 +292,10 @@
 𡊛	缶	W	<:variant	wikidata
 𡊜	坫	W	<:variant	chd,cjkvi-variants,wikidata
 𡊜	𫩏	-	>:variant	cjkvi-variants
+𡊝	𤬪	W	>:variant,=:yixie	chd,glyph-atlas	疑難字考釋與研究
 𡊝	坩	W	<:variant	chd	疑難字考釋與研究
 𡊝	坯	W	<:variant	chd	疑難字考釋與研究
-𡊝	𤬪	W	>:variant	chd	疑難字考釋與研究
-𡊞	坪	W	>:reduction,<:variant	chd,cjkvi-variants,hdic,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00758-001; 宋本玉篇:亦作
+𡊞	坪	W	>:reduction,<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas,hdic,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00758-001; 宋本玉篇:亦作
 𡊠	凹	W	<:variant	chd,wikidata	字典考正
 𡊠	𥑐	-	>:variant	cjkvi-variants
 𡊠	𦭖	-	>:variant	cjkvi-variants
@@ -309,7 +309,7 @@
 𡊥	兆	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00270-003; CB07550
 𡊥	⿱丿乚	Wi	>:ids-variant	glyphwiki	cbeta-07550
 𡊦	垢	W	>:reduction,<:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A00768-002
-𡊦	坸	W	<:variant	chd,cjkvi-variants
+𡊦	坸	W	<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas
 𡊦	⿱工句	Wi	>:ids-variant	glyphwiki
 𡊧	𡋫	W	>:variant	chd,cjkvi-variants
 𡊧	𡊁	W	<:variant	chd	疑難字考釋與研究
@@ -370,7 +370,7 @@
 𡋗	烩	W	>:variant	nyukanseiji	table4_2
 𡋗	𡑭	ws	>:reduction,<:simplified,>:variant	chd,cjkvi-variants,mcpdict,mj-shrink-map,opencc,unihan,wikidata,yitizi
 𡋘	垔	W	<:variant	chd,cjkvi-variants,mcpdict,moedict-variants,wikidata	B00525-003
-𡋘	㘻	W	<:variant	chd,cjkvi-variants
+𡋘	㘻	W	<:variant,=:yixie	chd,cjkvi-variants,glyph-atlas
 𡋘	堙	W	<:variant	chd,cjkvi-variants
 𡋛	臺	W	>:reduction,<:variant	cbeta,chd,cjkvi-variants,mcpdict,mj-shrink-map,moedict-variants,wikidata	A03391-002; CB16044; CB16044; moe:a03391-002
 𡋛	台	W	>:reduction	mj-shrink-map
